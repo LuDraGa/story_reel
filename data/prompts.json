@@ -1,0 +1,214 @@
+{
+  "prompts": [
+    {
+      "id": "p001",
+      "text": "I discovered my partner of 5 years was cheating with my best friend. Instead of confronting them immediately, I spent three months gathering evidence and planning the perfect revenge that would expose them both.",
+      "source": "r/NuclearRevenge theme",
+      "url": "https://www.reddit.com/r/NuclearRevenge/",
+      "category": "revenge",
+      "trope": "Overcoming the Monster",
+      "framework": {
+        "archetype": "The Everyman",
+        "plot": "Overcoming the Monster",
+        "structure": "The Cold Open (In Media Res)",
+        "trope_pack": "Dignified Karma",
+        "setting": "Personal relationship setting"
+      },
+      "added_date": "2026-01-10",
+      "used": true,
+      "story_ids": [
+        "s003"
+      ]
+    },
+    {
+      "id": "p002",
+      "text": "A luxury car salesman treated me like trash because I showed up in jeans and a t-shirt. He had no idea I had just sold my startup for $8 million and was about to buy three cars. I made sure his boss found out how he lost the biggest sale of the year.",
+      "source": "r/ProRevenge theme",
+      "url": "https://www.reddit.com/r/ProRevenge/",
+      "category": "underdog",
+      "trope": "Rags to Riches / Rebirth",
+      "framework": {
+        "archetype": "The Ruler",
+        "plot": "Overcoming the Monster",
+        "structure": "The Snowball (Escalation)",
+        "trope_pack": "Secret Rich / Hidden Power",
+        "setting": "Retail store setting"
+      },
+      "added_date": "2026-01-10",
+      "used": true,
+      "story_ids": [
+        "s004"
+      ]
+    },
+    {
+      "id": "p003",
+      "text": "My micromanaging boss insisted everyone work exactly 9-5 with zero flexibility. When the project started failing because no one could work outside those hours, I followed his rule perfectly - stopping mid-sentence at 5pm sharp every day, even during client calls.",
+      "source": "r/MaliciousCompliance",
+      "url": "https://www.ranker.com/list/malicious-compliance-workplace-stories/molly-weinfurter",
+      "category": "workplace_revenge",
+      "trope": "Comedy",
+      "framework": {
+        "archetype": "The Jester",
+        "plot": "Overcoming the Monster",
+        "structure": "The Snowball (Escalation)",
+        "trope_pack": "Public Mask Slip",
+        "setting": "Corporate office environment"
+      },
+      "added_date": "2026-01-10",
+      "used": true,
+      "story_ids": [
+        "s005"
+      ]
+    },
+    {
+      "id": "p004",
+      "text": "I was the only one in my family who stayed loyal when my grandfather got sick. My siblings ignored him for years. When he passed, they showed up expecting their inheritance. What they didn't know was that he changed his will and left everything to me.",
+      "source": "r/ProRevenge theme",
+      "url": "https://www.reddit.com/r/ProRevenge/",
+      "category": "family_betrayal",
+      "trope": "Rebirth / Rags to Riches",
+      "framework": {
+        "archetype": "The Ruler",
+        "plot": "Rebirth",
+        "structure": "The Anecdote (Reflection)",
+        "trope_pack": "Family Manipulation Shutdown",
+        "setting": "Family home environment"
+      },
+      "added_date": "2026-01-10",
+      "used": false,
+      "story_ids": []
+    },
+    {
+      "id": "p005",
+      "text": "My manager wrote me up for missing a shift that was changed without telling me. She said 'It's your responsibility to know your schedule.' So I started calling before every single shift - even on my days off - to confirm. Within a week, she was begging me to stop.",
+      "source": "r/MaliciousCompliance",
+      "url": "https://www.ranker.com/list/malicious-compliance-workplace-stories/molly-weinfurter",
+      "category": "workplace_revenge",
+      "trope": "Comedy",
+      "framework": {
+        "archetype": "The Sage",
+        "plot": "Overcoming the Monster",
+        "structure": "The Snowball (Escalation)",
+        "trope_pack": "Performance Review Ambush",
+        "setting": "Corporate office environment"
+      },
+      "added_date": "2026-01-10",
+      "used": true,
+      "story_ids": [
+        "s009"
+      ]
+    },
+    {
+      "id": "p006",
+      "text": "I caught my business partner embezzling money and planning to push me out of the company I founded. Instead of confronting him, I quietly documented everything and contacted a lawyer. The day he thought he was taking over, I handed him a lawsuit and criminal charges.",
+      "source": "r/NuclearRevenge theme",
+      "url": "https://www.reddit.com/r/NuclearRevenge/",
+      "category": "betrayal_revenge",
+      "trope": "Overcoming the Monster",
+      "framework": {
+        "archetype": "The Ruler",
+        "plot": "Overcoming the Monster",
+        "structure": "The Cold Open (In Media Res)",
+        "trope_pack": "Hidden Preparation",
+        "setting": "Corporate office environment"
+      },
+      "added_date": "2026-01-10",
+      "used": false,
+      "story_ids": []
+    },
+    {
+      "id": "p007",
+      "text": "My neighbor kept complaining about my 'trashy' apartment and reporting me to the HOA for made-up violations. She didn't know I was the one who had just bought the entire building. Her lease renewal notice came with some very interesting new terms.",
+      "source": "r/ProRevenge theme",
+      "url": "https://www.reddit.com/r/ProRevenge/",
+      "category": "underdog",
+      "trope": "Rags to Riches",
+      "framework": {
+        "archetype": "The Ruler",
+        "plot": "Overcoming the Monster",
+        "structure": "Kish\u014dtenketsu (The Twist)",
+        "trope_pack": "Secret Rich / Hidden Power",
+        "setting": "Residential apartment/building"
+      },
+      "added_date": "2026-01-10",
+      "used": false,
+      "story_ids": []
+    },
+    {
+      "id": "p008",
+      "text": "My ex left me for someone 'more successful' and made sure everyone knew I was a failure. Two years later, my startup went public. I ran into them at a restaurant where they were dining with their new partner. The look on their face when they realized I owned the place was priceless.",
+      "source": "r/ProRevenge theme",
+      "url": "https://www.reddit.com/r/ProRevenge/",
+      "category": "comeback",
+      "trope": "Rags to Riches",
+      "framework": {
+        "archetype": "The Hero",
+        "plot": "Rags to Riches",
+        "structure": "The Snowball (Escalation)",
+        "trope_pack": "Secret Come-Up",
+        "setting": "Restaurant/Cafe setting"
+      },
+      "added_date": "2026-01-10",
+      "used": false,
+      "story_ids": []
+    },
+    {
+      "id": "p009",
+      "text": "A coworker constantly took credit for my ideas and sabotaged my work. When I got a promotion offer from another company, I didn't tell anyone. On my last day, I presented our boss with documented proof of everything she'd stolen - right before her own performance review.",
+      "source": "r/ProRevenge theme",
+      "url": "https://www.reddit.com/r/ProRevenge/",
+      "category": "workplace_revenge",
+      "trope": "Overcoming the Monster",
+      "framework": {
+        "archetype": "The Sage",
+        "plot": "Overcoming the Monster",
+        "structure": "The Cold Open (In Media Res)",
+        "trope_pack": "Credit Thief Reversal",
+        "setting": "Corporate office environment"
+      },
+      "added_date": "2026-01-10",
+      "used": false,
+      "story_ids": []
+    },
+    {
+      "id": "p010",
+      "text": "My landlord illegally kept my security deposit and refused to return calls. I was just a broke college student, so he thought I'd give up. What he didn't know was my dad is a lawyer. The small claims court case cost him 10 times the deposit amount plus legal fees.",
+      "source": "r/ProRevenge theme",
+      "url": "https://www.reddit.com/r/ProRevenge/",
+      "category": "underdog",
+      "trope": "Overcoming the Monster",
+      "framework": {
+        "archetype": "The Everyman",
+        "plot": "Overcoming the Monster",
+        "structure": "The Anecdote (Reflection)",
+        "trope_pack": "Deposit Defense",
+        "setting": "Residential apartment/building"
+      },
+      "added_date": "2026-01-10",
+      "used": true,
+      "story_ids": [
+        "s007"
+      ]
+    },
+    {
+      "id": "p011",
+      "text": "Test: My coworker kept stealing credit for my work. On my last day, I exposed everything to the boss.",
+      "source": "Manual Test",
+      "url": "",
+      "category": "workplace_revenge",
+      "trope": "Overcoming the Monster",
+      "framework": {
+        "archetype": "The Sage",
+        "plot": "Overcoming the Monster",
+        "structure": "The Cold Open (In Media Res)",
+        "trope_pack": "Credit Thief Reversal",
+        "setting": "Corporate office environment"
+      },
+      "added_date": "2026-01-10",
+      "used": true,
+      "story_ids": [
+        "s011"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+# Prosody Profiles for SSML Audio Generation
+# Controls pace, pitch, volume emphasis, and pauses for TTS narration
+#
+# NOTE: <emphasis> tags removed (don't work on AriaNeural/DavisNeural)
+# Using <prosody volume="loud"> for emphasis instead
+
+# Default profile (1.2x pace, volume emphasis, extended breaks)
+default:
+  # Base rate (1.0 = normal, 1.2 = 20% faster)
+  base_rate: "1.2"
+
+  # Base pitch (0% = normal, +/-50% = range)
+  base_pitch: "+0%"
+
+  # Dialogue pitch offset (higher pitch for dialogue)
+  dialogue_pitch: "+8%"
+
+  # Volume emphasis level (replaces <emphasis> tags)
+  # Options: silent, x-soft, soft, medium, loud, x-loud
+  volume_emphasis: "loud"
+
+  # Break durations (capped at 1800ms per user requirement)
+  sentence_break: "400ms"      # Between sentences
+  paragraph_break: "800ms"     # Between paragraphs
+  dramatic_break: "1200ms"     # Em dash, "But", ellipsis
+  scene_break: "1500ms"        # Scene transitions
+  maximum_break: "1800ms"      # Hard cap (never exceed)
+
+# Note: Future trope-specific profiles can be added here
+# Example:
+# receipt_drop:
+#   base_rate: "1.3"
+#   dramatic_break: "1500ms"
+#   volume_emphasis: "x-loud"

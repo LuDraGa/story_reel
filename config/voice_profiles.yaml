@@ -1,0 +1,75 @@
+# Voice profiles for story narration
+# Maps voice characteristics to Azure TTS voice IDs
+#
+# PRIORITY VOICES (express-as support):
+# - AriaNeural: 16 emotional styles (narration-professional, unfriendly, angry, chat, sad, etc.)
+# - DavisNeural: Emphasis tag support + 2 styles
+
+voices:
+  # PRIORITY: AriaNeural (16 express-as styles)
+  american_female_young:
+    voice_id: "en-US-AriaNeural"
+    gender: female
+    age: young_adult
+    accent: american
+    description: "Versatile American female with 16 emotional styles"
+    supports_express_as: true
+    express_as_styles:
+      - narration-professional
+      - unfriendly
+      - angry
+      - chat
+      - sad
+      - cheerful
+      - newscast-formal
+      - shouting
+      - terrified
+      - excited
+      - friendly
+      - hopeful
+      - newscast-casual
+      - empathetic
+      - customerservice
+      - whispering
+    use_cases:
+      - general
+      - contemporary
+      - emotional
+      - revenge
+      - dramatic
+
+  # PRIORITY: DavisNeural (emphasis tag + 2 styles)
+  american_male_young:
+    voice_id: "en-US-DavisNeural"
+    gender: male
+    age: young_adult
+    accent: american
+    description: "Warm American male with emphasis tag support"
+    supports_express_as: true
+    supports_emphasis: true
+    express_as_styles:
+      - angry
+      - sad
+    use_cases:
+      - dramatic
+      - mystery
+      - serious
+      - professional
+      - revenge
+
+  # FALLBACK: British female (no express-as support)
+  british_female_young:
+    voice_id: "en-GB-SoniaNeural"
+    gender: female
+    age: young_adult
+    accent: british
+    description: "Sophisticated British female (limited emotional support)"
+    supports_express_as: false
+    use_cases:
+      - literary
+      - elegant
+      - fantasy
+      - refined
+
+# Default voice if auto-selection fails
+default_voice: "american_female_young"
