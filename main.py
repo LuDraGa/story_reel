@@ -51,8 +51,12 @@ VALID_TROPES = [
 @app.command()
 def add_prompt(
     text: str = typer.Option(..., "--text", "-t", help="Prompt text"),
-    source: str = typer.Option(..., "--source", "-s", help="Source (e.g., r/ProRevenge)"),
-    category: str = typer.Option(..., "--category", "-c", help="Category (e.g., revenge, underdog)"),
+    source: str = typer.Option(
+        ..., "--source", "-s", help="Source (e.g., r/ProRevenge)"
+    ),
+    category: str = typer.Option(
+        ..., "--category", "-c", help="Category (e.g., revenge, underdog)"
+    ),
     trope: str = typer.Option(..., "--trope", help="Christopher Booker archetype"),
     url: Optional[str] = typer.Option(None, "--url", "-u", help="Source URL"),
 ):
@@ -120,7 +124,11 @@ def list_prompts(
             for prompt in prompts:
                 table.add_row(
                     prompt.get("id"),
-                    prompt.get("text")[:50] + "..." if len(prompt.get("text", "")) > 50 else prompt.get("text", ""),
+                    (
+                        prompt.get("text")[:50] + "..."
+                        if len(prompt.get("text", "")) > 50
+                        else prompt.get("text", "")
+                    ),
                     prompt.get("source"),
                     prompt.get("category"),
                     prompt.get("trope"),
@@ -235,7 +243,9 @@ def suggest_framework(prompt_id: str = typer.Argument(..., help="Prompt ID")):
         console.print("[bold cyan]🎭 Recommended Trope Packs:[/bold cyan]")
         for i, (trope_name, score) in enumerate(suggestion["trope_suggestions"], 1):
             confidence = "high" if score >= 0.8 else "medium" if score >= 0.6 else "low"
-            console.print(f"  {i}. {trope_name} (confidence: {score:.1%} - {confidence})")
+            console.print(
+                f"  {i}. {trope_name} (confidence: {score:.1%} - {confidence})"
+            )
 
         console.print()
 
@@ -258,7 +268,11 @@ def suggest_framework(prompt_id: str = typer.Argument(..., help="Prompt ID")):
                 console.print(f"  {line}")
 
         console.print()
-        console.print("[dim]Use this framework with: generate-story --prompt-id " + prompt_id + "[/dim]")
+        console.print(
+            "[dim]Use this framework with: generate-story --prompt-id "
+            + prompt_id
+            + "[/dim]"
+        )
 
     except Exception as e:
         console.print(f"[red]Error: {e}[/red]")
@@ -294,7 +308,9 @@ def list_frameworks():
         console.print()
 
         # Trope Packs
-        console.print(f"[bold yellow]🎭 Available Trope Packs ({len(selector.get_all_trope_packs())}):[/bold yellow]")
+        console.print(
+            f"[bold yellow]🎭 Available Trope Packs ({len(selector.get_all_trope_packs())}):[/bold yellow]"
+        )
         for trope_pack in selector.get_all_trope_packs():
             console.print(f"  • {trope_pack}")
 
@@ -312,21 +328,39 @@ def list_frameworks():
 @app.command()
 def generate_story(
     # Mutually exclusive prompt selection modes
-    prompt_id: Optional[str] = typer.Option(None, "--prompt-id", help="Specific prompt ID (e.g., p001)"),
+    prompt_id: Optional[str] = typer.Option(
+        None, "--prompt-id", help="Specific prompt ID (e.g., p001)"
+    ),
     random: bool = typer.Option(False, "--random", "-r", help="Random unused prompt"),
-    manual: bool = typer.Option(False, "--manual", "-m", help="Manual prompt entry (interactive)"),
-    generate_prompt: bool = typer.Option(False, "--generate-prompt", "-g", help="AI-generate prompt"),
-
+    manual: bool = typer.Option(
+        False, "--manual", "-m", help="Manual prompt entry (interactive)"
+    ),
+    generate_prompt: bool = typer.Option(
+        False, "--generate-prompt", "-g", help="AI-generate prompt"
+    ),
     # Other options
-    max_retries: Optional[int] = typer.Option(None, "--max-retries", help="Override max retries (default 5)"),
-    skip_validation: bool = typer.Option(False, "--skip-validation", help="Skip auto-validation loop (old behavior)"),
-    regenerate: bool = typer.Option(False, "--regenerate", help="Regenerate if story exists"),
-
+    max_retries: Optional[int] = typer.Option(
+        None, "--max-retries", help="Override max retries (default 5)"
+    ),
+    skip_validation: bool = typer.Option(
+        False, "--skip-validation", help="Skip auto-validation loop (old behavior)"
+    ),
+    regenerate: bool = typer.Option(
+        False, "--regenerate", help="Regenerate if story exists"
+    ),
     # Quality thresholds (optional overrides)
-    min_quality: Optional[float] = typer.Option(None, "--min-quality", help="Minimum overall quality (default 0.90)"),
-    min_compliance: Optional[float] = typer.Option(None, "--min-compliance", help="Minimum compliance score (default 0.75)"),
-    min_tone: Optional[float] = typer.Option(None, "--min-tone", help="Minimum tone preservation (default 0.70)"),
-    min_punch: Optional[float] = typer.Option(None, "--min-punch", help="Minimum narrative punch (default 0.85)"),
+    min_quality: Optional[float] = typer.Option(
+        None, "--min-quality", help="Minimum overall quality (default 0.90)"
+    ),
+    min_compliance: Optional[float] = typer.Option(
+        None, "--min-compliance", help="Minimum compliance score (default 0.75)"
+    ),
+    min_tone: Optional[float] = typer.Option(
+        None, "--min-tone", help="Minimum tone preservation (default 0.70)"
+    ),
+    min_punch: Optional[float] = typer.Option(
+        None, "--min-punch", help="Minimum narrative punch (default 0.85)"
+    ),
 ):
     """Generate a story with flexible prompt selection."""
     try:
@@ -335,7 +369,11 @@ def generate_story(
         # ========================================================================
 
         # Import prompt helpers
-        from src.prompt_helpers import get_manual_prompt, create_transient_prompt, display_prompt_summary
+        from src.prompt_helpers import (
+            get_manual_prompt,
+            create_transient_prompt,
+            display_prompt_summary,
+        )
         from src.prompt_generator import generate_ai_prompt
         import random as rand
 
@@ -367,19 +405,31 @@ def generate_story(
         # Apply CLI overrides to settings (temporary for this run)
         if min_quality is not None:
             settings.min_overall_quality = min_quality
-            logger.info("quality_threshold_override", metric="overall_quality", value=min_quality)
+            logger.info(
+                "quality_threshold_override",
+                metric="overall_quality",
+                value=min_quality,
+            )
 
         if min_compliance is not None:
             settings.min_compliance_score = min_compliance
-            logger.info("quality_threshold_override", metric="compliance_score", value=min_compliance)
+            logger.info(
+                "quality_threshold_override",
+                metric="compliance_score",
+                value=min_compliance,
+            )
 
         if min_tone is not None:
             settings.min_tone_preservation = min_tone
-            logger.info("quality_threshold_override", metric="tone_preservation", value=min_tone)
+            logger.info(
+                "quality_threshold_override", metric="tone_preservation", value=min_tone
+            )
 
         if min_punch is not None:
             settings.min_narrative_punch = min_punch
-            logger.info("quality_threshold_override", metric="narrative_punch", value=min_punch)
+            logger.info(
+                "quality_threshold_override", metric="narrative_punch", value=min_punch
+            )
 
         # ========================================================================
         # MODE 1: RANDOM SELECTION
@@ -393,14 +443,20 @@ def generate_story(
 
             if unused_prompts:
                 prompt = rand.choice(unused_prompts)
-                console.print(f"[green]✓ Selected unused prompt: {prompt['id']}[/green]")
+                console.print(
+                    f"[green]✓ Selected unused prompt: {prompt['id']}[/green]"
+                )
             else:
                 # No unused prompts, select from all
-                console.print("[yellow]⚠ No unused prompts available. Selecting from all prompts...[/yellow]")
+                console.print(
+                    "[yellow]⚠ No unused prompts available. Selecting from all prompts...[/yellow]"
+                )
                 all_prompts = prompt_manager.list_prompts(unused_only=False)
 
                 if not all_prompts:
-                    console.print("[red]✗ No prompts available! Add prompts first.[/red]")
+                    console.print(
+                        "[red]✗ No prompts available! Add prompts first.[/red]"
+                    )
                     sys.exit(1)
 
                 prompt = rand.choice(all_prompts)
@@ -445,7 +501,9 @@ def generate_story(
 
             except Exception as e:
                 console.print(f"[red]✗ AI prompt generation failed: {e}[/red]")
-                console.print("[yellow]Make sure OPENAI_API_KEY is set in .env file[/yellow]")
+                console.print(
+                    "[yellow]Make sure OPENAI_API_KEY is set in .env file[/yellow]"
+                )
                 sys.exit(1)
 
         # ========================================================================
@@ -465,12 +523,18 @@ def generate_story(
 
         # Display info
         if skip_validation:
-            console.print(f"[cyan]🎬 Generating story from prompt {prompt['id']} (no auto-validation)...[/cyan]")
+            console.print(
+                f"[cyan]🎬 Generating story from prompt {prompt['id']} (no auto-validation)...[/cyan]"
+            )
         else:
-            console.print(f"[cyan]🔄 Generating story from prompt {prompt['id']} with auto-validation...[/cyan]")
+            console.print(
+                f"[cyan]🔄 Generating story from prompt {prompt['id']} with auto-validation...[/cyan]"
+            )
 
         if is_transient:
-            console.print(f"[dim]Prompt source: {prompt.get('source', 'transient')} (transient - not saved to prompts.json)[/dim]")
+            console.print(
+                f"[dim]Prompt source: {prompt.get('source', 'transient')} (transient - not saved to prompts.json)[/dim]"
+            )
 
         console.print(f"📝 Prompt: {prompt.get('text')[:100]}...")
         console.print(f"🎭 Trope: {prompt.get('trope')}")
@@ -485,13 +549,17 @@ def generate_story(
         # Generate story
         if skip_validation:
             # Old behavior: direct generation without retry loop
-            console.print("\n[dim]Using direct generation (backward compatibility mode)[/dim]\n")
+            console.print(
+                "\n[dim]Using direct generation (backward compatibility mode)[/dim]\n"
+            )
             story_data = story_gen.generate_story(prompt, framework=framework)
         else:
             # New behavior: use LangGraph workflow with retry loop
             from src.story_graph import generate_story_with_graph
 
-            console.print("\n[bold green]Running self-correcting generation workflow...[/bold green]\n")
+            console.print(
+                "\n[bold green]Running self-correcting generation workflow...[/bold green]\n"
+            )
 
             with console.status("[bold cyan]Generating story...") as status:
                 story_data = generate_story_with_graph(
@@ -505,8 +573,12 @@ def generate_story(
             if retry_count > 0:
                 total_versions = story_data.get("total_versions", retry_count + 1)
                 best_version = story_data.get("best_version_used", total_versions - 1)
-                console.print(f"\n[yellow]ℹ️ Story required {retry_count} regeneration(s)[/yellow]")
-                console.print(f"[dim]Generated {total_versions} versions, using version {best_version + 1} (best quality)[/dim]\n")
+                console.print(
+                    f"\n[yellow]ℹ️ Story required {retry_count} regeneration(s)[/yellow]"
+                )
+                console.print(
+                    f"[dim]Generated {total_versions} versions, using version {best_version + 1} (best quality)[/dim]\n"
+                )
 
         # Load existing stories
         data = load_stories()
@@ -518,7 +590,9 @@ def generate_story(
 
         # For transient prompts, store full prompt data in story metadata
         if is_transient:
-            story_data["prompt_source"] = prompt.get("source", "transient")  # "manual_entry" or "ai_generated"
+            story_data["prompt_source"] = prompt.get(
+                "source", "transient"
+            )  # "manual_entry" or "ai_generated"
             story_data["prompt_data"] = {
                 "text": prompt.get("text"),
                 "category": prompt.get("category"),
@@ -556,43 +630,59 @@ def generate_story(
         console.print(f"\n[green]✅ Story generated: {story_id}[/green]")
         console.print(f"📖 Title: {story_data.get('title')}")
         console.print(f"📊 Word count: {story_data.get('word_count')}")
-        console.print(f"🎭 Trope Pack: {story_data.get('framework', {}).get('trope_pack', 'N/A')}")
+        console.print(
+            f"🎭 Trope Pack: {story_data.get('framework', {}).get('trope_pack', 'N/A')}"
+        )
         console.print(f"🗣️ Perspective: {story_data.get('perspective')}")
 
         # Quality metrics (from graph workflow)
-        quality_metrics = story_data.get('quality_metrics')
+        quality_metrics = story_data.get("quality_metrics")
         if quality_metrics and not skip_validation:
             console.print("\n[bold cyan]Quality Metrics:[/bold cyan]")
-            console.print(f"  Overall Quality: {quality_metrics['overall_quality']:.1%}")
+            console.print(
+                f"  Overall Quality: {quality_metrics['overall_quality']:.1%}"
+            )
             console.print(f"  Compliance: {quality_metrics['compliance_score']:.1%}")
-            console.print(f"  Tone Preservation: {quality_metrics['tone_preservation_score']:.1%}")
-            console.print(f"  Narrative Punch: {quality_metrics['narrative_punch_score']:.1%}")
+            console.print(
+                f"  Tone Preservation: {quality_metrics['tone_preservation_score']:.1%}"
+            )
+            console.print(
+                f"  Narrative Punch: {quality_metrics['narrative_punch_score']:.1%}"
+            )
 
         # Compliance score (backward compatibility)
-        compliance = story_data.get('compliance')
+        compliance = story_data.get("compliance")
         if compliance:
-            score = compliance.get('compliance_score', 0.0)
-            passed = compliance.get('passed', False)
+            score = compliance.get("compliance_score", 0.0)
+            passed = compliance.get("passed", False)
             status = "✅ PASSED" if passed else "⚠️ NEEDS REVIEW"
             score_color = "green" if passed else "yellow"
 
             if skip_validation:
                 # Show compliance score prominently in skip mode
-                console.print(f"📋 Compliance: [{score_color}]{score:.1%} {status}[/{score_color}]")
+                console.print(
+                    f"📋 Compliance: [{score_color}]{score:.1%} {status}[/{score_color}]"
+                )
 
-            if not passed and compliance.get('issues'):
+            if not passed and compliance.get("issues"):
                 console.print(f"\n[yellow]⚠️ Issues found:[/yellow]")
-                for issue in compliance['issues'][:3]:  # Show first 3 issues
+                for issue in compliance["issues"][:3]:  # Show first 3 issues
                     console.print(f"  • {issue}")
 
         # Preview
-        preview = story_data.get('text')[:200] + "..." if len(story_data.get('text', '')) > 200 else story_data.get('text', '')
+        preview = (
+            story_data.get("text")[:200] + "..."
+            if len(story_data.get("text", "")) > 200
+            else story_data.get("text", "")
+        )
         console.print(f"\n[bold]Preview:[/bold]\n{preview}")
 
         console.print(f"\n[dim]Story saved to: data/stories.json[/dim]")
 
         if compliance and not passed:
-            console.print(f"\n[dim]Tip: Run 'validate-story {story_id}' for detailed compliance report[/dim]")
+            console.print(
+                f"\n[dim]Tip: Run 'validate-story {story_id}' for detailed compliance report[/dim]"
+            )
 
     except ValueError as e:
         console.print(f"[red]Error: {e}[/red]")
@@ -615,7 +705,9 @@ def list_stories(
 
         if not stories:
             console.print("[yellow]No stories generated yet.[/yellow]")
-            console.print("Use: [cyan]python main.py generate-story --prompt-id p001[/cyan]")
+            console.print(
+                "Use: [cyan]python main.py generate-story --prompt-id p001[/cyan]"
+            )
             return
 
         if verbose:
@@ -636,7 +728,11 @@ def list_stories(
             for story in stories:
                 table.add_row(
                     story.get("id"),
-                    story.get("title")[:30] + "..." if len(story.get("title", "")) > 30 else story.get("title", ""),
+                    (
+                        story.get("title")[:30] + "..."
+                        if len(story.get("title", "")) > 30
+                        else story.get("title", "")
+                    ),
                     story.get("prompt_id"),
                     str(story.get("word_count")),
                     "✅" if story.get("audio_file") else "❌",
@@ -710,19 +806,23 @@ def validate_story(story_id: str = typer.Argument(..., help="Story ID")):
         # Compliance data
         compliance = story.get("compliance")
         if not compliance:
-            console.print(f"\n[yellow]No compliance data available for this story.[/yellow]")
+            console.print(
+                f"\n[yellow]No compliance data available for this story.[/yellow]"
+            )
             console.print("[dim]Regenerate the story to get compliance metrics.[/dim]")
             sys.exit(0)
 
-        score = compliance.get('compliance_score', 0.0)
-        passed = compliance.get('passed', False)
-        checks = compliance.get('checks', {})
-        issues = compliance.get('issues', [])
+        score = compliance.get("compliance_score", 0.0)
+        passed = compliance.get("passed", False)
+        checks = compliance.get("checks", {})
+        issues = compliance.get("issues", [])
 
         # Overall score
         console.print(f"\n[bold]📋 Overall Compliance Score:[/bold]")
         status_color = "green" if passed else "yellow" if score >= 0.6 else "red"
-        status_text = "✅ PASSED" if passed else "⚠️ NEEDS REVIEW" if score >= 0.6 else "❌ FAILED"
+        status_text = (
+            "✅ PASSED" if passed else "⚠️ NEEDS REVIEW" if score >= 0.6 else "❌ FAILED"
+        )
         console.print(f"  [{status_color}]{score:.1%} {status_text}[/{status_color}]")
 
         # Individual checks
@@ -731,29 +831,45 @@ def validate_story(story_id: str = typer.Argument(..., help="Story ID")):
             check_icon = "✅" if check_passed else "❌"
             check_color = "green" if check_passed else "red"
             check_label = check_name.replace("_", " ").title()
-            console.print(f"  [{check_color}]{check_icon} {check_label}[/{check_color}]")
+            console.print(
+                f"  [{check_color}]{check_icon} {check_label}[/{check_color}]"
+            )
 
         # Issues
         if issues:
-            console.print(f"\n[bold yellow]⚠️ Issues Found ({len(issues)}):[/bold yellow]")
+            console.print(
+                f"\n[bold yellow]⚠️ Issues Found ({len(issues)}):[/bold yellow]"
+            )
             for i, issue in enumerate(issues, 1):
                 console.print(f"  {i}. {issue}")
         else:
-            console.print(f"\n[green]✨ No issues found! Story meets all requirements.[/green]")
+            console.print(
+                f"\n[green]✨ No issues found! Story meets all requirements.[/green]"
+            )
 
         # Recommendations
         if not passed:
             console.print(f"\n[bold]💡 Recommendations:[/bold]")
             if not checks.get("word_count_range"):
-                console.print("  • Adjust story length to 450-600 words for optimal audio duration")
+                console.print(
+                    "  • Adjust story length to 450-600 words for optimal audio duration"
+                )
             if not checks.get("dialogue_present"):
-                console.print("  • Add more dialogue (2-4 short lines) to make story more engaging")
+                console.print(
+                    "  • Add more dialogue (2-4 short lines) to make story more engaging"
+                )
             if not checks.get("archetype_presence"):
-                console.print("  • Strengthen archetype representation with internal monologue")
+                console.print(
+                    "  • Strengthen archetype representation with internal monologue"
+                )
             if not checks.get("first_person"):
-                console.print("  • Convert to first-person perspective for better relatability")
+                console.print(
+                    "  • Convert to first-person perspective for better relatability"
+                )
             if not checks.get("no_banned_phrases"):
-                console.print("  • Remove phrases like 'Let's call her X' - use roles instead")
+                console.print(
+                    "  • Remove phrases like 'Let's call her X' - use roles instead"
+                )
 
     except Exception as e:
         console.print(f"[red]Error: {e}[/red]")
@@ -803,11 +919,15 @@ def preview_ssml(
         if not voice_id:
             # Auto-select voice for preview
             voice_profile, voice_id = voice_selector.select_voice_profile(story_text)
-            console.print(f"[dim]Using voice for preview: {voice_profile} ({voice_id})[/dim]\n")
+            console.print(
+                f"[dim]Using voice for preview: {voice_profile} ({voice_id})[/dim]\n"
+            )
 
         console.print("[yellow]Processing story to SSML...[/yellow]\n")
 
-        ssml = processor.process_story_to_ssml(story_text, voice_id, framework=framework)
+        ssml = processor.process_story_to_ssml(
+            story_text, voice_id, framework=framework
+        )
 
         # Validate
         is_valid, error_msg = processor.validate_ssml(ssml)
@@ -821,7 +941,9 @@ def preview_ssml(
         console.print(Syntax(ssml, "xml", theme="monokai", line_numbers=True))
 
         console.print(f"\n[dim]Length: {len(ssml)} characters[/dim]")
-        console.print(f"[dim]Use 'narrate --story-id {story_id}' to generate audio with this SSML[/dim]")
+        console.print(
+            f"[dim]Use 'narrate --story-id {story_id}' to generate audio with this SSML[/dim]"
+        )
 
     except Exception as e:
         console.print(f"[red]Error: {e}[/red]")
@@ -832,8 +954,12 @@ def preview_ssml(
 @app.command()
 def narrate(
     story_id: str = typer.Option(..., "--story-id", help="Story ID to narrate"),
-    voice: Optional[str] = typer.Option(None, "--voice", help="Manual voice override (e.g., american_male_young)"),
-    no_ssml: bool = typer.Option(False, "--no-ssml", help="Disable SSML markup (use plain text)"),
+    voice: Optional[str] = typer.Option(
+        None, "--voice", help="Manual voice override (e.g., american_male_young)"
+    ),
+    no_ssml: bool = typer.Option(
+        False, "--no-ssml", help="Disable SSML markup (use plain text)"
+    ),
 ):
     """Generate audio narration from a story."""
     try:
@@ -856,7 +982,9 @@ def narrate(
 
         # Check if already has audio
         if story.get("audio_file") and not voice:
-            console.print(f"[yellow]Story {story_id} already has audio: {story.get('audio_file')}[/yellow]")
+            console.print(
+                f"[yellow]Story {story_id} already has audio: {story.get('audio_file')}[/yellow]"
+            )
             regenerate = typer.confirm("Regenerate audio?")
             if not regenerate:
                 console.print("Cancelled.")
@@ -869,7 +997,9 @@ def narrate(
         story_text = story.get("text")
         if voice:
             # Manual override
-            voice_profile, voice_id = voice_selector.select_voice_profile(story_text, manual_override=voice)
+            voice_profile, voice_id = voice_selector.select_voice_profile(
+                story_text, manual_override=voice
+            )
             console.print(f"🗣️ Voice (manual): {voice_profile} ({voice_id})")
         else:
             # Auto-select
@@ -890,7 +1020,9 @@ def narrate(
         use_ssml = not no_ssml
         console.print("⏳ Connecting to Azure TTS...")
         if use_ssml:
-            console.print("[dim]Using SSML markup for expressiveness (1.2x pace, emphasis)[/dim]")
+            console.print(
+                "[dim]Using SSML markup for expressiveness (1.10x pace, emphasis)[/dim]"
+            )
         else:
             console.print("[dim]Using plain text (no SSML)[/dim]")
 
@@ -917,12 +1049,16 @@ def narrate(
         # Display success
         console.print(f"\n[green]✅ Audio generated successfully![/green]")
         console.print(f"💾 File: {audio_result['audio_file']}")
-        console.print(f"⏱️ Duration: {audio_result['duration_sec']} seconds (~{audio_result['duration_sec']//60}:{audio_result['duration_sec']%60:02d})")
+        console.print(
+            f"⏱️ Duration: {audio_result['duration_sec']} seconds (~{audio_result['duration_sec']//60}:{audio_result['duration_sec']%60:02d})"
+        )
         console.print(f"🎭 Voice: {voice_profile}")
 
         # Show SSML status
         if audio_result.get("used_ssml"):
-            console.print("[dim]✓ Generated with SSML (1.2x pace, emphasis, pauses)[/dim]")
+            console.print(
+                "[dim]✓ Generated with SSML (1.10x pace, emphasis, pauses)[/dim]"
+            )
         else:
             console.print("[dim]Generated with plain text (no SSML)[/dim]")
 
@@ -930,7 +1066,9 @@ def narrate(
 
     except ValueError as e:
         console.print(f"[red]Error: {e}[/red]")
-        console.print("[yellow]Make sure VOICE_LIVE_ENDPOINT and VOICE_LIVE_API_KEY are set in .env file[/yellow]")
+        console.print(
+            "[yellow]Make sure VOICE_LIVE_ENDPOINT and VOICE_LIVE_API_KEY are set in .env file[/yellow]"
+        )
         sys.exit(1)
     except Exception as e:
         console.print(f"[red]Unexpected error: {e}[/red]")
@@ -967,7 +1105,11 @@ def list_audio():
 
             table.add_row(
                 story.get("id"),
-                story.get("title")[:30] + "..." if len(story.get("title", "")) > 30 else story.get("title", ""),
+                (
+                    story.get("title")[:30] + "..."
+                    if len(story.get("title", "")) > 30
+                    else story.get("title", "")
+                ),
                 story.get("voice_profile", "unknown"),
                 duration_str,
                 story.get("audio_file", "").split("/")[-1],  # Just filename

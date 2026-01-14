@@ -73,7 +73,7 @@ def generate_ai_prompt(
         category = "revenge"
 
     # Build generation prompt
-    system_prompt = f'''You are a Reddit story prompt generator for r/ProRevenge and r/NuclearRevenge.
+    system_prompt = f"""You are a Reddit story prompt generator for r/ProRevenge and r/NuclearRevenge.
 
 Generate a realistic, first-person prompt for a revenge story that:
 1. Describes a specific situation (not generic)
@@ -100,13 +100,13 @@ Examples of BAD prompts (do NOT emulate):
 - "I want to get back at my boss for being mean." (no setup or leverage)
 - "Here's a long story about my entire life leading up to..." (too long)
 
-Generate ONE prompt now (text only, no preamble, no quotes, no explanation):'''
+Generate ONE prompt now (text only, no preamble, no quotes, no explanation):"""
 
     try:
         llm = ChatOpenAI(
             model=settings.openai_model,
             api_key=settings.openai_api_key,
-            temperature=0.9,  # High creativity for variety
+            temperature=0.93,  # High creativity for variety
             max_tokens=150,
         )
 
@@ -114,7 +114,7 @@ Generate ONE prompt now (text only, no preamble, no quotes, no explanation):'''
         prompt_text = response.content.strip()
 
         # Clean up response
-        prompt_text = prompt_text.strip('"\'')  # Remove quotes if present
+        prompt_text = prompt_text.strip("\"'")  # Remove quotes if present
         prompt_text = prompt_text.strip()
 
         logger.info(

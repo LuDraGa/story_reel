@@ -1,86 +1,327 @@
 {
   "stories": [
     {
-      "id": "s001",
-      "prompt_id": "p002",
-      "title": "3:33",
-      "text": "The first text came three weeks ago. I woke to the familiar buzz of my phone at exactly 3:33 AM, the blue light cutting through my dark bedroom. Half-asleep, I grabbed it, expecting a wrong number or spam.\n\nThe message was from my own number. Tomorrow's date. Nothing else.\n\nI convinced myself it was a glitch. Phones do weird things. I went back to sleep.\n\nBut it happened again the next night. And the next. Always 3:33 AM. Always tomorrow's date. Always from my number.\n\nI tried everything. Changed my password. Factory reset. Got a new SIM card. The messages kept coming.\n\nThen I started noticing something else. The dates in the messages were always significant. The day I got that promotion. The day I met Sarah at the coffee shop. The day my mom called with her diagnosis.\n\nWhoever was sending these knew my life. Knew what mattered. And they were using my own number to tell me.\n\nLast night, I stayed awake waiting. 3:32 AM. My palms were sweating, phone clutched in my hand. Every second felt like an hour.\n\n3:33 AM.\n\nThe phone buzzed. My number. Tomorrow's date.\n\nBut this time, there were words underneath: \"I'm sorry.\"\n\nMy hands trembled as I stared at the screen. Sorry for what? What happens tomorrow? I typed back: \"Who are you? What are you sorry for?\"\n\nThe response came instantly: \"You'll understand at 3:33.\"\n\nI didn't sleep. How could I? I spent the day in a fog, jumping at every sound, checking my phone every few minutes. Sarah asked if I was okay. I lied and said I was fine.\n\nNow it's 3:32 AM again. Tomorrow has become today. I'm sitting in my living room, every light on, phone on the coffee table in front of me.\n\nThirty seconds.\n\nI can hear my heartbeat in my ears. The clock on my phone ticks over.\n\n3:33 AM.\n\nNo buzz. No message.\n\nI pick up the phone, unlock it. Nothing. I open my messages. The conversation with my own number is gone. Completely deleted. Like it never existed.\n\nThen I hear it. A buzz. But not from my phone.\n\nIt's coming from the basement.\n\nThe previous owner's phone. The one I found buried in the wall during renovations. The one I threw in a box and forgot about.\n\nI open the basement door. The buzzing is louder now, echoing up the stairs. I descend slowly, each step creaking.\n\nThe phone is glowing in the box, still plugged into nothing, battery long dead. But it's on.\n\nOne message on the screen: \"I'm sorry I couldn't warn you in time.\"\n\nI hear the footsteps behind me the moment before everything goes dark.",
-      "word_count": 521,
-      "perspective": "first_person",
-      "category": "horror",
-      "generated_date": "2026-01-10T10:00:00Z",
-      "voice_profile": "american_male_young",
-      "voice_id": "en-US-AndrewMultilingualNeural",
-      "audio_file": null,
-      "audio_duration_sec": null
-    },
-    {
-      "id": "s002",
-      "prompt_id": "p004",
-      "title": "The Pursuit",
-      "text": "Ship Log, Galactic Survey Vessel Qix'tar:\n\nWe've been monitoring the human hunting party for six standard rotations now. They call it a \"marathon.\"\n\nOur xenobiologist is convinced they're demonstrating a threat display. Our tactical officer thinks it's a military drill. I think they're insane.\n\nThe humans don't run fast. Our species can sprint at twice their speed. But they don't stop. They just... keep going. For hours. Their prey has long since collapsed or escaped, yet they continue.\n\nI've studied predators across seventeen systems. None behave like this.\n\nDay 12: We attempted first contact with a human hunting party in the Terran African sector. They were pursuing a large ungulate across open savanna. Temperature: 38 degrees Celsius. Our environmental suits were at maximum cooling.\n\nThe humans wore minimal covering. Water dripped from their skin\u2014an apparent cooling mechanism. They carried primitive projectiles but hadn't used them.\n\n\"Why don't you kill it?\" our translator asked.\n\n\"Not tired enough yet,\" the lead human replied, not breaking stride.\n\nThe prey animal was exhausted, tongue lolling, legs shaking. It couldn't run anymore. The humans simply walked up to it and ended it quickly.\n\n\"Your prey is faster than you,\" I observed.\n\n\"Everything is,\" the human said. \"But nothing can outlast us. We're persistent.\"\n\nDay 47: I've reviewed the data. Humans evolved this way. While other predators developed speed, strength, or venom, humans developed something more terrifying: they evolved to never stop.\n\nTheir skeletal structure is optimized for bipedal endurance. Their respiratory and circulatory systems are engineered for sustained output. They possess more sweat glands than any species we've catalogued\u2014allowing them to regulate temperature while moving indefinitely.\n\nThey don't chase prey until it's caught. They chase it until it dies of exhaustion.\n\nDay 89: We shared our findings with the Galactic Council. Most species found it disturbing. The Zephrim representative asked: \"What happens if humans decide to hunt... us?\"\n\nThe chamber fell silent.\n\n\"They already are,\" our intelligence officer said quietly. \"We've detected their ships on the edge of our territory. They've been following us for three weeks. We keep jumping to new systems. They keep following.\"\n\n\"Have they fired weapons?\" the Council asked.\n\n\"No. They're just... following. At a distance. Always there. We can't shake them.\"\n\nI understand now. Humans don't need to be faster. They don't need to be stronger. They just need to be more patient than you. More persistent.\n\nThey'll follow you until you're tired. Until you make a mistake. Until you can't run anymore.\n\nAnd then they'll be right there, walking steadily toward you, not even breathing hard.\n\nFinal Log Entry: We're requesting immediate asylum at the nearest Council station. The human ships are still following. We've been running for six months.\n\nWe're exhausted.\n\nThey're not.",
-      "word_count": 519,
-      "perspective": "first_person",
-      "category": "sci-fi",
-      "generated_date": "2026-01-10T10:15:00Z",
-      "voice_profile": "british_female_young",
-      "voice_id": "en-GB-SoniaNeural",
-      "audio_file": null,
-      "audio_duration_sec": null
-    },
-    {
-      "prompt_id": "p001",
-      "title": "The Revenge",
-      "text": "I was living what I thought was a picture-perfect life. Five years with my partner felt like a lifetime of love and laughter. We had built a cozy little home together, and my best friend was practically family. But there was a nagging feeling in my gut that I couldn\u2019t shake, like a shadow lurking just below the surface.\n\nOne evening, while I was out running errands, I spotted them. My partner and my best friend at a caf\u00e9, laughing and leaning in close\u2014too close. I froze, heart pounding, as I watched the way she brushed her fingers against his arm. It felt like someone had plunged a knife into my chest. I turned on my heel and left, the silence of the car ride home deafening.\n\nI wanted to confront them. I wanted to scream and cry and demand answers. But I knew if I did, I\u2019d only be opening myself up to their defenses, their excuses. So, I decided to play the long game. I spent the next three months gathering evidence, documenting every secretive text, every late-night hangout, and every suspicious alibi. My heart ached with every piece of information I uncovered, but I was determined. They wouldn\u2019t get away with this.\n\nI set up a fake social media account to keep an eye on my best friend\u2019s posts. I learned the ins and outs of their routine. I saw them share intimate moments online, all the while I was left in the dark, blissfully unaware. The betrayal cut deeper with every image that scrolled past my feed. I felt like a ghost in my own life.\n\nBut what they didn\u2019t know was that I had a hidden advantage. My partner had always taken me for granted, thinking I was just an average worker at my job. What he didn\u2019t realize was that I was actually working on a startup in my spare time\u2014an app that revolutionized how people connected in social settings. I had been keeping it under wraps, waiting for the right moment to launch. And now, with the betrayal fresh in my mind, the app would be everything I needed to make my mark.\n\nFast forward three months later, I had everything I needed: solid proof of their relationship, along with the launch of my app. I rented an upscale event space and invited our closest friends, saying it was a celebration for my \u201cnew project.\u201d I could hardly contain my excitement and rage as I prepared for the grand reveal.\n\nThe night of the launch, my heart raced. I could see the confusion on their faces when they walked in, my partner and my best friend, both completely unsuspecting. The atmosphere buzzed with excitement, and I felt the energy shift the moment I took the stage. I introduced my app, explaining how it worked\u2014how it allowed users to connect more meaningfully, while maintaining a fun and interactive environment.\n\nAnd then, with a slight smirk, I projected a slideshow on the wall behind me. There were the photos\u2014intimate moments I had captured over the past months. My partner and my best friend, laughing, flirting. Gasps filled the room; the weight of their betrayal hung heavy in the air. \n\n\"I guess I should have called this \u2018Connecting with Your Best Friend\u2019s Partner,\u2019\" I quipped, letting the laughter and shock ripple through the crowd. My partner\u2019s face turned pale as realization dawned on him. My best friend looked like she was about to faint. I basked in the moment, feeling the satisfaction of watching their world unravel.\n\nBy the time the applause subsided, I had made my point, and there was no hiding from the truth. My partner and my best friend tried to salvage their dignity, but the damage was done. I could see the shame written all over their faces. I felt liberated, like I had shed a heavy weight.\n\nAs I walked away from the chaos that night, I knew I had turned the pain of betrayal into something beautiful. I launched my app successfully, and as word spread, so did my connections. A few months later, I was approached by investors who believed in my vision. They wanted to buy into my dream, and just like that, my life took a turn I never expected.\n\nIn the end, they both lost everything\u2014each other, my trust, and their reputations. And I? I walked away with a thriving business and the knowledge that I had turned my pain into power. I learned that sometimes, the best revenge is not just to expose others, but to rise above and thrive without them.",
-      "word_count": 767,
-      "perspective": "first_person",
-      "category": "revenge",
-      "generated_date": "2026-01-11T01:25:42.959969",
-      "voice_profile": "british_female_young",
-      "voice_id": "en-GB-SoniaNeural",
-      "audio_file": "output/audio/s003_20260111_023524.wav",
-      "audio_duration_sec": 255,
-      "id": "s003"
-    },
-    {
-      "prompt_id": "p002",
+      "prompt_id": "p007",
       "title": "The Reveal",
-      "text": "I walked into the glossy showrooms of the luxury car dealership, the scent of leather and polished chrome wrapping around me. I was dressed casually in jeans and a t-shirt, an outfit that had served me well while running my startup. But the moment I stepped through the glass doors, I felt the judgment in the air. \n\n\u201cCan I help you?\u201d The salesman\u2019s tone dripped with condescension, his eyes barely flicking up from his tablet. \u201cWe have plenty of options for\u2026 those looking for a less expensive ride.\u201d \n\nI clenched my jaw. Did he really think I couldn\u2019t buy one of these cars? The audacity was staggering. I pushed down the anger rising inside me; I wasn\u2019t here to make a scene. I wanted control of the situation\u2014not chaos. \n\nI took a deep breath, letting the sound of a nearby coffee machine drown out my frustration. \u201cActually, I\u2019m looking to buy three cars today.\u201d \n\nThe salesman chuckled, cutting my words short. \u201cSure, buddy. Let me show you our selection of... hatchbacks.\u201d \n\nI had just sold my company for eight million dollars. I could buy one of these cars for each day of the week if I wanted. But instead of lashing out like I wanted to, I stayed calm. I felt a surge of determination. This man had underestimated me, but that was his mistake, not mine. \n\nAs I looked around, my gaze fell on a sleek black sports car. It radiated power and precision, much like my approach to business. \u201cI\u2019ll take a look at that one,\u201d I said, gesturing toward it. \n\nThe salesman rolled his eyes. \u201cYou really think that\u2019s your price range? Here, let me show you the used lot.\u201d \n\nThe ambient hum of the office felt deafening. I could see other customers glancing over, sensing the tension. \u201cI think I\u2019ll be fine with this one,\u201d I insisted, my voice steady. \n\nAs I leaned against the car, I noticed the sales manager observing from afar, a slight frown creasing his brow. I had to act fast. \u201cExcuse me,\u201d I said, producing my phone. \u201cI\u2019ll just call my accountant to confirm the funds. Oh, and he\u2019ll want to know about the sales strategy we discussed. You know, the one that\u2019s about to make this dealership the top seller in the region.\u201d\n\nThe salesman's face paled. \u201cWait, what?\u201d \n\nI dialed the number. \u201cHi, can you remind me how many cars I\u2019m purchasing today? Oh, and the sales manager will want to hear it from you.\u201d \n\nI could feel the shift in the room. The buzz of the coffee machine faded into the background as the salesman\u2019s bravado crumbled. \u201cMaybe we can work something out, after all\u2026\u201d \n\n\u201cNo need,\u201d I said, my voice icy calm. \u201cI just want your boss to know how you treated me. Because I\u2019m sure I won\u2019t be the only one hearing about this.\u201d \n\nIn that moment, the door swung open, and the sales manager approached with a forced smile. \u201cEverything alright here?\u201d \n\nI stood tall, meeting his gaze. \u201cYour salesman made some assumptions about my ability to purchase cars. Perhaps you\u2019d like to discuss it with him?\u201d \n\nThe blood drained from the salesman\u2019s face as the manager\u2019s smile faded. \u201cLet\u2019s talk in my office.\u201d \n\nAs they walked away, I felt a weight lift. I hadn\u2019t lost control; I\u2019d regained it. All I wanted was to make a fair deal, but sometimes people need a lesson in respect. \n\nI turned on my heel and walked out, a quiet smile creeping onto my face. They learned the hard way that treating someone with disdain could cost them the biggest sale of the year.",
-      "word_count": 606,
+      "text": "Every Monday morning, the letters would arrive without fail. Crisp, white envelopes with my name neatly typed on their fronts. Inside, an enduring litany of complaints: unsightly trash cans, unkempt balcony, noise disturbances that echoed throughout the building. All attributed to me. The signature at the bottom, Mrs. Eleanor Cartwright, was always the same.\n\nHer voice was like nails on a chalkboard, resonating through the walls. \"You simply must do something about that eyesore of a balcony,\" she would declare loudly to anyone within earshot. It was clear: she thrived in chaos, her existence defined by the turmoil she could stir in others.\n\nBut what she didn\u2019t know was that her endless complaints were about to meet their match. I had just bought the entire building, a fact I had kept deliberately quiet. Instead of reacting to her provocations, I systematically gathered evidence of her false accusations. I documented every baseless claim, every instance of her meddling, and calmly waited for the right moment.\n\nThe day finally came when her lease was due for renewal. I drafted the new terms with precision, each clause a mirror to her own behavior. The noise violations she fabricated were now policies she had to adhere to. The trash disposal rules she accused me of flouting were now her responsibilities to maintain under threat of eviction.\n\nWhen she received the new lease terms, her eyes widened with disbelief. \"This can't be right,\" she stammered, a hint of panic creeping into her voice. But it was right, and it was just.\n\nMrs. Cartwright\u2019s downfall was orchestrated by her very own hands. Her penchant for chaos had crafted her fate with more precision than I could have ever planned. As she packed up her belongings, the building sighed in relief, the echoes of her complaints fading into silence.\n\nI reclaimed my dignity without a word, my actions speaking louder than any confrontation could. As I walked through the now tranquil halls, the satisfaction was not in her departure, but in the restored order of my home. Justice had prevailed, meticulously, without gloating.\n\nThe final step was a quiet one. I returned to my apartment, the air clear and calm, and sat down with a cup of tea. The balance restored, I savored the calm like a long-lost friend.",
+      "word_count": 382,
       "perspective": "first_person",
       "category": "underdog",
       "framework": {
         "archetype": "The Ruler",
         "plot": "Overcoming the Monster",
-        "structure": "The Snowball (Escalation)",
-        "trope_pack": "Secret Rich / Hidden Power"
+        "structure": "Kish\u014dtenketsu (The Twist)",
+        "trope_pack": "Secret Rich / Hidden Power",
+        "setting": "Residential apartment/building"
       },
       "compliance": {
         "compliance_score": 0.8,
         "checks": {
           "archetype_presence": true,
-          "word_count_range": true,
-          "dialogue_present": false,
+          "word_count_range": false,
+          "dialogue_present": true,
           "no_banned_phrases": true,
           "first_person": true
         },
         "issues": [
-          "Not enough dialogue: 0 lines (target: 2-4)"
+          "Story too short: 382 words (target: 450-600)",
+          "Overall quality 77.0% below minimum 90%",
+          "Narrative punch 50.0% below minimum 85%"
         ],
-        "passed": true
+        "passed": false,
+        "quality_gate_failed": true
       },
-      "generated_date": "2026-01-12T00:07:05.099777",
+      "quality_metrics": {
+        "compliance_score": 0.8,
+        "tone_preservation_score": 1.0,
+        "narrative_punch_score": 0.5,
+        "overall_quality": 0.7700000000000001
+      },
+      "generated_date": "2026-01-13T02:17:53.840808",
+      "retry_count": 2,
+      "total_versions": 2,
+      "best_version_used": 1,
       "voice_profile": null,
       "voice_id": null,
       "audio_file": null,
       "audio_duration_sec": null,
-      "id": "s004"
+      "style_map": {
+        "voice_id": "en-US-AriaNeural",
+        "global_style": "narration-professional",
+        "sections": [
+          {
+            "paragraph_index": 0,
+            "style": "unfriendly",
+            "reasoning": "The tone reflects cold dissatisfaction and tension from ongoing complaints."
+          },
+          {
+            "paragraph_index": 1,
+            "style": "narration-professional",
+            "reasoning": "JSON parse error, using default"
+          },
+          {
+            "paragraph_index": 2,
+            "style": "unfriendly",
+            "reasoning": "The tone reflects cold satisfaction and calculated moves in a revenge context."
+          },
+          {
+            "paragraph_index": 3,
+            "style": "unfriendly",
+            "reasoning": "The tone reflects cold satisfaction and calculated revenge in the narrative."
+          },
+          {
+            "paragraph_index": 4,
+            "style": "angry",
+            "reasoning": "The character experiences disbelief and panic, indicating a tense emotional state."
+          },
+          {
+            "paragraph_index": 5,
+            "style": "unfriendly",
+            "reasoning": "The tone reflects cold satisfaction in Mrs. Cartwright's downfall and chaos."
+          },
+          {
+            "paragraph_index": 6,
+            "style": "unfriendly",
+            "reasoning": "The tone reflects cold satisfaction and calculated resolution in a revenge story."
+          },
+          {
+            "paragraph_index": 7,
+            "style": "chat",
+            "reasoning": "The tone is calm and reflective, suitable for savoring a moment of peace."
+          }
+        ]
+      },
+      "id": "s019",
+      "prompt_source": "file"
+    },
+    {
+      "prompt_id": "p008",
+      "title": "The Underdog",
+      "text": "The soft buzz of chatter and the gentle clinking of cutlery formed a comforting backdrop as I moved through the restaurant. My footsteps were silent against the polished wooden floors, each step measured, precise. This place was mine\u2014a dream realized with grit and quiet determination. But I wasn\u2019t here just to savor the success. Not today.\n\nTwo years ago, I was here, in their position, feeling small. My ex had left me, parading their new partner around town as \"someone more successful.\" The whispers followed me like shadows, each one a reminder of my supposed failure. But I held those words close, letting them fuel the fire that burned within. Failure, after all, was just a whisper away from opportunity.\n\nNear the corner, beneath the warm glow of the pendant lights, I noticed them. My ex, sitting elegantly with their new partner. They hadn\u2019t seen me yet, too engrossed in themselves to notice the quiet owner weaving through their world.\n\nI approached their table with a calm exterior, the kind you cultivate with years of practice, and stopped a few paces away. The moment they looked up, recognition flickered across their face, followed by a cascade of emotions. Surprise. Apprehension. A flicker of embarrassment, perhaps. But I waited, allowing the moment to unfurl naturally.\n\n\u201cEnjoying everything?\u201d I asked, my voice steady, just loud enough to be heard over the ambient music. My ex\u2019s partner glanced between us, curiosity piqued, but I kept my gaze steady on my ex.\n\n\u201cOh, it\u2019s\u2026 it\u2019s good,\u201d they stammered, trying to regain composure, still grappling with the realization. I nodded, a small, controlled smile playing at my lips.\n\n\u201cI\u2019m pleased. We aim to make every visit memorable,\u201d I replied, gesturing subtly around. It wasn\u2019t just a restaurant; it was a testament to what perseverance could achieve. They were seated in the manifestation of what they deemed impossible for me.\n\nFor a moment, I allowed the silence to hang between us, punctuated by the soft murmur of the other diners. It was a deliberate pause, a chance for them to absorb the situation fully. I didn\u2019t need to say anything else. The truth was already laid bare, clear as crystal. Their assumptions had been undone, not by my words, but by the reality they couldn\u2019t ignore.\n\nAfter a beat, they nodded, a silent acknowledgment of the turnaround. \u201cCongratulations,\u201d my ex offered, finally. It was a brittle concession, but I accepted it with a gracious nod. There was no need for anything more; the moment spoke volumes.\n\n\u201cThank you. I hope you enjoy your meal,\u201d I said, turning away, leaving them to the realization that had shifted the balance. My heart was calm, my spirit unburdened. This wasn\u2019t a victory lap; it was simply a return to equilibrium.\n\nAs I walked back to the kitchen, the warmth of the restaurant enveloped me, a testament to quiet resilience. Today, I reclaimed not just dignity, but a sense of self-worth that had been questioned once, but never again.",
+      "word_count": 499,
+      "perspective": "first_person",
+      "category": "comeback",
+      "framework": {
+        "archetype": "The Hero",
+        "plot": "Rags to Riches",
+        "structure": "The Snowball (Escalation)",
+        "trope_pack": "Secret Come-Up",
+        "setting": "Restaurant/Cafe setting"
+      },
+      "compliance": {
+        "compliance_score": 0.8,
+        "checks": {
+          "archetype_presence": false,
+          "word_count_range": true,
+          "dialogue_present": true,
+          "no_banned_phrases": true,
+          "first_person": true
+        },
+        "issues": [
+          "Archetype 'The Hero' not clearly represented (desire/fear should appear 2+ times)",
+          "Overall quality 47.0% below minimum 90%",
+          "Tone preservation 40.0% below minimum 70%",
+          "Narrative punch 10.0% below minimum 85%"
+        ],
+        "passed": false,
+        "quality_gate_failed": true
+      },
+      "quality_metrics": {
+        "compliance_score": 0.8,
+        "tone_preservation_score": 0.4,
+        "narrative_punch_score": 0.1,
+        "overall_quality": 0.4700000000000001
+      },
+      "generated_date": "2026-01-13T02:18:48.374743",
+      "retry_count": 1,
+      "total_versions": 1,
+      "best_version_used": 0,
+      "voice_profile": null,
+      "voice_id": null,
+      "audio_file": null,
+      "audio_duration_sec": null,
+      "style_map": {
+        "voice_id": "en-US-AriaNeural",
+        "global_style": "narration-professional",
+        "sections": [
+          {
+            "paragraph_index": 0,
+            "style": "narration-professional",
+            "reasoning": "JSON parse error, using default"
+          },
+          {
+            "paragraph_index": 1,
+            "style": "narration-professional",
+            "reasoning": "The tone reflects introspection and calculated determination in the setup phase."
+          },
+          {
+            "paragraph_index": 2,
+            "style": "unfriendly",
+            "reasoning": "The tone conveys cold satisfaction and tension in a revenge context."
+          },
+          {
+            "paragraph_index": 3,
+            "style": "narration-professional",
+            "reasoning": "JSON parse error, using default"
+          },
+          {
+            "paragraph_index": 4,
+            "style": "unfriendly",
+            "reasoning": "The tone reflects cold satisfaction and tension in the confrontation."
+          },
+          {
+            "paragraph_index": 5,
+            "style": "unfriendly",
+            "reasoning": "The tone reflects cold satisfaction and tension in a revenge context."
+          },
+          {
+            "paragraph_index": 6,
+            "style": "unfriendly",
+            "reasoning": "The tone conveys cold satisfaction and calculated achievement in a revenge context."
+          },
+          {
+            "paragraph_index": 7,
+            "style": "unfriendly",
+            "reasoning": "The tone reflects cold satisfaction and calculated tension in a revenge context."
+          },
+          {
+            "paragraph_index": 8,
+            "style": "unfriendly",
+            "reasoning": "The moment conveys cold satisfaction and a brittle acknowledgment of defeat."
+          },
+          {
+            "paragraph_index": 9,
+            "style": "unfriendly",
+            "reasoning": "The tone reflects cold satisfaction and calculated moves in a revenge context."
+          },
+          {
+            "paragraph_index": 10,
+            "style": "narration-professional",
+            "reasoning": "JSON parse error, using default"
+          }
+        ]
+      },
+      "id": "s020",
+      "prompt_source": "file"
+    },
+    {
+      "prompt_id": "p009",
+      "title": "Stolen Credit",
+      "text": "\u201cAnd that, dear team, was how I revolutionized the entire project.\u201d Her voice sliced through the meeting room, crisp as freshly cut glass. I sat quietly at the end of the long conference table, the fluorescent lights buzzing softly overhead, my fingertips pressed lightly against a stack of meticulously organized papers.\n\nRewind. Three months earlier. I was hunched over my desk, the surface a chaos of half-drunk coffee cups and hastily scribbled notes. The project was mine, my brainchild, born from countless late nights and caffeine-fueled epiphanies. But every time I stepped into a meeting, she was there, ready to intercept my ideas the moment they left my lips, spinning them into something she claimed as her own.\n\nMy heart pounded with a mix of frustration and determination, but I knew better than to explode. Instead, I paused. I decided. I would not be the pawn she expected me to be. I began the slow, deliberate process of documenting everything\u2014emails, drafts, even audio recordings of our discussions. Each piece of evidence was another layer of armor.\n\nThen, the offer came from a rival company. A promotion, more responsibility, and a chance to escape the shadow she cast. I played my cards close, keeping my decision tucked safely away. The timing was too perfect to rush.\n\nAs my last day approached, I watched her prepare for her performance review, confidence oozing from every pore. I felt a quiet satisfaction, not from a place of revenge, but from knowing the truth would soon come to light.\n\nIn that final meeting, as she paraded my work as her own, I waited for the right moment. My heart was steady, my mind focused. I pushed my chair back, the legs scraping softly against the carpet. All eyes turned to me.\n\n\u201cActually,\u201d I began, my voice steady yet commanding, \u201cI have something to add.\u201d\n\nI laid out the papers, each page a testament to the truth she had tried to bury. The room was silent, the air thick with anticipation. Her eyes, wide with disbelief, darted from the documents to our boss. I watched her composure falter, each piece of evidence another chisel blow to her facade.\n\nOur boss, a stern yet fair figure, took each sheet from my hand, examining them with meticulous care. The silence stretched, taut and pregnant with consequence. Her downfall was not my triumph but a necessary step toward justice.\n\nFinally, he looked up, his gaze piercing through the tension. \u201cThank you for bringing this to my attention.\u201d A simple acknowledgment, but laden with weight.\n\nAs the meeting concluded, I gathered my things quietly. There was no need for gloating; the precision of my actions spoke volumes. As I left the conference room, a hum of whispers followed, the sound of a chapter closing.\n\nI stepped into the elevator, the steel doors reflecting my calm exterior. The truth had prevailed, not by force or anger, but through careful, calculated competence. As the doors closed, I felt the weight of the past lift, leaving space for new beginnings.",
+      "word_count": 507,
+      "perspective": "first_person",
+      "category": "workplace_revenge",
+      "framework": {
+        "archetype": "The Sage",
+        "plot": "Overcoming the Monster",
+        "structure": "The Cold Open (In Media Res)",
+        "trope_pack": "Credit Thief Reversal",
+        "setting": "Corporate office environment"
+      },
+      "compliance": {
+        "compliance_score": 1.0,
+        "checks": {
+          "archetype_presence": true,
+          "word_count_range": true,
+          "dialogue_present": true,
+          "no_banned_phrases": true,
+          "first_person": true
+        },
+        "issues": [
+          "Overall quality 77.5% below minimum 90%",
+          "Narrative punch 35.0% below minimum 85%"
+        ],
+        "passed": false,
+        "quality_gate_failed": true
+      },
+      "quality_metrics": {
+        "compliance_score": 1.0,
+        "tone_preservation_score": 0.9,
+        "narrative_punch_score": 0.35,
+        "overall_quality": 0.775
+      },
+      "generated_date": "2026-01-13T02:50:03.575708",
+      "retry_count": 1,
+      "total_versions": 1,
+      "best_version_used": 0,
+      "voice_profile": null,
+      "voice_id": null,
+      "audio_file": null,
+      "audio_duration_sec": null,
+      "style_map": {
+        "voice_id": "en-US-AriaNeural",
+        "global_style": "narration-professional",
+        "sections": [
+          {
+            "paragraph_index": 0,
+            "style": "unfriendly",
+            "reasoning": "The tone reflects cold satisfaction and calculated moves in the revenge context."
+          },
+          {
+            "paragraph_index": 1,
+            "style": "narration-professional",
+            "reasoning": "The tone is tense and reflective, suitable for setting up the revenge story."
+          },
+          {
+            "paragraph_index": 2,
+            "style": "narration-professional",
+            "reasoning": "JSON parse error, using default"
+          },
+          {
+            "paragraph_index": 3,
+            "style": "narration-professional",
+            "reasoning": "The tone is calm and calculated, fitting the setup phase of a revenge story."
+          },
+          {
+            "paragraph_index": 4,
+            "style": "unfriendly",
+            "reasoning": "The tone conveys cold satisfaction and calculated moves in a revenge context."
+          },
+          {
+            "paragraph_index": 5,
+            "style": "unfriendly",
+            "reasoning": "The tone conveys cold satisfaction and tension during a confrontation."
+          },
+          {
+            "paragraph_index": 6,
+            "style": "angry",
+            "reasoning": "The commanding tone suggests confrontation and intensity in a revenge context."
+          },
+          {
+            "paragraph_index": 7,
+            "style": "angry",
+            "reasoning": "The tension and confrontation suggest a strong emotional response, fitting for revenge."
+          },
+          {
+            "paragraph_index": 8,
+            "style": "narration-professional",
+            "reasoning": "JSON parse error, using default"
+          },
+          {
+            "paragraph_index": 9,
+            "style": "unfriendly",
+            "reasoning": "The tone conveys cold satisfaction and tension in the acknowledgment."
+          },
+          {
+            "paragraph_index": 10,
+            "style": "unfriendly",
+            "reasoning": "The tone reflects cold satisfaction and calculated moves after a tense meeting."
+          },
+          {
+            "paragraph_index": 11,
+            "style": "hopeful",
+            "reasoning": "The character feels a sense of relief and new beginnings after overcoming the past."
+          }
+        ]
+      },
+      "id": "s021",
+      "prompt_source": "file"
     },
     {
       "prompt_id": "p003",
       "title": "Exposed",
-      "text": "Every day at 5 PM, like clockwork, I would shut down my laptop, lock my desk drawer, and stroll out of the office. No exceptions. My boss had drilled it into us: \"9 to 5, people! That's how we operate.\" He was the kind of micromanager who checked the time on his watch before checking our progress, as if the seconds were slipping through our fingers like sand. \n\nI get it\u2014structure is important. But as weeks passed, I noticed something troubling. The project we were working on was spiraling. Clients were frustrated, deadlines were slipping, and everyone was stressed. But not me. I had my routine. You could say I was living in the moment, savoring those precious few hours after work. But there was a nagging thought in the back of my mind: Was I being boring? Was I letting my team down?\n\nSo on a Thursday, right in the middle of a client call, I stopped. \"I\u2019m sorry, but it\u2019s 5 PM. We\u2019ll need to continue this tomorrow.\" The stunned silence on the other end was almost deafening. The client stammered, \"But we need answers now!\" I hung up, heart racing, but I\u2019d followed the rules. Above all, I feared being the one who broke them.\n\nThe next morning, I took a deep breath. The boss was in full swing, his voice booming through the office, \u201cWe need to fix this disaster!\u201d The whole team was on edge. But instead of joining the frantic attempts to salvage the project, I decided to stick to my guns. Every time the clock struck five, I\u2019d log off\u2014mid-sentence, mid-panic. The chaos only escalated. My colleagues shot me looks that screamed desperation. \"We can\u2019t afford to lose clients!\" they whispered.\n\nI felt the pressure mounting, but something shifted in me. I realized my boss thrived on that chaos. He loved being the problem-solver, the hero\u2014while we were left to clean up his mess. The fear of being boring faded. What if I could turn the tables? \n\nI started documenting everything: missed deadlines, frantic emails, and ignored client concerns. I cataloged every moment of stress everyone else was under because of the rigid hours. I also noted my adherence to the 5 PM rule, how I never took calls after hours, how it wasn't just unreasonable but downright detrimental to the project, practically a death knell.\n\nThen came the day of the big meeting. My boss strutted in, confident that he could charm the clients back. I raised my hand, \u201cActually, we\u2019ve been working under some pretty strict guidelines. Let me show you the impact that\u2019s had.\u201d I presented my findings, the data laid out, and the expressions on everyone\u2019s faces changed. My boss\u2019s poise slipped a notch. \u201cBut... we all agreed to it.\u201d \n\nThe room filled with murmurs. The clients were nodding, realizing they weren\u2019t the only ones frustrated. As the tension peaked, I leaned back, quiet and calm. My heart raced, but my mind was clear. The monster wasn\u2019t just the failing project\u2014it was the system we were trapped in. And I was about to expose it.\n\nIn the end, my boss\u2019s insistence on rigid hours had backfired spectacularly. The clients turned their backs, and his authority crumbled as the truth unfolded. \u201cYou can\u2019t blame the team for your decisions,\u201d someone said. It was like watching a giant sandcastle wash away with the tide.\n\nI didn\u2019t need to gloat. I took a deep breath, feeling the weight lift as I reclaimed my own time. I walked out of that meeting with my head held high, knowing I\u2019d fought my own battle and won. As I stepped back into the office, a quiet realization washed over me: Sometimes, living in the moment means standing up for what\u2019s right, even when the clock strikes five.",
-      "word_count": 632,
+      "text": "I never saw myself as a rebel, just a playful spirit in a world of suits and ties. But when Craig, my micromanaging boss, laid down his rigid edict\u2014strictly 9-to-5 work hours\u2014I knew he was about to play a game he couldn't win.\n\n\"Nine sharp, everyone,\" Craig would bark, his eyes scanning for dissent like a hawk. \"And not a minute past five.\"\n\nAt first, it was just an inconvenience, a minor annoyance at best. But soon, it escalated. The project started slipping through our fingers like sand, deadlines looming like dark clouds. The problem? Nobody could stay a minute past five, not even when clients demanded our attention. It was chaos wrapped in a strict schedule.\n\nI decided to play by Craig's rules, but with precision. Every day, I meticulously documented our progress\u2014or lack thereof. I noted every time a client call was cut short or a task left unfinished. I made sure every email ended with, \"We will resume this conversation tomorrow at 9 AM,\" as if I were signing off an official memo. My resolve was as crisp as the paper trail I was building.\n\nThe office buzzed with frustration as we watched opportunities slip away, tethered by the chains of the clock. I calmly waited, collecting evidence like a detective preparing for a trial. My colleagues whispered their concerns, their voices a low hum of discontent, but I kept my focus sharp.\n\nThe day came when a major client meeting was scheduled for 4:30 PM. Craig, oblivious to the irony, insisted I handle it. I dialed in, my voice steady and professional, as the conversation flowed. But as the clock ticked towards five, I felt the tension rise like a tide.\n\n\"Well, it's been a pleasure discussing this,\" I said, glancing at the clock. \"But I'll have to continue this tomorrow.\" The client paused, confused. \"What do you mean?\"\n\n\"It's five o'clock,\" I replied, my tone cool and unwavering. \"Company policy.\"\n\nSilence hung in the air, heavy and bewildered. I heard Craig's footsteps approach, the sound of his polished shoes tapping against the floor like a metronome. He stood there, eyes wide with disbelief as I ended the call.\n\nThe aftermath was swift. Craig's face was a canvas of frustration, painted in red and disbelief. \"What on earth were you thinking?\" he sputtered.\n\nI calmly presented my meticulous records, each detail a nail in the coffin of his inflexibility. \"I followed your rules, Craig,\" I said, my voice steady as I laid out the evidence. \"Exactly as you dictated.\"\n\nHe stood there, undone by his own rigidity, the very rules he enforced now his undoing. The office watched, a silent jury to the unfolding drama. \n\nIn the days that followed, the rules relaxed, a newfound flexibility breathing life back into our work. Craig's grip loosened, and with it, the tension that had strangled our creativity. I continued my work, no gloating, just a quiet satisfaction in knowing I had played the game with precision.\n\nAs I walked out of the office that day, the cool air greeted me like an old friend. I felt lighter, my steps purposeful. Justice, I realized, was best served with a touch of elegance and a dash of humor.\n\nTo seal the victory, I stopped by the local bakery and bought a cake, inscribed with \"9-to-5\" in bold frosting. The next morning, I placed it in the break room, a sweet reminder of our triumph. Craig passed by, catching a glimpse of the cake, his eyes narrowing before a reluctant smile broke through. The office erupted in laughter, a shared moment of understanding. \n\nWith a wink to my colleagues, I knew the battle was won not just with documents, but with a spirit that danced around the rigidity, turning the chains of time into a melody we could all enjoy.",
+      "word_count": 639,
       "perspective": "first_person",
       "category": "workplace_revenge",
       "framework": {
@@ -93,38 +334,125 @@
       "compliance": {
         "compliance_score": 0.8,
         "checks": {
-          "archetype_presence": false,
+          "archetype_presence": true,
           "word_count_range": true,
-          "dialogue_present": true,
+          "dialogue_present": false,
           "no_banned_phrases": true,
           "first_person": true
         },
         "issues": [
-          "Archetype 'The Jester' not clearly represented (desire/fear should appear 2+ times)"
+          "Too much dialogue: 12 lines (target: 2-4)"
         ],
         "passed": true
       },
       "quality_metrics": {
         "compliance_score": 0.8,
-        "tone_preservation_score": 0.1,
-        "narrative_punch_score": 0.35000000000000003,
-        "overall_quality": 0.45500000000000007
+        "tone_preservation_score": 1.0,
+        "narrative_punch_score": 0.6000000000000001,
+        "overall_quality": 0.8000000000000002
       },
-      "generated_date": "2026-01-12T00:31:29.479997",
-      "retry_count": 0,
-      "total_versions": 1,
-      "best_version_used": 0,
+      "generated_date": "2026-01-13T16:12:12.131272",
+      "retry_count": 2,
+      "total_versions": 4,
+      "best_version_used": 3,
       "voice_profile": null,
       "voice_id": null,
       "audio_file": null,
       "audio_duration_sec": null,
-      "id": "s005"
+      "style_map": {
+        "voice_id": "en-US-DavisNeural",
+        "global_style": "angry",
+        "sections": [
+          {
+            "paragraph_index": 0,
+            "style": "angry",
+            "reasoning": "JSON parse error, using default"
+          },
+          {
+            "paragraph_index": 1,
+            "style": "angry",
+            "reasoning": "Craig's commanding tone and intense scrutiny convey anger and tension."
+          },
+          {
+            "paragraph_index": 2,
+            "style": "angry",
+            "reasoning": "The escalating chaos and frustration indicate rising anger and tension."
+          },
+          {
+            "paragraph_index": 3,
+            "style": "angry",
+            "reasoning": "The tone reflects calculated precision and detachment in planning revenge."
+          },
+          {
+            "paragraph_index": 4,
+            "style": "angry",
+            "reasoning": "JSON parse error, using default"
+          },
+          {
+            "paragraph_index": 5,
+            "style": "angry",
+            "reasoning": "JSON parse error, using default"
+          },
+          {
+            "paragraph_index": 6,
+            "style": "angry",
+            "reasoning": "The tone reflects calculated detachment in a tense moment of the story."
+          },
+          {
+            "paragraph_index": 7,
+            "style": "angry",
+            "reasoning": "JSON parse error, using default"
+          },
+          {
+            "paragraph_index": 8,
+            "style": "angry",
+            "reasoning": "The tension and disbelief suggest a buildup of anger and confrontation."
+          },
+          {
+            "paragraph_index": 9,
+            "style": "angry",
+            "reasoning": "The paragraph conveys frustration and disbelief, fitting a confrontational moment in the story."
+          },
+          {
+            "paragraph_index": 10,
+            "style": "angry",
+            "reasoning": "JSON parse error, using default"
+          },
+          {
+            "paragraph_index": 11,
+            "style": "angry",
+            "reasoning": "The character's rigidity leads to a dramatic and tense moment of downfall."
+          },
+          {
+            "paragraph_index": 12,
+            "style": "sad",
+            "reasoning": "The tone reflects a quiet satisfaction rather than anger, suggesting a somber resolution."
+          },
+          {
+            "paragraph_index": 13,
+            "style": "angry",
+            "reasoning": "JSON parse error, using default"
+          },
+          {
+            "paragraph_index": 14,
+            "style": "sad",
+            "reasoning": "The moment reflects bittersweet triumph rather than anger, evoking a sense of melancholy."
+          },
+          {
+            "paragraph_index": 15,
+            "style": "angry",
+            "reasoning": "JSON parse error, using default"
+          }
+        ]
+      },
+      "id": "s022",
+      "prompt_source": "file"
     },
     {
-      "prompt_id": "p_gen_001",
+      "prompt_id": "p_gen_003",
       "title": "The Reckoning",
-      "text": "The email buzzed into my inbox like a bad omen\u2014final payment request from the wedding planner. My heart raced as I opened it. My fingers froze over the keyboard, reading her claims like an absurd script. Extra charges for services she never delivered? I could almost hear her snickering on the other end, convinced she\u2019d pulled one over on me. \n\nBut she hadn\u2019t counted on a few things. I had all our emails, every contract meticulously saved. I could feel the weight of them in my desk drawer, reminders of the chaos that became my wedding planning nightmare. I peered out of my office window, watching the city bustle below, and felt a tight knot in my stomach. I wanted to belong, to have a beautiful day surrounded by family and friends, but here I was, facing betrayal.\n\nI took a deep breath, the hum of the air conditioning doing little to soothe my nerves. My mind spun with all the promises she\u2019d made\u2014the elegant d\u00e9cor, the perfect venue, the flawless execution. Instead, what I got was a whirlwind of missed deadlines and frantic phone calls, all while she sat back and collected her deposits. \n\n\u201cCan you believe this?\u201d I muttered under my breath, tapping my fingers against my desk. My colleague glanced over, eyebrows raised. I couldn't let my frustration bubble over; I had to play this smart. The vendor review board meeting was just days away, and I was armed with proof.\n\nThe next few days were a blur of gathering evidence. I printed out our exchanges, highlighting her blatant lies and excuses. The clatter of the printer filled my small office, a symphony of impending justice. I could almost hear her voice, that overconfident tone saying, \u201cTrust me, I\u2019ve got this.\u201d I was done being the trusting everyman in this narrative. \n\nThe day of the meeting arrived, my heart drumming against my chest as I entered the conference room. It felt surreal to be sitting there, ready to confront the chaos she\u2019d unleashed. I glanced around; the board members were shuffling papers, murmuring to each other. I could already sense their skepticism. I couldn\u2019t let self-doubt creep in. I belonged here; I deserved to be heard.\n\nWhen my turn came, I stood tall, my hands steady despite the tremor of nerves. \u201cThank you for allowing me to speak.\u201d My voice carried, firm and steady. I laid out the timeline of events, showcasing her failures and my growing frustration. \u201cHere are our email exchanges, along with the contracts we signed,\u201d I said, handing them the neatly organized file. \n\nI watched their expressions shift, disbelief creeping in as they read. A few exchanged glances, the tension thickening in the room. My heart surged as I saw their realization dawn; she had set herself up. \n\n\u201cYour Honor,\u201d one of the board members finally spoke, \u201cIt seems there\u2019s a significant discrepancy between what was promised and what was delivered.\u201d The satisfaction was electric, a pulse of victory that coursed through me. \n\nAnd then came the fallout\u2014she lost her standing with the board. As they discussed next steps, I could feel the weight lifting off my shoulders. No gloating was necessary; I simply stood there, reclaiming my dignity. I hadn\u2019t lost everything to her chaos; I had fought back. \n\nAs I stepped outside, the city buzzed around me, the sun warm against my skin. I finally exhaled deeply, a quiet realization washing over me. I wasn\u2019t left out; I had taken my stand. They learned the hard way what happens when you underestimate someone like me.",
-      "word_count": 594,
+      "text": "The air was thick with anticipation, and a storm brewed outside the family home. I stood at the head of the table, the room humming with the anxious murmurs of my relatives. My uncle, seated opposite me, wore a smug smile that gnawed at my sanity. Tomorrow's meeting would decide the fate of my grandmother\u2019s house, but tonight, the real battle began.\n\nRewind to a month ago. I'd noticed subtle shifts and sharp whispers whenever I entered a room. My uncle\u2019s presence lingered like a shadow, and his words\u2014once seemingly innocuous\u2014held venom I couldn\u2019t ignore. He was sowing seeds of doubt, weaving tales to paint me as unfocused and unworthy. I felt the icy grip of exclusion tightening, a chill that threatened to sever my connection to the only family I\u2019d known.\n\nBut I didn\u2019t react. I absorbed his lies, swallowing my indignation like bitter medicine. Instead of confronting him, I calmly hatched a plan. In my quiet resolve, I slipped a small recording device into my pocket\u2014my secret weapon, a shield against his deceit.\n\nEvery conversation became an opportunity. My interactions with him were deliberate, a dance of measured words and well-placed questions. The device captured everything: his insinuations, his boasts of winning over my grandmother. I listened to the recordings in the dead of night, letting his own words sharpen my resolve.\n\nNow, back at the table, the moment had arrived. My uncle's voice cut through the chatter\u2014a grating tone that demanded attention. \"We all know what's fair,\" he declared, eyes gleaming with false righteousness. \"I\u2019ve been the one truly caring for her.\"\n\nI felt a surge of warmth from the device in my pocket, a molten certainty pulsing against my leg. \"I think it\u2019s time we hear everything,\" I said, my voice steady as I placed a small speaker onto the table.\n\nHis eyes narrowed, a flicker of uncertainty cracking his facade. I pressed play. His voice filled the room, each word a scaffold of betrayal he\u2019d unwittingly constructed around himself. The recordings spoke of manipulation, of his intentions laid bare with chilling clarity.\n\nThe room fell silent, the only sound the soft patter of rain against the window. My uncle shifted uncomfortably, his earlier confidence evaporating under the scrutiny of his own words. His web of lies, once so cleverly spun, now ensnared him.\n\nAs realization swept across the faces around me, I could sense the realignment of alliances. I was no longer the outsider. Instead, I was the calm eye in the storm, wielding the truth with precision. A visible shift occurred; my uncle\u2019s eyes darted around, seeking an escape from the prison of his own making.\n\nWith measured steps, I walked around the table and stood beside him. \"This is the care you've shown?\" I asked, gesturing toward the speaker. The words hung in the air like a judgment passed, undeniable and final.\n\nHe slumped in his chair, a defeated figure, the architect of his own undoing. His shoulders sagged, and his eyes fell to the table, unable to meet the gaze of those he'd tried to deceive.\n\nAs the storm outside quieted, leaving a profound stillness in its wake, I gathered my things. The device, now a silent witness to justice rendered, felt lighter in my pocket. I nodded to my family, acknowledging the unspoken understanding that justice had been served, not with malice, but with methodical clarity.\n\nI walked out of the room, each step a testament to resilience and belonging. As the door clicked softly shut behind me, I stepped into the future with dignity intact and newfound strength. The house, the legacy, the belonging\u2014it was all back in rightful balance.",
+      "word_count": 610,
       "perspective": "first_person",
       "category": "revenge",
       "framework": {
@@ -141,40 +469,109 @@
         ]
       },
       "compliance": {
-        "compliance_score": 0.8,
+        "compliance_score": 1.0,
         "checks": {
           "archetype_presence": true,
           "word_count_range": true,
-          "dialogue_present": false,
+          "dialogue_present": true,
           "no_banned_phrases": true,
           "first_person": true
         },
-        "issues": [
-          "Not enough dialogue: 0 lines (target: 2-4)"
-        ],
+        "issues": [],
         "passed": true
       },
       "quality_metrics": {
-        "compliance_score": 0.8,
+        "compliance_score": 1.0,
         "tone_preservation_score": 0.6000000000000001,
-        "narrative_punch_score": 0.75,
-        "overall_quality": 0.7250000000000001
+        "narrative_punch_score": 0.05,
+        "overall_quality": 0.5950000000000001
       },
-      "generated_date": "2026-01-12T02:16:55.767070",
-      "retry_count": 0,
-      "total_versions": 1,
-      "best_version_used": 0,
-      "voice_profile": "american_female_young",
-      "voice_id": "en-US-AvaMultilingualNeural",
-      "audio_file": "output/audio/s006_20260112_034448.wav",
-      "audio_duration_sec": 198,
-      "id": "s006",
+      "generated_date": "2026-01-13T22:30:41.343867",
+      "retry_count": 1,
+      "total_versions": 2,
+      "best_version_used": 1,
+      "voice_profile": "american_male_young",
+      "voice_id": "en-US-DavisNeural",
+      "audio_file": "output/audio/s023_20260113_223434.wav",
+      "audio_duration_sec": 203,
+      "style_map": {
+        "voice_id": "en-US-DavisNeural",
+        "global_style": "angry",
+        "sections": [
+          {
+            "paragraph_index": 0,
+            "style": "angry",
+            "reasoning": "JSON parse error, using default"
+          },
+          {
+            "paragraph_index": 1,
+            "style": "angry",
+            "reasoning": "JSON parse error, using default"
+          },
+          {
+            "paragraph_index": 2,
+            "style": "angry",
+            "reasoning": "The narrator's calm resolve reflects a calculated, emotionless approach to revenge."
+          },
+          {
+            "paragraph_index": 3,
+            "style": "angry",
+            "reasoning": "The protagonist's calculated interactions and resolve suggest a simmering anger for revenge."
+          },
+          {
+            "paragraph_index": 4,
+            "style": "angry",
+            "reasoning": "The uncle's tone and declaration convey confrontation and tension in the moment."
+          },
+          {
+            "paragraph_index": 5,
+            "style": "angry",
+            "reasoning": "The moment conveys tension and a decisive confrontation in a revenge context."
+          },
+          {
+            "paragraph_index": 6,
+            "style": "angry",
+            "reasoning": "The tension and betrayal create a confrontational atmosphere, fitting for anger."
+          },
+          {
+            "paragraph_index": 7,
+            "style": "angry",
+            "reasoning": "JSON parse error, using default"
+          },
+          {
+            "paragraph_index": 8,
+            "style": "angry",
+            "reasoning": "The tension and realignment of alliances suggest a confrontational moment in the revenge narrative."
+          },
+          {
+            "paragraph_index": 9,
+            "style": "angry",
+            "reasoning": "The confrontation conveys intense emotions and judgment, fitting an angry tone."
+          },
+          {
+            "paragraph_index": 10,
+            "style": "sad",
+            "reasoning": "The character reflects defeat and remorse, fitting a somber emotional tone."
+          },
+          {
+            "paragraph_index": 11,
+            "style": "sad",
+            "reasoning": "The aftermath reflects a somber acceptance of justice, lacking anger or celebration."
+          },
+          {
+            "paragraph_index": 12,
+            "style": "angry",
+            "reasoning": "JSON parse error, using default"
+          }
+        ]
+      },
+      "id": "s023",
       "prompt_source": "ai_generated",
       "prompt_data": {
-        "text": "I hired a wedding planner who promised the world, but all she delivered was chaos and missing deposits. I've kept all our emails and contracts and just received her final payment request, which is laced with her adding extra charges for services never rendered. She thinks she's getting away with this, but I have a meeting with the vendor review board next week, and I've got a few things to share.",
+        "text": "My uncle convinced my grandmother to leave him her house in the will by spreading lies about me. He wasn't aware I'd been recording our conversations for proof. The family meeting to discuss the inheritance is tomorrow.",
         "category": "revenge",
         "source": "ai_generated",
-        "added_date": "2026-01-12",
+        "added_date": "2026-01-13",
         "framework": {
           "archetype": "The Everyman",
           "plot": "Overcoming the Monster",
@@ -192,68 +589,18 @@
       "used_ssml": true
     },
     {
-      "prompt_id": "p010",
-      "title": "The Photos",
-      "text": "I recently found myself standing in the cramped hallway of my apartment building, staring at the peeling paint on the walls, feeling the weight of my worries press down on my shoulders. As a broke college student, I just wanted to focus on my studies, but my landlord was making that impossible. He\u2019d kept my security deposit, a hefty two months\u2019 rent, claiming I\u2019d left the place in shambles\u2014when in reality, I\u2019d even scrubbed the floor until it gleamed. \n\n\u201cYeah, right,\u201d I muttered to myself, pacing back and forth as the muffled sounds of neighbors echoed around me. The old heating unit rattled in the background, a constant reminder of the chilly draft that had seeped through the windows all winter. My phone buzzed again, another failed attempt to reach him. \u201cHe thinks I\u2019ll just give up,\u201d I thought, frustration bubbling up. \u201cBut he doesn\u2019t know my dad is a lawyer.\u201d\n\nWhen I finally decided to take action, I felt a mix of anxiety and resolve. I grabbed all my photos of the apartment before I left, the emails I\u2019d sent, and the texts I\u2019d received. \u201cThis is going to take more than just being a \u2018nice guy\u2019,\u201d I told myself, clutching the documents as if they were a shield. I could feel the familiar desire for belonging and connection tugging at me\u2014no one wants to be the odd one out, the only tenant fighting back. But I knew I had to stand my ground. \n\nThe day of the small claims court hearing arrived. I could hear the distant clatter of footsteps and the faint murmur of voices as I walked in, my stomach churning. My landlord was sitting there, smug and self-assured, like he had never done anything wrong. It was infuriating to see him so casual, like he owned the place and everyone in it. \u201cHe thinks he can just steamroll over me,\u201d I thought, filled with a mix of anger and determination.\n\nAs the hearing progressed, I calmly laid out my case, piece by piece. \u201cHere\u2019s the photo of the apartment, here\u2019s my email request for the return, and here\u2019s his refusal to respond,\u201d I stated, my voice steady despite the adrenaline pumping through my veins. The judge listened intently, and I could see my landlord squirm slightly. \u201cIt\u2019s all about the evidence,\u201d I reminded myself, focusing on the facts rather than the anger bubbling beneath the surface.\n\nThen came the moment that turned it all around. My landlord, flustered and defensive, tried to pull a fast one, claiming damage that wasn\u2019t there. But I had the receipts\u2014actual receipts, with dates and signatures that proved he was lying. You could hear a pin drop in the room as the judge raised an eyebrow. \u201cThis is systematic justice,\u201d I thought, feeling a rush of vindication. He was being undone by his own behavior, his own words twisting around him like a noose.\n\nWhen the judge finally ruled in my favor, my heart soared. \u201cYou\u2019ll not only return the security deposit but pay legal fees as well,\u201d she declared, and I felt a quiet satisfaction wash over me. I hadn\u2019t lost my dignity; I\u2019d regained it, and then some. My landlord\u2019s face paled, and for the first time, I felt like I truly belonged in this fight for fairness.\n\nAs I walked out of that courtroom, I couldn\u2019t help but smile. I had faced down the monster who thought he could take advantage of a broke college kid. \u201cThey learned the hard way,\u201d I whispered to myself, knowing that in standing up for what was right, I had reclaimed not just my money, but my strength.",
-      "word_count": 607,
+      "prompt_id": "p_gen_003_v2",
+      "title": "The Trap",
+      "text": "The room was dead silent, save for the soft hum of the ceiling fan overhead. I sat across from my uncle at the long, polished oak dining table\u2014a table that had witnessed decades of family dinners, laughter, and now betrayal. The family's eyes darted between us, anticipation heavy in the air. Tomorrow was the meeting, the day he'd been waiting for, but today, I held the cards.\n\nJust a few weeks ago, the house felt like a sanctuary, its creaking floorboards and the scent of freshly baked bread a comforting chorus of memories. Grandma's voice had always been the melody that guided this household, a melody now threatened by the discord my uncle introduced.\n\n\"I know you've spoken to her, convinced her,\" I had said calmly when we'd been alone in the sitting room, the air thick with his smug assurance. He chuckled, a low, patronizing sound that grated against my calm. \"Oh, you think so, do you?\" he'd retorted, feigning innocence, the glint in his eyes betraying his satisfaction.\n\nI had known better than to confront him in anger, to let my emotions blind me. Instead, I let the truth simmer, quietly collecting itself like rainwater in a barrel, ready for the right moment. The small device in my pocket had been my silent ally\u2014each conversation, every manipulative word, meticulously documented and stored away, waiting for its debut.\n\nNow, seated at the table with the entire family as my audience, I reached into my bag and pulled out a small recorder. The click of the play button was soft, but in the silence, it echoed like a shot. His voice filled the room, every lie he had told, every deceitful twist, playing out for all to hear. My uncle's face drained of color, his confidence crumbling with each damning sentence.\n\nHis own words, once so cleverly spun, now ensnared him in a web of his own making. The gasps around the table were a chorus of disbelief and realization, my grandmother's eyes widening as the truth unfolded before her.\n\nI watched him squirm, a fish caught in a net of his own design. I harbored no desire for humiliation, only for justice. As the recording ended, I stood up slowly, the chair scraping against the floor with a deliberate finality. \"I think tomorrow's meeting will have a slightly different agenda now,\" I said, my voice steady, each word a calculated blow to his facade.\n\nThe room breathed again, a collective sigh of relief mingling with the tension. My grandmother reached for my hand, her grip firm, her eyes misty with gratitude and regret. I didn't need to gloat; the satisfaction came from knowing that order had been restored, that the truth, like a well-thrown boomerang, had returned to its rightful place.\n\nAs I stepped away from the table, I paused by the window, the setting sun casting a warm glow on the room. A soft breeze fluttered the curtains, and I opened the window wider, letting the fresh air cleanse the space. The family began to disperse, the murmur of conversations already shifting towards the future.\n\nIn the soft glow of the evening, I walked to the door, each step measured and resolute. The hallway was bathed in the soft glow of the setting sun, casting long shadows that danced lazily across the floor. There was a peace in knowing that tomorrow, the house would remain a home\u2014a place of warmth and history, unmarred by the chaos of deceit.\n\nThe battle had been won not with loud proclamations or emotional outbursts, but with the quiet certainty of justice. As I crossed the threshold, I turned back for a moment, the image of my grandmother's grateful smile etched in my mind. The door closed softly behind me, sealing the victory, the quiet click resonating like the final note of a well-composed symphony.",
+      "word_count": 642,
       "perspective": "first_person",
-      "category": "underdog",
+      "category": "revenge",
       "framework": {
-        "archetype": "The Everyman",
+        "trope_pack": "Hidden Preparation",
+        "archetype": "The Ruler",
         "plot": "Overcoming the Monster",
-        "structure": "The Anecdote (Reflection)",
-        "trope_pack": "Deposit Defense",
-        "setting": "Residential apartment/building"
-      },
-      "compliance": {
-        "compliance_score": 0.8,
-        "checks": {
-          "archetype_presence": true,
-          "word_count_range": true,
-          "dialogue_present": false,
-          "no_banned_phrases": true,
-          "first_person": true
-        },
-        "issues": [
-          "Not enough dialogue: 0 lines (target: 2-4)"
-        ],
-        "passed": true
-      },
-      "quality_metrics": {
-        "compliance_score": 0.8,
-        "tone_preservation_score": 0.6000000000000001,
-        "narrative_punch_score": 0.8500000000000001,
-        "overall_quality": 0.7550000000000001
-      },
-      "generated_date": "2026-01-12T02:20:30.647390",
-      "retry_count": 0,
-      "total_versions": 1,
-      "best_version_used": 0,
-      "voice_profile": null,
-      "voice_id": null,
-      "audio_file": null,
-      "audio_duration_sec": null,
-      "id": "s007",
-      "prompt_source": "file"
-    },
-    {
-      "prompt_id": "p_manual_001",
-      "title": "Breaking Free",
-      "text": "It was a quiet Friday evening, the kind where the world feels soft and cozy. I was curled up with a glass of wine, listening to the gentle hum of the fridge, when my phone buzzed. A message from my brother-in-law flashed across the screen: \"Can we talk?\" My heart sank. Something was off. \n\nI met him at a caf\u00e9 the next day. The aroma of fresh coffee filled the air, but all I could taste was the bitterness of betrayal. He looked tense, rubbing his temples as if trying to make sense of a storm swirling inside. \"It's about your sister,\" he started, and my stomach dropped. \n\n\"I think she's cheating on me,\" he confessed, barely keeping his voice steady. The words hung there, heavy and suffocating. My mind raced. My sister, my best friend, the person I\u2019ve shared everything with\u2014how could she do this? \n\nBefore I could voice my shock, he continued, \u201cI\u2019ve been collecting some evidence. I think you could help.\u201d \n\nThe desire for intimacy tugged at me, but the fear of being alone loomed larger. I didn\u2019t want to lose either of them, but I knew I had to be honest. \u201cWhat do you have?\u201d \n\nHe pulled up photos on his phone\u2014blurry images of her with another guy at the same spots they frequented together. My heart clenched. I felt the familiar warmth of the bonds we shared, but now they felt tainted, frayed. \u201cI need clarity,\u201d he said, desperation lining his voice. \n\nI knew what I had to do. Our startup focused on safety for women, using AI to expose threats and build connections. I remembered the logs, the stories we had collected, the data we had amassed. I could use our work to help him. I spent the next few days digging, combing through social media, checking check-ins, even reaching out to mutual friends. \n\nOne evening, I sat down, my laptop illuminating the dim room. I was piecing together a timeline, gathering details, carefully documenting every interaction. I felt a spark of purpose; this wasn\u2019t just about my sister but about standing up for truth. \n\nThen came the day I had to confront her. I couldn\u2019t just storm in there, emotional and unprepared. Instead, I opted for a calm approach, one that would let the facts speak for themselves. I arranged a dinner at our favorite restaurant, the buzz of chatter filling the air, the clinking of glasses punctuating the tension. \n\nAs we sat down, I pulled out my phone, laying the evidence before her. \u201cI think we need to talk about honesty,\u201d I said, my voice steady. I watched as her face drained of color, the reality hitting her like ice water. \n\n\u201cYou don\u2019t understand,\u201d she began, but I cut her off. \u201cI do understand. And you\u2019ve put him through hell.\u201d \n\nThe confrontation unfolded like a well-rehearsed scene, but I wasn\u2019t there for drama. I was there for clarity. She stumbled over her excuses, her facade cracking as I laid out the truth. She was alone in that moment, stripped of the warmth I had once cherished. \n\nIn the end, it wasn\u2019t the confrontation that mattered; it was how she was undone by her own behavior. The guilt and shame washed over her, and I felt no satisfaction, only a quiet resolve. \n\nAs I walked away, the caf\u00e9\u2019s door chimed softly behind me, the cool night air refreshing against my skin. I realized I had reclaimed my sense of self, my dignity intact. Sometimes, we need to confront the dark to find the light again. And as I took a deep breath, the weight lifted. They learned the hard way, but I emerged stronger, ready for whatever came next.",
-      "word_count": 616,
-      "perspective": "first_person",
-      "category": "betrayal_revenge",
-      "framework": {
-        "archetype": "The Lover",
-        "plot": "Rebirth",
-        "structure": "The Anecdote (Reflection)",
-        "trope_pack": "Gaslight Exit",
-        "required_beats": [
-          "Doubt planted",
-          "pattern recognition",
-          "boundary plan",
-          "decisive exit"
-        ]
+        "structure": "The Cold Open (In Media Res)",
+        "setting": "Family home environment"
       },
       "compliance": {
         "compliance_score": 1.0,
@@ -270,88 +617,86 @@
       "quality_metrics": {
         "compliance_score": 1.0,
         "tone_preservation_score": 0.7000000000000001,
-        "narrative_punch_score": 0.6,
-        "overall_quality": 0.79
+        "narrative_punch_score": 0.35,
+        "overall_quality": 0.7150000000000001
       },
-      "generated_date": "2026-01-12T02:36:16.499243",
-      "retry_count": 0,
-      "total_versions": 1,
-      "best_version_used": 0,
+      "generated_date": "2026-01-14T01:22:33.281811",
+      "retry_count": 1,
+      "total_versions": 2,
+      "best_version_used": 1,
       "voice_profile": null,
       "voice_id": null,
       "audio_file": null,
       "audio_duration_sec": null,
-      "id": "s008",
-      "prompt_source": "manual_entry",
-      "prompt_data": {
-        "text": "cheating sister, helped BIL with the info collection, he was my best buddy from college and we were partners in a ai tech startup for women safety",
-        "category": "betrayal_revenge",
-        "source": "manual_entry",
-        "added_date": "2026-01-12",
-        "framework": {
-          "archetype": "The Lover",
-          "plot": "Rebirth",
-          "structure": "The Anecdote (Reflection)",
-          "trope_pack": "Gaslight Exit",
-          "required_beats": [
-            "Doubt planted",
-            "pattern recognition",
-            "boundary plan",
-            "decisive exit"
-          ]
-        }
-      }
-    },
-    {
-      "prompt_id": "p005",
-      "title": "The Logs",
-      "text": "I never thought I\u2019d be the one checking my phone on my days off, but here we are. The sound of my manager\u2019s voice, filled with that infuriating mix of condescension and authority, echoed in my head after the write-up. \u201cIt\u2019s your responsibility to know your schedule.\u201d As if I had a crystal ball to foresee the shift change she conveniently forgot to communicate. \n\nWhen I got home that night, I stared at my calendar, the bright white squares looking back at me like accusing eyes. My desire for truth and understanding grew alongside my frustration. I couldn\u2019t let this slide; I had to uncover her deception. Ignorance was not an option anymore.\n\nSo, I did what any sensible person would do\u2014I started calling the office. \u201cHey, just confirming my shift for tomorrow. Thanks!\u201d I would say, my voice steady, masking the irritation boiling beneath. I called before every single shift, sometimes even when I was supposed to be off. The buzz of the phone felt like a small victory, a way to regain control over my own schedule.\n\n\u201cSeriously, do you have to call every time?\u201d a coworker asked one day, raising an eyebrow as I walked out of the break room. It was annoying, but I brushed it off. \u201cYep, it\u2019s the new routine,\u201d I replied, smiling tightly. The sound of my manager\u2019s annoyance as I repeated my confirmation became music to my ears. \n\nAfter about a week, I noticed the shift in her tone. It went from dismissive to desperate. \u201cYou really don\u2019t need to call so often. I\u2019ll let you know if there are any changes!\u201d she pleaded one afternoon, the stress in her voice almost palpable. But I wasn\u2019t about to let up. \n\nEvery call I made added a layer to my case. I started taking notes\u2014date, time, and her responses\u2014like a diligent investigator piecing things together. My heart raced every time I marked a new entry. The crumpling of paper in my hands felt like justice brewing. \n\nThen came the moment everything changed. One day, I arrived at the office, only to find a team meeting in progress. As I entered, I overheard my manager trying to explain why she had written someone else up. \u201cIt\u2019s really just about personal responsibility. If you don\u2019t know your schedule, it\u2019s on you,\u201d she said, her voice rising with indignation. \n\nI felt a chill. My palms grew sweaty. This was it. I had the receipts, and now was the time to let the truth roll out. \u201cExcuse me,\u201d I interjected, my voice steady, cutting through the tension. \u201cI have something to add.\u201d \n\nI pulled out my notes, the rustle of paper filling the room as I explained how I\u2019d been forced to confirm my shifts every day because of her lack of communication. Every eye turned towards her, shock painted across their faces. She stuttered, trying to regain her composure, but the damage was done. \n\n\u201cLook,\u201d I said, leaning in slightly, \u201cit\u2019s only fair that we all know what\u2019s going on. Let\u2019s keep things transparent.\u201d The gravity of my words hung in the air. I wasn\u2019t angry; I was calm and focused. \n\nThe meeting shifted. The energy morphed from tension to solidarity as my coworkers echoed my thoughts. My manager\u2019s facade cracked under the pressure of her own behavior. \n\nWhen I walked out, I felt lighter, the weight of frustration replaced by a quiet resolve. I hadn\u2019t screamed, hadn\u2019t thrown accusations. I had simply demanded clarity, and in doing so, reclaimed my dignity. \n\nSometimes, it\u2019s the calm, steady voice that carries the most weight. And as I stepped into the bustling hallway, the noise fading behind me, I realized that truth has a way of surfacing, even in the most chaotic of spaces.",
-      "word_count": 626,
-      "perspective": "first_person",
-      "category": "workplace_revenge",
-      "framework": {
-        "archetype": "The Sage",
-        "plot": "Overcoming the Monster",
-        "structure": "The Snowball (Escalation)",
-        "trope_pack": "Performance Review Ambush",
-        "setting": "Corporate office environment"
+      "style_map": {
+        "voice_id": "en-US-DavisNeural",
+        "global_style": "angry",
+        "sections": [
+          {
+            "paragraph_index": 0,
+            "style": "angry",
+            "reasoning": "The tension and betrayal suggest a buildup of anger in the narrative."
+          },
+          {
+            "paragraph_index": 1,
+            "style": "sad",
+            "reasoning": "The paragraph reflects loss and nostalgia, indicating a somber emotional tone."
+          },
+          {
+            "paragraph_index": 2,
+            "style": "angry",
+            "reasoning": "The confrontation reveals tension and resentment, fitting an angry tone."
+          },
+          {
+            "paragraph_index": 3,
+            "style": "angry",
+            "reasoning": "The tone is calculated and restrained, fitting a revenge narrative."
+          },
+          {
+            "paragraph_index": 4,
+            "style": "angry",
+            "reasoning": "The scene depicts confrontation and betrayal, evoking anger and tension."
+          },
+          {
+            "paragraph_index": 5,
+            "style": "angry",
+            "reasoning": "The tension and disbelief indicate a climactic confrontation filled with anger."
+          },
+          {
+            "paragraph_index": 6,
+            "style": "angry",
+            "reasoning": "The tone conveys cold satisfaction and calculated confrontation."
+          },
+          {
+            "paragraph_index": 7,
+            "style": "sad",
+            "reasoning": "The tone reflects gratitude and regret, fitting a sad emotional style."
+          },
+          {
+            "paragraph_index": 8,
+            "style": "sad",
+            "reasoning": "The scene reflects a calm yet melancholic atmosphere, hinting at loss."
+          },
+          {
+            "paragraph_index": 9,
+            "style": "sad",
+            "reasoning": "The paragraph conveys a sense of loss and calm resolution."
+          },
+          {
+            "paragraph_index": 10,
+            "style": "sad",
+            "reasoning": "The tone reflects quiet reflection and bittersweet victory."
+          }
+        ]
       },
-      "compliance": {
-        "compliance_score": 0.8,
-        "checks": {
-          "archetype_presence": true,
-          "word_count_range": true,
-          "dialogue_present": false,
-          "no_banned_phrases": true,
-          "first_person": true
-        },
-        "issues": [
-          "Not enough dialogue: 0 lines (target: 2-4)"
-        ],
-        "passed": true
-      },
-      "quality_metrics": {
-        "compliance_score": 0.8,
-        "tone_preservation_score": 5.551115123125783e-17,
-        "narrative_punch_score": 0.7000000000000001,
-        "overall_quality": 0.53
-      },
-      "generated_date": "2026-01-12T02:39:54.648703",
-      "retry_count": 0,
-      "total_versions": 1,
-      "best_version_used": 0,
-      "voice_profile": null,
-      "voice_id": null,
-      "audio_file": null,
-      "audio_duration_sec": null,
-      "id": "s009",
+      "id": "s024",
       "prompt_source": "file"
     },
     {
-      "prompt_id": "p_gen_002",
+      "prompt_id": "p_gen_004",
       "title": "The Reckoning",
-      "text": "The fluorescent lights buzzed overhead as I sat in the conference room, my hands clasped tightly around the edges of the table. My boss, the self-proclaimed \"visionary,\" was droning on about our quarterly targets. A knot twisted in my stomach, the realization that today would be the culmination of months spent meticulously gathering evidence. Ten more minutes until his review.\n\nJust a week ago, he\u2019d shifted our goals, raising them to an impossible level, just before the deadline. All of us felt the pressure, but I documented everything. Every email, every meeting note, every whispered conversation after hours. I had built my case methodically, and today I would present it.\n\n\u201cLet\u2019s talk numbers,\u201d he said, glancing at me. \u201cWe need to see higher performance from you all.\u201d\n\nI kept my composure. \u201cYou mean the numbers you changed last minute?\u201d I replied, keeping my tone even.\n\n\u201cThose changes are necessary for growth,\u201d he shot back, his voice rising. \u201cYou all need to adapt.\u201d\n\nI could feel the eyes of my teammates on me, a mix of anxiety and hope. I took a deep breath, reminding myself that my desire for belonging and connection was rooted in doing what was right. My fear of being left out was drowned out by the knowledge I held. I calculated every move, waiting for the right moment.\n\n\u201cBefore we continue, I\u2019d like to present some information,\u201d I said, pulling out my folder. The sound of paper rustling filled the air as I laid out the meticulously organized documents on the table.\n\nHis expression shifted, from irritation to confusion. \u201cWhat is this?\u201d\n\n\u201cEvidence of our original targets and the changes you made,\u201d I calmly presented. \u201cI systematically gathered everything, including emails where you outlined our goals. Here\u2019s the timeline.\u201d\n\nAs I spoke, I could see his face pale. The sound of my own heartbeat echoed in my ears, but I remained focused. I pointed to the charts, the metrics showing our progress before and after his decision. \u201cYou set us up for failure, and I have the proof.\u201d\n\n\u201cThose numbers are misleading,\u201d he stammered, shifting in his seat.\n\n\u201cNo, they reflect your leadership,\u201d I replied, my voice steady. \u201cYou can\u2019t blame the team when you shifted the goalposts.\u201d\n\nThe room was silent, the tension palpable. My colleagues exchanged glances, realizing the weight of what I was uncovering. I watched as my boss\u2019s bravado crumbled, revealing the truth of his incompetence. The very behavior he relied on to intimidate us was now his undoing.\n\n\u201cLet\u2019s move forward,\u201d he finally said, but his voice lacked conviction. The confidence he once projected had vanished, replaced by a desperate attempt to regain control.\n\nI leaned back, allowing the silence to linger. \u201cI think it\u2019s time for you to reconsider your approach,\u201d I said, feeling a sense of clarity wash over me. I hadn\u2019t just fought for myself; I had fought for my team, for our dignity.\n\nAs I left the conference room, I felt lighter, stronger. I had reclaimed my voice and exposed the truth without losing my composure. They learned the hard way that dishonesty breeds consequences. I calmly walked out, leaving the weight of his failures behind me, ready to embrace the next challenge.",
-      "word_count": 536,
+      "text": "I stand in the courtroom, the fluorescent lights buzzing overhead. Papers rustle, and the judge's gavel taps impatiently. My landlord sits across from me, his smug grin almost daring me to falter. The judge calls my name, and I step forward, my heart steady, ready to expose the truth.\n\nThree months earlier, I found myself crouched on the hardwood floor of my apartment, camera in hand. The soft click of the shutter echoed in the quiet room as I documented every corner, every inch of the place, careful to capture the pristine condition in which I was leaving it. The scent of fresh paint lingered in the air, a testament to my diligence in maintaining the apartment. I remembered my friends' warnings about this landlord, how he had a reputation for keeping security deposits with fabricated claims of damage. Determined not to be another one of his victims, I compiled a meticulous file with timestamped photos and emails, each piece of evidence methodically organized.\n\nAs I scoured tenant forums late into the night, the glow of the computer screen illuminated my face. I read story after story of tenants who had lost their deposits to this man, their frustration fueling my resolve. I crafted emails with precise language, ensuring every communication was clear and documented. The gentle hum of my computer was the soundtrack to my preparation, the rapid click of keys a testament to my determination.\n\nWhen the landlord's email arrived, accusing me of leaving holes in the walls and stains on the carpet, I felt the familiar sting of injustice. But instead of reacting with anger, I paused, inhaled deeply, and opened my file. I knew I had the truth on my side.\n\nBack in the courtroom, I hand the judge a neatly bound folder. As the pages turn, the landlord's confidence begins to wane. The judge examines each photo, each timestamped email, the meticulous record of my apartment\u2019s condition. The landlord shifts in his seat, his bravado crumbling under the weight of undeniable evidence.\n\nI remember the countless nights I spent preparing for this moment. The smooth texture of the paper as I printed each email was a tactile reminder of my efforts. I had built an ironclad case, one that left no room for doubt.\n\nThe judge turns to the landlord, eyebrows raised. \u201cThese photos and records clearly contradict your claims. Do you have anything to say for yourself?\u201d The landlord stutters, his words faltering as he realizes his scheme has unraveled. His own arrogance, his assumption that I would be just another tenant too lazy or scared to fight back, had become his downfall.\n\nThe gavel strikes, the judge\u2019s decision clear and concise. My security deposit is to be returned in full, with additional penalties for the landlord\u2019s deceit. As I gather my belongings, the landlord avoids my gaze, his face flushed with humiliation.\n\nOutside the courtroom, I take a moment to savor the victory. I pull out my phone and send a quick message to the tenant forums, sharing my success and offering hope to others who might be facing similar battles. This was a small action, but it felt powerful, a ripple of change in a sea of injustice.\n\nWalking out of the courthouse, I feel a sense of calm wash over me. The crisp autumn air greets me, carrying the scent of fallen leaves and the distant hum of city life. I had fought not with anger or spite, but with precision and truth. Justice had been served, and I had reclaimed my dignity without gloating, without descending to his level.\n\nI pause at the top of the courthouse steps, allowing myself a small, satisfied smile. This was not just about the money; it was about standing up, about belonging to a world where truth prevails. With a final deep breath, I step confidently into the bustling street, ready to face whatever comes next.",
+      "word_count": 652,
       "perspective": "first_person",
       "category": "revenge",
       "framework": {
@@ -377,33 +722,92 @@
           "first_person": true
         },
         "issues": [
-          "Not enough dialogue: 1 lines (target: 2-4)",
-          "Overall quality 89.0% below minimum 90%"
+          "CRITICAL: Not enough dialogue: 1 lines (MUST have 2-4)"
         ],
-        "passed": false,
-        "quality_gate_failed": true
+        "passed": true
       },
       "quality_metrics": {
         "compliance_score": 0.8,
         "tone_preservation_score": 1.0,
-        "narrative_punch_score": 0.8999999999999999,
-        "overall_quality": 0.8900000000000001
+        "narrative_punch_score": 0.30000000000000004,
+        "overall_quality": 0.7100000000000001
       },
-      "generated_date": "2026-01-12T03:09:03.961957",
-      "retry_count": 4,
+      "generated_date": "2026-01-14T01:59:42.528081",
+      "retry_count": 3,
       "total_versions": 4,
       "best_version_used": 3,
-      "voice_profile": null,
-      "voice_id": null,
-      "audio_file": null,
-      "audio_duration_sec": null,
-      "id": "s010",
+      "voice_profile": "american_male_young",
+      "voice_id": "en-US-DavisNeural",
+      "audio_file": "output/audio/s025_20260114_021838.wav",
+      "audio_duration_sec": 217,
+      "style_map": {
+        "voice_id": "en-US-DavisNeural",
+        "global_style": "angry",
+        "sections": [
+          {
+            "paragraph_index": 0,
+            "style": "angry",
+            "reasoning": "The confrontation in the courtroom evokes tension and a desire for revenge."
+          },
+          {
+            "paragraph_index": 1,
+            "style": "angry",
+            "reasoning": "The tone reflects calculated planning and determination, fitting for revenge."
+          },
+          {
+            "paragraph_index": 2,
+            "style": "angry",
+            "reasoning": "The determination and frustration suggest an intense, angry emotional tone."
+          },
+          {
+            "paragraph_index": 3,
+            "style": "sad",
+            "reasoning": "The tone reflects injustice and calm acceptance rather than anger."
+          },
+          {
+            "paragraph_index": 4,
+            "style": "angry",
+            "reasoning": "The landlord's crumbling confidence suggests a tense confrontation, fitting an angry tone."
+          },
+          {
+            "paragraph_index": 5,
+            "style": "angry",
+            "reasoning": "The tone reflects calculated preparation and satisfaction in revenge."
+          },
+          {
+            "paragraph_index": 6,
+            "style": "angry",
+            "reasoning": "The landlord's arrogance is confronted, creating a tense and angry atmosphere."
+          },
+          {
+            "paragraph_index": 7,
+            "style": "angry",
+            "reasoning": "The scene conveys a sense of triumph over deceit, invoking anger towards the landlord."
+          },
+          {
+            "paragraph_index": 8,
+            "style": "sad",
+            "reasoning": "The victory feels bittersweet amidst ongoing injustice, reflecting a somber tone."
+          },
+          {
+            "paragraph_index": 9,
+            "style": "sad",
+            "reasoning": "The calm resolution suggests a reflective sadness rather than anger."
+          },
+          {
+            "paragraph_index": 10,
+            "style": "sad",
+            "reasoning": "The character reflects on deeper themes of belonging and truth, evoking a bittersweet tone."
+          }
+        ]
+      },
+      "id": "s025",
       "prompt_source": "ai_generated",
       "prompt_data": {
-        "text": "My boss shifted the goals for my team\u2019s quarterly targets at the last minute, making it nearly impossible for us to succeed. I've been keeping meticulous records of all our communications and performance metrics. Today, as he sits down for his performance review, I'm ready to present my evidence and flip the script on him.",
+        "text": "My landlord refused to return my security deposit, claiming damage that never existed. I've compiled a meticulous file with timestamped photos and emails. His day in court is coming up fast.",
         "category": "revenge",
         "source": "ai_generated",
-        "added_date": "2026-01-12",
+        "added_date": "2026-01-14",
         "framework": {
           "archetype": "The Everyman",
           "plot": "Overcoming the Monster",
@@ -417,21 +821,28 @@
             "Clean Finish"
           ]
         }
-      }
+      },
+      "used_ssml": true
     },
     {
-      "prompt_id": "p011",
-      "title": "Stolen Credit",
-      "text": "The office was buzzing with anticipation as I stood in front of my boss. My coworker, a perpetual shadow in the corner of every meeting, had just been promoted, her smirk plastered across her face like it belonged there. I could feel the heat rising in my chest, but I kept my expression neutral. Quiet satisfaction washed over me, knowing that today was different. Today, I would set the record straight.\n\nRewind to six months prior. I remember the day I first caught her. I had been excitedly presenting my project idea, a detailed proposal that took weeks to refine. As I spoke, I noticed her scribbling notes, her eyes darting between me and the presentation slides. Later that week, she pitched my idea as if it were her own, and I stood by, watching her bask in the praise while I felt the cold grip of betrayal tighten around my throat.\n\nI documented everything. Emails, meeting notes, the timeline of events\u2014each one meticulously logged in a folder I kept hidden on my desktop. I couldn't afford to let my emotions take over. Ignorance and deception were her tools, but I had the truth. I systematically gathered evidence, collecting witness statements from colleagues who knew the reality of our collaborative efforts. \n\nAs the day of reckoning approached, I calculated every move. I waited for the right moment, knowing my boss would be reviewing promotions. If I was going to expose her, it had to be now. The office was quieter than usual, the hum of the overhead lights filling the silence as I gathered my courage, feeling the cool steel of my laptop beneath my fingers.\n\nI calmly presented the facts that morning, my heart steady. \u201cCan I have a minute of your time, please?\u201d I asked my boss, who looked mildly surprised but nodded. I closed the door behind us, the soft click echoing like a countdown in my mind. \u201cI wanted to discuss the recent promotions,\u201d I began, sliding my laptop across the desk. \n\nWith each slide, I peeled back the layers of deception. The evidence was irrefutable. I highlighted our original meeting notes, timestamps from emails, and the witnesses\u2019 accounts I had collected. I kept my composure, my voice steady, as I detailed the inconsistencies and the timeline that painted a clear picture of who had truly contributed what. Her achievements were based on my efforts, and I wasn\u2019t going to let that slide any longer.\n\nMy boss\u2019s eyes widened as he absorbed the information. \u201cThis is serious,\u201d he said, his voice low, but I could hear the gears turning in his mind. \n\n\u201cAnd it\u2019s only the tip of the iceberg,\u201d I replied, a quiet confidence settling over me. \n\nThe fallout was swift. My coworker\u2019s face paled as she overheard the conversation, her confidence cracking like thin ice. I could see the realization dawning on her\u2014she had been undone by her own behavior. I didn\u2019t need to gloat; the satisfaction came from knowing I had reclaimed my dignity. \n\nAs I left the office for the last time, the weight of betrayal lifted from my shoulders. I walked out with my head held high, stronger and cleaner than before. They learned the hard way that deception has a way of unraveling itself.",
-      "word_count": 544,
+      "prompt_id": "p_manual_001",
+      "title": "The Reckoning",
+      "text": "The office was a battlefield, and the monster loomed large as the presentation began\u2014the one chance to secure the project that could change everything. Fingers danced over a guitar projected onscreen, the notes ringing through the sterile air of the conference room. My heart pounded like a relentless drumbeat, threatening to drown me if I faltered. This was the climax, and I was ready.\n\nRewind to a week ago. I sat in the break room, nursing a coffee, while a group of colleagues huddled nearby, whispering conspiratorially. I caught snippets of conversation\u2014my name, the project, doubts about my abilities. The Everyman in me winced, the fear of being left out gnawing at my insides. But I wouldn't let this define me.\n\nI needed to prove I belonged. I systematically gathered evidence, reviewing the project details, analyzing the music theory concepts that would map out our strategy like a well-crafted song. The office buzzed with activity, but I was calm, methodical. I had to be precise.\n\n\"Hey, we need to talk,\" my manager, Alex, said, catching me at my desk. \"There's concern about your part in this presentation. Some feel you might not be up to it.\"\n\nI nodded, suppressing the sting. \"I've got it under control,\" I replied, maintaining my composure.\n\nOver the next few days, I documented everything. I mapped out the guitar scales, using them as a metaphor for our project's progression. Each note represented a step, each chord a milestone. I even created a visual representation\u2014a map of our strategy, with music theory as its backbone.\n\nThe day of the presentation, I calmly waited, knowing the timing had to be just right. My colleagues shifted nervously, their whispers barely audible over the hum of the projector. I stepped up, feeling the weight of their skepticism.\n\nThe presentation unfolded like a symphony. I guided them through our plan, drawing parallels to music theory. \"Imagine our project as a song,\" I said, pointing to the screen. \"Each department plays a part, like notes in a chord. Together, we create harmony.\"\n\nA ripple of surprise passed through the room. I watched as the doubters shifted in their seats, their confidence waning. Alex leaned forward, intrigued.\n\n\"Check your email,\" I said, turning to him with a confident nod. \"I've sent the full breakdown.\"\n\nHe clicked on his laptop, eyes widening as he reviewed the detailed plan. The room fell silent, tension hanging like a suspended chord.\n\nThe monster was undone by its own weight\u2014the doubt they cast on me. As Alex's eyes darted from his screen to me, his expression transformed from skepticism to awe. \"This is... impressive,\" he said, his voice barely above a whisper. The realization hit him like a sudden crescendo, and he nodded, conceding the victory.\n\nApplause erupted, a tangible wave of approval crashing over me. But it was the action that followed that solidified my triumph. Alex stood, extended his hand, and with a firm handshake said, \"You\u2019ve earned this.\"\n\nWalking out of the conference room, I felt a sense of justice. I paused in the hallway, allowing the door to swing shut with a satisfying click\u2014a final note punctuating the silence. The melody of my victory echoed softly in my mind, a tune that would guide me forward.",
+      "word_count": 543,
       "perspective": "first_person",
-      "category": "workplace_revenge",
+      "category": "none",
       "framework": {
-        "archetype": "The Sage",
+        "archetype": "The Everyman",
         "plot": "Overcoming the Monster",
         "structure": "The Cold Open (In Media Res)",
-        "trope_pack": "Credit Thief Reversal",
-        "setting": "Corporate office environment"
+        "trope_pack": "Dignified Karma",
+        "required_beats": [
+          "Wrong",
+          "Restraint",
+          "Leverage",
+          "Flip",
+          "Clean Finish"
+        ]
       },
       "compliance": {
         "compliance_score": 0.8,
@@ -443,105 +854,121 @@
           "first_person": true
         },
         "issues": [
-          "Not enough dialogue: 0 lines (target: 2-4)",
-          "Overall quality 83.0% below minimum 90%",
-          "Narrative punch 70.0% below minimum 85%"
+          "Too much dialogue: 9 lines (target: 2-4)"
         ],
-        "passed": false,
-        "quality_gate_failed": true
+        "passed": true
       },
       "quality_metrics": {
         "compliance_score": 0.8,
         "tone_preservation_score": 1.0,
-        "narrative_punch_score": 0.7,
-        "overall_quality": 0.8300000000000001
+        "narrative_punch_score": 0.2,
+        "overall_quality": 0.6800000000000002
       },
-      "generated_date": "2026-01-12T17:05:14.846100",
+      "generated_date": "2026-01-14T02:39:47.515829",
       "retry_count": 2,
-      "total_versions": 2,
-      "best_version_used": 0,
-      "voice_profile": "american_female_young",
-      "voice_id": "en-US-AriaNeural",
-      "audio_file": "output/audio/s011_20260112_170706.wav",
+      "total_versions": 3,
+      "best_version_used": 2,
+      "voice_profile": "american_male_young",
+      "voice_id": "en-US-DavisNeural",
+      "audio_file": "output/audio/s026_20260114_024228.wav",
       "audio_duration_sec": 181,
       "style_map": {
-        "voice_id": "en-US-AriaNeural",
-        "global_style": "narration-professional",
+        "voice_id": "en-US-DavisNeural",
+        "global_style": "angry",
         "sections": [
           {
             "paragraph_index": 0,
             "style": "angry",
-            "reasoning": "The protagonist feels intense frustration and determination for revenge."
+            "reasoning": "The tense climax and battle-like atmosphere suggest an angry emotional tone."
           },
           {
             "paragraph_index": 1,
-            "style": "unfriendly",
-            "reasoning": "The tone reflects betrayal and tension, fitting the revenge theme."
+            "style": "sad",
+            "reasoning": "The protagonist feels isolated and insecure, indicating a sad emotional tone."
           },
           {
             "paragraph_index": 2,
-            "style": "unfriendly",
-            "reasoning": "The tone reflects cold satisfaction and calculated anger in the narrative."
+            "style": "angry",
+            "reasoning": "The tone is calm and methodical, fitting a calculated revenge setup."
           },
           {
             "paragraph_index": 3,
-            "style": "narration-professional",
-            "reasoning": "The tone is calm and calculated, fitting the setup phase of revenge."
+            "style": "angry",
+            "reasoning": "The manager's tone suggests confrontation and tension, fitting an angry style."
           },
           {
             "paragraph_index": 4,
-            "style": "narration-professional",
-            "reasoning": "The tone is calm and composed, fitting for a calculated reveal."
+            "style": "angry",
+            "reasoning": "The tone reflects calmness while hinting at underlying tension."
           },
           {
             "paragraph_index": 5,
-            "style": "narration-professional",
-            "reasoning": "The confusion indicates a calm, reflective moment in the setup phase."
+            "style": "angry",
+            "reasoning": "The tone is calculated and methodical, reflecting a strategic mindset."
           },
           {
             "paragraph_index": 6,
-            "style": "narration-professional",
-            "reasoning": "JSON parse error, using default"
+            "style": "sad",
+            "reasoning": "The weight of skepticism suggests a somber, reflective tone fitting for sadness."
           },
           {
             "paragraph_index": 7,
-            "style": "unfriendly",
-            "reasoning": "The tone conveys cold satisfaction and calculated moves in a revenge context."
+            "style": "sad",
+            "reasoning": "The tone reflects a calm yet somber orchestration of revenge."
           },
           {
             "paragraph_index": 8,
-            "style": "unfriendly",
-            "reasoning": "The boss's surprise indicates a cold satisfaction in the revenge context."
+            "style": "angry",
+            "reasoning": "The scene builds tension as doubt arises, fitting a revenge narrative."
           },
           {
             "paragraph_index": 9,
-            "style": "unfriendly",
-            "reasoning": "The tone conveys cold satisfaction and calculated power in the moment."
+            "style": "angry",
+            "reasoning": "The confident tone suggests calculated satisfaction typical in revenge narratives."
           },
           {
             "paragraph_index": 10,
-            "style": "unfriendly",
-            "reasoning": "The tone reflects cold satisfaction after exposing manipulation in a revenge context."
+            "style": "angry",
+            "reasoning": "The tension and calculated nature suggest a building anger in the revenge context."
           },
           {
             "paragraph_index": 11,
-            "style": "empathetic",
-            "reasoning": "The trembling voice indicates vulnerability and emotional tension in the moment."
+            "style": "sad",
+            "reasoning": "The moment reflects a bittersweet realization rather than anger."
           },
           {
             "paragraph_index": 12,
-            "style": "unfriendly",
-            "reasoning": "The tone is steady and cold, reflecting calculated revenge."
+            "style": "sad",
+            "reasoning": "The triumph feels bittersweet, hinting at underlying emotional conflict."
           },
           {
             "paragraph_index": 13,
-            "style": "narration-professional",
-            "reasoning": "JSON parse error, using default"
+            "style": "sad",
+            "reasoning": "The tone reflects a bittersweet sense of justice rather than anger."
           }
         ]
       },
-      "id": "s011",
-      "prompt_source": "file",
+      "id": "s026",
+      "prompt_source": "manual_entry",
+      "prompt_data": {
+        "text": "a story which somehow teaches me about the guitar music theory topics as a map",
+        "category": "none",
+        "source": "manual_entry",
+        "added_date": "2026-01-14",
+        "framework": {
+          "archetype": "The Everyman",
+          "plot": "Overcoming the Monster",
+          "structure": "The Cold Open (In Media Res)",
+          "trope_pack": "Dignified Karma",
+          "required_beats": [
+            "Wrong",
+            "Restraint",
+            "Leverage",
+            "Flip",
+            "Clean Finish"
+          ]
+        }
+      },
       "used_ssml": true
     }
   ]

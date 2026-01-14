@@ -57,7 +57,8 @@
       "added_date": "2026-01-10",
       "used": true,
       "story_ids": [
-        "s005"
+        "s005",
+        "s022"
       ]
     },
     {
@@ -75,8 +76,11 @@
         "setting": "Family home environment"
       },
       "added_date": "2026-01-10",
-      "used": false,
-      "story_ids": []
+      "used": true,
+      "story_ids": [
+        "s012",
+        "s018"
+      ]
     },
     {
       "id": "p005",
@@ -95,7 +99,8 @@
       "added_date": "2026-01-10",
       "used": true,
       "story_ids": [
-        "s009"
+        "s009",
+        "s016"
       ]
     },
     {
@@ -113,8 +118,10 @@
         "setting": "Corporate office environment"
       },
       "added_date": "2026-01-10",
-      "used": false,
-      "story_ids": []
+      "used": true,
+      "story_ids": [
+        "s013"
+      ]
     },
     {
       "id": "p007",
@@ -131,8 +138,11 @@
         "setting": "Residential apartment/building"
       },
       "added_date": "2026-01-10",
-      "used": false,
-      "story_ids": []
+      "used": true,
+      "story_ids": [
+        "s014",
+        "s019"
+      ]
     },
     {
       "id": "p008",
@@ -149,8 +159,11 @@
         "setting": "Restaurant/Cafe setting"
       },
       "added_date": "2026-01-10",
-      "used": false,
-      "story_ids": []
+      "used": true,
+      "story_ids": [
+        "s015",
+        "s020"
+      ]
     },
     {
       "id": "p009",
@@ -167,8 +180,11 @@
         "setting": "Corporate office environment"
       },
       "added_date": "2026-01-10",
-      "used": false,
-      "story_ids": []
+      "used": true,
+      "story_ids": [
+        "s017",
+        "s021"
+      ]
     },
     {
       "id": "p010",

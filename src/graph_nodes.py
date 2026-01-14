@@ -29,8 +29,10 @@ logger = structlog.get_logger()
 # STATE TYPE DEFINITIONS
 # ============================================================================
 
+
 class StoryVersion(TypedDict):
     """A single version attempt with quality metrics."""
+
     text: str
     word_count: int
     compliance: Dict
@@ -40,43 +42,54 @@ class StoryVersion(TypedDict):
 
 class StoryGenerationState(TypedDict):
     """State for the story generation graph."""
+
     # Input
-    prompt_data: Dict              # Original prompt from prompts.json
-    framework: Optional[Dict]      # Framework metadata (archetype, plot, etc.)
+    prompt_data: Dict  # Original prompt from prompts.json
+    framework: Optional[Dict]  # Framework metadata (archetype, plot, etc.)
 
     # Generation state
-    story_text: str                # Current story text
-    story_metadata: Dict           # Title, word count, etc.
+    story_text: str  # Current story text
+    story_metadata: Dict  # Title, word count, etc.
 
     # Validation state
     compliance_data: Optional[Dict]  # Validation results
-    validation_passed: bool         # True if all checks passed
+    validation_passed: bool  # True if all checks passed
 
     # Quality tracking
     story_versions: List[StoryVersion]  # All attempted versions
     quality_scores: List[QualityMetrics]  # Quality metrics per version
-    best_story_index: int          # Index of highest quality version
+    best_story_index: int  # Index of highest quality version
 
     # Degradation detection
-    degradation_detected: bool     # True if retry made it worse
-    rollback_to_previous: bool     # True if should use previous version
+    degradation_detected: bool  # True if retry made it worse
+    rollback_to_previous: bool  # True if should use previous version
 
     # Retry management
-    retry_count: int               # Number of regeneration attempts (0 = first try)
-    max_retries: int               # Configuration (default 3)
-    feedback_history: List[str]    # Feedback from each validation failure
+    retry_count: int  # Number of regeneration attempts (0 = first try)
+    max_retries: int  # Configuration (default 3)
+    feedback_history: List[str]  # Feedback from each validation failure
+
+    # Enhancement tracking (NEW)
+    enhancement_applied: bool  # True if enhancement node ran
+    pre_enhancement_story: Optional[str]  # Original story before enhancement
+    pre_enhancement_quality: Optional[QualityMetrics]  # Quality before enhancement
+    enhancement_strategies: List[
+        str
+    ]  # Strategies applied (e.g., ["WEAK ENDING", "LOW TONE"])
+    enhancement_improved: bool  # True if enhancement increased quality
 
     # Output
-    final_story: Optional[Dict]    # Complete story object if successful
+    final_story: Optional[Dict]  # Complete story object if successful
     failure_reason: Optional[str]  # Why it failed if max retries hit
 
     # Audio enhancement
-    style_map: Optional[Dict]      # Express-as style assignments (from style_detector)
+    style_map: Optional[Dict]  # Express-as style assignments (from style_detector)
 
 
 # ============================================================================
 # NODE IMPLEMENTATIONS
 # ============================================================================
+
 
 def initialize_state(state: StoryGenerationState) -> StoryGenerationState:
     """
@@ -149,23 +162,55 @@ def generate_story_node(state: StoryGenerationState) -> StoryGenerationState:
     temperature = get_generation_temperature(retry_count)
 
     # Extract framework components
-    archetype = framework.get("archetype", "The Everyman") if framework else "The Everyman"
-    plot = framework.get("plot", "Overcoming the Monster") if framework else "Overcoming the Monster"
-    structure = framework.get("structure", "The Cold Open (In Media Res)") if framework else "The Cold Open (In Media Res)"
-    trope_pack = framework.get("trope_pack", "Dignified Karma") if framework else "Dignified Karma"
+    archetype = (
+        framework.get("archetype", "The Everyman") if framework else "The Everyman"
+    )
+    plot = (
+        framework.get("plot", "Overcoming the Monster")
+        if framework
+        else "Overcoming the Monster"
+    )
+    structure = (
+        framework.get("structure", "The Cold Open (In Media Res)")
+        if framework
+        else "The Cold Open (In Media Res)"
+    )
+    trope_pack = (
+        framework.get("trope_pack", "Dignified Karma")
+        if framework
+        else "Dignified Karma"
+    )
 
     # Determine setting from prompt
-    setting = story_gen.extract_setting(prompt_data.get("text", "")) or "Modern urban/office environment"
+    setting = (
+        story_gen.extract_setting(prompt_data.get("text", ""))
+        or "Modern urban/office environment"
+    )
     topic = prompt_data.get("text", "")
 
-    # Build system prompt
-    system_prompt = story_gen.build_master_story_prompt(
-        archetype=archetype,
-        plot=plot,
-        structure=structure,
-        setting=setting,
-        topic=topic,
-    )
+    # Build system prompt (mode-aware: minimal for flow, structured for compliance)
+    if settings.story_prompt_mode == "minimal":
+        system_prompt = story_gen.build_minimal_story_prompt(
+            archetype=archetype,
+            plot=plot,
+            structure=structure,
+            setting=setting,
+            topic=topic,
+        )
+        logger.debug(
+            "using_minimal_prompt", mode="minimal", optimizes_for="natural_flow"
+        )
+    else:
+        system_prompt = story_gen.build_master_story_prompt(
+            archetype=archetype,
+            plot=plot,
+            structure=structure,
+            setting=setting,
+            topic=topic,
+        )
+        logger.debug(
+            "using_structured_prompt", mode="structured", optimizes_for="compliance"
+        )
 
     # Add retry feedback if this is a retry
     if retry_count > 0 and feedback_history:
@@ -348,9 +393,16 @@ def validate_story_node(state: StoryGenerationState) -> StoryGenerationState:
     state["quality_scores"].append(quality_metrics)
 
     # Update best story index if this is the best so far
-    if quality_metrics["overall_quality"] > state["quality_scores"][state["best_story_index"]]["overall_quality"]:
+    if (
+        quality_metrics["overall_quality"]
+        > state["quality_scores"][state["best_story_index"]]["overall_quality"]
+    ):
         state["best_story_index"] = len(state["story_versions"]) - 1
-        logger.info("new_best_story", index=state["best_story_index"], quality=quality_metrics["overall_quality"])
+        logger.info(
+            "new_best_story",
+            index=state["best_story_index"],
+            quality=quality_metrics["overall_quality"],
+        )
 
     # Update state with results
     state["compliance_data"] = compliance_data
@@ -468,9 +520,287 @@ def format_final_story_node(state: StoryGenerationState) -> StoryGenerationState
 
     # Set failure reason if validation didn't pass
     if not best_version["compliance"]["passed"]:
-        state["failure_reason"] = f"Max retries ({state['max_retries']}) reached without passing validation"
+        state["failure_reason"] = (
+            f"Max retries ({state['max_retries']}) reached without passing validation"
+        )
 
     state["final_story"] = final_story
+
+    return state
+
+
+def enhance_story_node(state: StoryGenerationState) -> StoryGenerationState:
+    """
+    Enhance a validated story by surgically improving weak areas.
+
+    This node runs AFTER retry loop (either passed validation with issues,
+    or exhausted retries). It preserves strong content while amplifying
+    weak areas like endings, tone markers, and narrative punch.
+
+    Philosophy: "Polish the diamond, don't remake it"
+
+    Args:
+        state: Current graph state with validated story
+
+    Returns:
+        Updated state with enhanced story and enhancement metadata
+
+    Enhancement Strategy:
+        - Detect weak areas (punch < 85%, tone < 70%, word count off)
+        - Build targeted enhancement prompt
+        - Call LLM with specific improvement instructions
+        - Preserve original as fallback
+    """
+    story_text = state["story_text"]
+    framework = state.get("framework", {})
+    compliance_data = state.get("compliance_data", {})
+
+    # Get current quality metrics from best version
+    best_index = state["best_story_index"]
+    best_version = state["story_versions"][best_index]
+    quality_metrics = best_version["quality"]
+
+    logger.info(
+        "node_enhance_story_start",
+        overall_quality=f"{quality_metrics['overall_quality']:.2f}",
+        tone=f"{quality_metrics['tone_preservation_score']:.2f}",
+        punch=f"{quality_metrics['narrative_punch_score']:.2f}",
+    )
+
+    # Save pre-enhancement version for fallback
+    state["pre_enhancement_story"] = story_text
+    state["pre_enhancement_quality"] = quality_metrics
+
+    # Detect issues and build enhancement strategies
+    issues = []
+    strategies = []
+
+    # Issue 1: Weak ending (low punch)
+    if quality_metrics["narrative_punch_score"] < 0.85:
+        issues.append(
+            f"Weak ending/climax (punch score: {quality_metrics['narrative_punch_score']:.0%})"
+        )
+        strategies.append(
+            """
+WEAK ENDING - Enhance final 2-3 paragraphs:
+- Add concrete ACTIONS showing protagonist's power (not just reflection)
+- Make antagonist's realization visceral and immediate
+- Show the victory through visible events, not internal monologue
+- End with a crisp action or image that cements the win
+"""
+        )
+
+    # Issue 2: Low tone preservation
+    if quality_metrics["tone_preservation_score"] < 0.70:
+        issues.append(
+            f"Insufficient tone markers (tone score: {quality_metrics['tone_preservation_score']:.0%})"
+        )
+        strategies.append(
+            """
+LOW TONE - Weave in competence markers throughout:
+- Show evidence gathering: "documented", "recorded", "catalogued"
+- Show planning: "methodically", "systematically", "calculated each step"
+- Show execution: "calmly delivered", "precisely timed", "coldly efficient"
+- Avoid mechanical keyword stuffing - integrate naturally into actions
+"""
+        )
+
+    # Issue 3: Too short
+    word_count = best_version["word_count"]
+    if word_count < 450:
+        issues.append(f"Story too short ({word_count} words, target: 450-600)")
+        strategies.append(
+            """
+TOO SHORT - Expand middle section (preparation phase):
+- Add sensory details: sounds, textures, visual cues
+- Show strategic planning steps: research, evidence gathering, timing
+- Develop the leverage moment: how protagonist gains upper hand
+- Target: 450-600 words total
+"""
+        )
+
+    # Issue 4: Too long
+    if word_count > 600:
+        issues.append(f"Story too long ({word_count} words, target: 450-600)")
+        strategies.append(
+            """
+TOO LONG - Tighten prose throughout:
+- Remove unnecessary adjectives and adverbs
+- Use strong action verbs instead of verb phrases
+- Cut redundant descriptions
+- Compress dialogue to essential exchanges
+- Target: 450-600 words total
+"""
+        )
+
+    # Issue 5: Missing archetype
+    if not compliance_data.get("checks", {}).get("archetype_presence", True):
+        archetype = framework.get("archetype", "The Ruler")
+        issues.append(f"Archetype '{archetype}' not clearly represented")
+        strategies.append(
+            f"""
+MISSING ARCHETYPE - Weave '{archetype}' throughout protagonist's choices:
+- Show their core desire/fear driving decisions
+- Reveal archetype through REACTIONS to events (not exposition)
+- Make their archetype motivation visible in 2-3 key moments
+"""
+        )
+
+    # If no issues, skip enhancement
+    if not issues:
+        logger.info("no_enhancement_needed", quality="already_high")
+        state["enhancement_applied"] = False
+        return state
+
+    # Build enhancement prompt
+    archetype = framework.get("archetype", "The Ruler")
+    plot = framework.get("plot", "Overcoming the Monster")
+    structure = framework.get("structure", "The Cold Open")
+
+    enhancement_prompt = f"""You are a story enhancement specialist. Your job: surgically improve weak areas while preserving strong content.
+
+ORIGINAL STORY (PRESERVE WHAT WORKS):
+{story_text}
+
+CURRENT QUALITY ANALYSIS:
+- Overall Quality: {quality_metrics['overall_quality']:.0%}
+- Tone Preservation: {quality_metrics['tone_preservation_score']:.0%}
+- Narrative Punch: {quality_metrics['narrative_punch_score']:.0%}
+- Compliance: {quality_metrics['compliance_score']:.0%}
+
+IDENTIFIED ISSUES:
+{chr(10).join(f'{i+1}. {issue}' for i, issue in enumerate(issues))}
+
+ENHANCEMENT STRATEGIES:
+{chr(10).join(strategies)}
+
+REQUIREMENTS:
+1. PRESERVE all strong paragraphs (setup, middle if working well)
+2. ENHANCE ONLY the weak areas identified above
+3. Maintain first-person perspective throughout
+4. Keep framework consistent: {archetype} + {plot} + {structure}
+5. Target word count: 450-600 words
+6. Output the COMPLETE enhanced story (not just changes)
+7. Focus on amplifying impact WITHOUT losing natural flow
+
+Your goal: Take this good story and make it GREAT by fixing only what's weak.
+"""
+
+    # Call LLM for enhancement
+    llm = ChatOpenAI(
+        model=settings.openai_model,
+        api_key=settings.openai_api_key,
+        temperature=0.7,  # Lower temp for focused edits
+        max_tokens=1200,
+    )
+
+    logger.debug("calling_openai_for_enhancement", model=settings.openai_model)
+    response = llm.invoke(enhancement_prompt)
+    enhanced_text = response.content.strip()
+
+    # Clean enhanced story
+    enhanced_text = clean_story(enhanced_text)
+
+    # Update state with enhanced version
+    state["story_text"] = enhanced_text
+    state["enhancement_applied"] = True
+    state["enhancement_strategies"] = [s.split("-")[0].strip() for s in strategies]
+
+    logger.info(
+        "node_enhance_story_complete",
+        issues_fixed=len(issues),
+        strategies_applied=len(strategies),
+        new_word_count=count_words(enhanced_text),
+    )
+
+    return state
+
+
+def validate_enhanced_story_node(state: StoryGenerationState) -> StoryGenerationState:
+    """
+    Validate the enhanced story and decide whether to use it.
+
+    Compares enhanced version against pre-enhancement version.
+    If enhancement degraded quality, falls back to original.
+
+    Args:
+        state: Current graph state with enhanced story
+
+    Returns:
+        Updated state with enhancement decision
+    """
+    # If enhancement wasn't applied, skip validation
+    if not state.get("enhancement_applied", False):
+        logger.info("skipping_enhanced_validation", reason="no_enhancement_applied")
+        state["enhancement_improved"] = False
+        return state
+
+    enhanced_text = state["story_text"]
+    original_text = state["pre_enhancement_story"]
+    framework = state.get("framework", {})
+
+    # Validate enhanced version (using same validation as main node)
+    enhanced_compliance = story_gen.validate_compliance(enhanced_text, framework)
+
+    enhanced_quality = calculate_quality_metrics(
+        story_text=enhanced_text,
+        compliance_data=enhanced_compliance,
+    )
+
+    # Get pre-enhancement metrics
+    original_quality = state["pre_enhancement_quality"]
+
+    # Compare quality
+    overall_delta = (
+        enhanced_quality["overall_quality"] - original_quality["overall_quality"]
+    )
+    tone_delta = (
+        enhanced_quality["tone_preservation_score"]
+        - original_quality["tone_preservation_score"]
+    )
+    punch_delta = (
+        enhanced_quality["narrative_punch_score"]
+        - original_quality["narrative_punch_score"]
+    )
+
+    logger.info(
+        "enhancement_quality_comparison",
+        overall_delta=f"{overall_delta:+.2f}",
+        tone_delta=f"{tone_delta:+.2f}",
+        punch_delta=f"{punch_delta:+.2f}",
+        enhanced_overall=f"{enhanced_quality['overall_quality']:.2f}",
+        original_overall=f"{original_quality['overall_quality']:.2f}",
+    )
+
+    # Decision: Use enhanced if improved OR at least didn't degrade significantly
+    if overall_delta >= 0 or overall_delta >= -0.05:  # Allow 5% tolerance
+        logger.info("enhancement_accepted", delta=f"{overall_delta:+.2%}")
+        state["enhancement_improved"] = True
+
+        # Update story_versions with enhanced version
+        enhanced_version: StoryVersion = {
+            "text": enhanced_text,
+            "word_count": count_words(enhanced_text),
+            "compliance": enhanced_compliance,
+            "quality": enhanced_quality,
+            "retry_count": state["retry_count"],
+        }
+        state["story_versions"].append(enhanced_version)
+        state["quality_scores"].append(enhanced_quality)
+        state["best_story_index"] = len(state["story_versions"]) - 1
+
+        # Update validation status
+        state["validation_passed"] = enhanced_compliance["passed"]
+        state["compliance_data"] = enhanced_compliance
+    else:
+        logger.warning(
+            "enhancement_rejected",
+            delta=f"{overall_delta:+.2%}",
+            using="original",
+        )
+        state["enhancement_improved"] = False
+        # Restore original story
+        state["story_text"] = original_text
 
     return state
 

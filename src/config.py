@@ -26,7 +26,8 @@ class Settings(BaseSettings):
 
     # OpenAI API (for story generation)
     openai_api_key: Optional[str] = Field(default=None, description="OpenAI API key")
-    openai_model: str = Field(default="gpt-4o-mini", description="OpenAI model to use")
+    openai_model: str = Field(default="gpt-4o", description="OpenAI model to use")
+    story_prompt_mode: str = Field(default="minimal", description="Prompt mode: 'minimal' (natural flow) or 'structured' (compliance)")
 
     # Voice Live API (for audio generation - Phase 3)
     voice_live_endpoint: Optional[str] = Field(default=None, description="Voice Live WebSocket endpoint")

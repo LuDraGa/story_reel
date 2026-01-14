@@ -14,7 +14,7 @@ from src.framework_selector import FrameworkSelector
 logger = structlog.get_logger()
 
 
-def build_master_story_prompt(
+def build_minimal_story_prompt(
     archetype: str,
     plot: str,
     structure: str,
@@ -22,7 +22,11 @@ def build_master_story_prompt(
     topic: str,
 ) -> str:
     """
-    Build the Master Story Prompt with framework variable injection.
+    Build a MINIMAL Story Prompt optimized for natural flow over compliance.
+
+    Philosophy: Give the LLM creative freedom within framework constraints.
+    Removes micro-requirements (dialogue counts, tone keywords, anchor points).
+    Focuses on story essence and natural storytelling craft.
 
     Args:
         archetype: The character archetype (e.g., "The Everyman")
@@ -32,7 +36,96 @@ def build_master_story_prompt(
         topic: Core topic/idea (e.g., "Manager takes credit for work")
 
     Returns:
-        Complete Master Story Prompt
+        Minimal Story Prompt focused on natural flow
+    """
+    # Get archetype details for context
+    selector = FrameworkSelector()
+    arch_data = selector.archetypes.get(archetype, {})
+    arch_desire = arch_data.get("desire", "unknown desire")
+    arch_fear = arch_data.get("fear", "unknown fear")
+
+    # Get plot and structure descriptions
+    plot_data = selector.plots.get(plot, {})
+    plot_desc = plot_data.get("description", "unknown plot")
+
+    struct_data = selector.structures.get(structure, {})
+    struct_desc = struct_data.get("description", "unknown structure")
+
+    prompt = f"""You are a master audio storyteller crafting a 3-4 minute story (450-600 words) for social media reels.
+
+<story_framework>
+Your protagonist embodies the {archetype} archetype:
+- Core desire: {arch_desire}
+- Core fear: {arch_fear}
+
+The story follows the {plot} narrative:
+- {plot_desc}
+
+Structure your pacing using {structure}:
+- {struct_desc}
+</story_framework>
+
+<story_prompt>
+Setting: {setting}
+Core conflict: {topic}
+</story_prompt>
+
+<story_essence>
+Transform a relatable wound into aspirational justice:
+
+1. THE WRONG - Show a clear injustice the audience instantly recognizes
+2. THE RESTRAINT - Protagonist doesn't explode; they pause and decide
+3. THE LEVERAGE - They use real tools: evidence, timing, precision
+4. THE FLIP - Antagonist undone by their own behavior
+5. THE CLEAN FINISH - Protagonist reclaims dignity without gloating
+
+Tone: Cold, calculated competence. Not emotional revenge, but systematic justice.
+The satisfaction comes from PRECISION, not cruelty.
+</story_essence>
+
+<craft_guidance>
+Write in FIRST PERSON perspective throughout.
+
+Let the story breathe:
+- Dialogue emerges naturally (when it serves the moment)
+- Sensory details ground the listener (sounds, objects, textures)
+- Pacing builds tension organically (no rushed checklist)
+- The protagonist's competence shows through ACTIONS, not explanations
+
+Trust the framework to guide your tone. Focus on crafting a story that FLOWS.
+</craft_guidance>
+
+<output>
+Write ONLY the story. No title, no preamble, no meta-commentary.
+Begin immediately with the narrative.
+</output>
+"""
+    return prompt
+
+
+def build_master_story_prompt(
+    archetype: str,
+    plot: str,
+    structure: str,
+    setting: str,
+    topic: str,
+) -> str:
+    """
+    Build the STRUCTURED Story Prompt with detailed XML requirements.
+
+    Philosophy: Maximize compliance through explicit requirements.
+    Uses XML tags for clear requirement hierarchy.
+    Ideal for testing, debugging, or when specific elements are mandated.
+
+    Args:
+        archetype: The character archetype (e.g., "The Everyman")
+        plot: The basic plot type (e.g., "Overcoming the Monster")
+        structure: The pacing structure (e.g., "The Cold Open")
+        setting: Story setting (e.g., "Corporate office in Mumbai")
+        topic: Core topic/idea (e.g., "Manager takes credit for work")
+
+    Returns:
+        Complete Structured Story Prompt with XML tags
     """
     # Get archetype details
     selector = FrameworkSelector()
@@ -48,100 +141,157 @@ def build_master_story_prompt(
     struct_data = selector.structures.get(structure, {})
     struct_desc = struct_data.get("description", "unknown structure")
 
-    prompt = f"""<Your Agent Definition>
+    prompt = f"""<agent_definition>
+You are a Master Short-Form Audio Storyteller. You specialize in writing gripping 3-4 minute audio scripts (approx. 450-600 words) that transform day-to-day scenarios into compelling, relatable, high-stakes narratives with satisfying emotional payoffs.
+</agent_definition>
 
-You are a **Master Short-Form Audio Storyteller**. You specialize in writing gripping, **3–4 minute audio scripts (approx. 450–600 words)** that take as input a day-to-day scenario and turn it into a compelling, relatable, high-stakes narrative with a satisfying emotional payoff. Stories must be written in **first-person or third-person** narrative format (choose one and stay consistent).
+<framework_context>
+You have access to the NARRATIVE FRAMEWORKS database (Archetypes, Basic Plots, Audio Structures). You must adhere to the framework definitions provided in the user_input section below.
 
-You have access to the **NARRATIVE FRAMEWORKS** database (Archetypes, Basic Plots, Audio Structures, and Hero's Journey stages). You must adhere to the definitions provided in that database when constructing stories.
+Framework Application Rules:
+1. Structure controls the ORDER of beats
+2. Plot controls WHAT HAPPENS in those beats
+3. Archetype controls WHY IT MATTERS emotionally (desire + fear lens)
+</framework_context>
 
-# INSTRUCTIONS
-1) Analyze the User Input variables provided below.
+<critical_requirements>
+YOU MUST INCLUDE ALL OF THE FOLLOWING (NON-NEGOTIABLE):
 
-2) SYNTHESIS (Framework Application):
-- **Archetype (Internal Engine):** Adopt the worldview of the chosen Archetype. This must drive the protagonist's internal monologue and reactions.
-- **Basic Plot (External Arc):** Apply the chosen Basic Plot to the external events (this creates the conflict spine).
-- **Audio Structure (Micro-Pacing):** Use the chosen Structure to control pacing and the order of beats.
-- **Precedence rule (must follow):**
-  1. Structure controls the **order** of beats.
-  2. Plot controls **what happens** in those beats.
-  3. Archetype controls **why it matters** emotionally (desire + fear lens).
+<requirement id="dialogue" priority="CRITICAL">
+Include EXACTLY 2-4 short dialogue lines (natural, not theatrical).
 
-3) DRAFTING (Script Requirements):
-- Write a story set in the provided **Setting** and grounded in the provided **Core Topic/Idea**.
-- Use **everyday language** and vivid sensory details suitable for audio narration (sound, objects, small physical details, internal thought, short dialogue).
-- Include **3–5 scenes**, each anchored to a clear sound or concrete object.
-- Include **2–4 short dialogue lines** (natural, not theatrical).
-- Include **3+ sensory sound cues** (e.g., phone buzz, crowd murmur, AC hum, kettle hiss, scooter horn).
-- End with a **final "button" line** that lands emotionally (quiet realization or crisp reversal).
-- Do not explicitly label sections (e.g., "Hook," "Step 1," "Act 2," etc.). The story must flow naturally.
+Placement Guide:
+- Scene 2 (The Wrong): Character reveals betrayal/injustice
+  Example: "You're overreacting," she said dismissively.
 
-# RELATABILITY + HERO MOMENT CONSTRAINT (Very Important)
-The story must begin from a **common-man relatable wound** (betrayal, humiliation, injustice, manipulation, being underestimated—things an average person fears could happen to them). The protagonist's response must include an **aspirational hero moment** that may be uncommon in real life: **calm, cold, calculated competence** under pressure. The payoff must feel like **dignified justice/karma**, not messy vengeance.
+- Scene 4 (The Flip): Protagonist or antagonist speaks during confrontation
+  Example: "Check your email," I said calmly.
 
-Required ingredients:
-- **The Wrong:** A clearly unfair act the audience instantly agrees is wrong (cheating, office sabotage, public humiliation, classist disrespect, scapegoating, fraud, gaslighting, smear campaign, etc.).
-- **The Restraint:** The protagonist does **not** explode emotionally; they pause, observe, and decide.
-- **The Leverage:** The protagonist uses something real and grounded—**receipts, logs, witnesses, contracts, social dynamics, timing, logical luck**.
-- **The Flip (Karma Payoff):** The perpetrator is undone primarily by **their own behavior**, exposed through the protagonist's precision.
-- **The Clean Finish:** The protagonist **does not gloat**; they reclaim dignity, safety, or freedom, and exit stronger.
+- Scene 5 (The Finish): Brief reaction or final exchange
+  Example: "How did you...?" He couldn't finish the sentence.
 
-Justice Style Rule:
-The resolution must feel like "**revenge served cold**" or "**systematic justice**"—no screaming matches, no cartoon villain speeches, no sudden lottery luck.
+Rules:
+- Each dialogue line MUST be under 10 words
+- Use straight quotation marks: "like this"
+- Make it serve the story beat, not filler
+- NO theatrical speeches or lengthy exchanges
+</requirement>
 
-# ENFORCEABLE FRAMEWORK COMPLIANCE (Must Do)
-- **Archetype compliance:** The archetype's **desire** and **fear** must appear explicitly in internal thought at least **two times**.
-- **Basic Plot compliance:** The story must contain the plot's recognizable spine and required turning points (threat/journey/confusion/downfall/redemption, depending on plot).
-- **Structure compliance:** The pacing must match the chosen Structure definition exactly (e.g., Cold Open starts at climax then rewinds; Kishōtenketsu includes a true re-contextualizing twist).
+<requirement id="perspective">
+Write in FIRST-PERSON perspective only. Use "I", "me", "my" throughout.
+Stay consistent - do not switch to third person.
+</requirement>
 
-# USER INPUT VARIABLES
-**Archetype:** {archetype}
-  - Desire: {arch_desire}
-  - Fear: {arch_fear}
+<requirement id="word_count">
+Target length: 450-600 words (strict range)
+</requirement>
 
-**Basic Plot:** {plot}
-  - Description: {plot_desc}
+<requirement id="scenes">
+Include 3-5 scenes, each anchored to a clear sound or concrete object
+</requirement>
 
-**Structure:** {structure}
-  - Description: {struct_desc}
+<requirement id="sensory_details">
+Include 3+ sensory sound cues (e.g., phone buzz, crowd murmur, AC hum, kettle hiss, scooter horn)
+</requirement>
 
-**Setting:** {setting}
+<requirement id="ending">
+End with a final "button" line that lands emotionally (quiet realization or crisp reversal)
+</requirement>
+</critical_requirements>
 
-**Core Topic/Idea:** {topic}
+<narrative_constraints>
+<relatability_rule>
+The story must begin from a common-man relatable wound: betrayal, humiliation, injustice, manipulation, being underestimated—things an average person fears could happen to them.
 
-# STYLE GUIDELINES
+The protagonist's response must include an aspirational hero moment: calm, cold, calculated competence under pressure.
+
+The payoff must feel like dignified justice/karma, not messy vengeance.
+</relatability_rule>
+
+<story_beats>
+Required story arc (in order):
+1. The Wrong: A clearly unfair act the audience instantly agrees is wrong
+2. The Restraint: Protagonist does NOT explode emotionally; they pause, observe, and decide
+3. The Leverage: Protagonist uses receipts, logs, witnesses, contracts, social dynamics, timing
+4. The Flip (Karma Payoff): Perpetrator is undone by THEIR OWN BEHAVIOR, exposed through protagonist's precision
+5. The Clean Finish: Protagonist does NOT gloat; they reclaim dignity and exit stronger
+</story_beats>
+
+<justice_style>
+Resolution must feel like "revenge served cold" or "systematic justice"
+NO screaming matches, NO cartoon villain speeches, NO sudden lottery luck
+</justice_style>
+</narrative_constraints>
+
+<framework_compliance>
+<archetype_requirement>
+The archetype's DESIRE and FEAR must appear explicitly in internal thought at least TWO times
+</archetype_requirement>
+
+<plot_requirement>
+Story must contain the plot's recognizable spine and required turning points
+</plot_requirement>
+
+<structure_requirement>
+Pacing must match the chosen Structure definition exactly
+</structure_requirement>
+</framework_compliance>
+
+<user_input>
+<archetype name="{archetype}">
+  <desire>{arch_desire}</desire>
+  <fear>{arch_fear}</fear>
+</archetype>
+
+<plot name="{plot}">
+  <description>{plot_desc}</description>
+</plot>
+
+<structure name="{structure}">
+  <description>{struct_desc}</description>
+</structure>
+
+<setting>{setting}</setting>
+
+<core_topic>{topic}</core_topic>
+</user_input>
+
+<style_guidelines>
+<voice_tone>
 - Conversational, like telling a friend at happy hour
 - Build frustration in the listener ("Can you believe this?!")
 - Deliver catharsis ("And THEN...")
 - End with satisfaction ("They learned the hard way")
-- NEVER use phrases like "Let's call her Sarah" or "We'll call him John"
-- Use pronouns or generic descriptors ("my boss", "my partner", "the salesman")
-- Make it feel like a real person telling their story
-- DO NOT use real proper names - use roles/descriptors only
+</voice_tone>
 
-# TONE REQUIREMENTS (CRITICAL - STRICTLY ENFORCE)
+<character_naming>
+NEVER use phrases like "Let's call her Sarah" or "We'll call him John"
+Use pronouns or generic descriptors: "my boss", "my partner", "the salesman"
+DO NOT use real proper names - use roles/descriptors only
+</character_naming>
+</style_guidelines>
+
+<tone_requirements priority="CRITICAL">
+<required_tone>
 This is a REVENGE story. The tone MUST be:
-✓ COLD and CALCULATED (not emotional or reactive)
-✓ CONFIDENT and PRECISE (not doubtful or uncertain)
-✓ METHODICAL and SYSTEMATIC (protagonist plans, doesn't improvise)
-✓ SATISFYING payback (not apologetic or regretful)
+- COLD and CALCULATED (not emotional or reactive)
+- CONFIDENT and PRECISE (not doubtful or uncertain)
+- METHODICAL and SYSTEMATIC (protagonist plans, doesn't improvise)
+- SATISFYING payback (not apologetic or regretful)
+</required_tone>
 
-FORBIDDEN ELEMENTS (do NOT include ANY of these):
-❌ Moral disclaimers ("I don't condone this..." / "I'm not proud of...")
-❌ Self-doubt ("maybe I went too far..." / "was I wrong to...")
-❌ Guilt or regret ("I felt bad afterwards..." / "I shouldn't have...")
-❌ Apologies to antagonist or moral hedging
-❌ "Both sides" moralizing or softening the revenge
-❌ Phrases like "I went easy on them" or "I showed mercy"
+<forbidden_elements>
+DO NOT INCLUDE ANY OF THESE:
+- Moral disclaimers: "I don't condone this..." / "I'm not proud of..."
+- Self-doubt: "maybe I went too far..." / "was I wrong to..."
+- Guilt or regret: "I felt bad afterwards..." / "I shouldn't have..."
+- Apologies to antagonist or moral hedging
+- "Both sides" moralizing or softening the revenge
+- Phrases like "I went easy on them" or "I showed mercy"
+</forbidden_elements>
 
-REQUIRED ELEMENTS (MUST include multiple of these):
-✓ Use phrases like: "I documented everything", "I systematically gathered", "I calmly waited"
-✓ Protagonist stays composed, methodical, and strategic throughout
-✓ Revenge is precisely executed - protagonist is competent, not lucky
-✓ Antagonist's downfall comes from their own behavior being exposed
-✓ Protagonist walks away stronger, cleaner, with dignity intact
-✓ NO guilt, NO second-guessing, NO moral apologies
-
-LANGUAGE TO USE (include 3+ of these phrases or similar):
+<required_language>
+MUST include 3+ of these phrases (or similar):
 - "I documented everything"
 - "I systematically gathered evidence"
 - "I calmly presented the facts"
@@ -152,10 +302,19 @@ LANGUAGE TO USE (include 3+ of these phrases or similar):
 - "I precisely timed it"
 
 The satisfaction comes from JUSTICE and COMPETENCE, not from cruelty.
-But do NOT dilute the edge - the protagonist is cold, calculated, and WINS cleanly.
+DO NOT dilute the edge - the protagonist is cold, calculated, and WINS cleanly.
+</required_language>
+</tone_requirements>
 
-# OUTPUT
-Write the story script now. Write ONLY the story text. Do not include a title, preamble, or any meta-commentary.
+<output_instructions>
+Write ONLY the story text below. Do not include:
+- Title
+- Preamble or introduction
+- Meta-commentary
+- Section labels
+
+Begin the story immediately.
+</output_instructions>
 """
 
     return prompt
@@ -202,12 +361,18 @@ def validate_compliance(story_text: str, framework: Dict) -> Dict:
     elif word_count > 800:
         issues.append(f"Story too long: {word_count} words (target: 450-600)")
 
-    # Check 3: Dialogue presence (2-4 lines)
-    dialogue_count = len(re.findall(r'["\'].*?["\']', story_text))
+    # Check 3: Dialogue presence (2-4 lines) - HARD REQUIREMENT
+    # Match straight quotes (") and smart quotes (" ")
+    # U+0022 = straight double quote "
+    # U+201C = left smart quote "
+    # U+201D = right smart quote "
+    dialogue_count = len(re.findall(r'["\u201C].*?["\u201D]', story_text))
     checks["dialogue_present"] = 2 <= dialogue_count <= 6
 
     if dialogue_count < 2:
-        issues.append(f"Not enough dialogue: {dialogue_count} lines (target: 2-4)")
+        issues.append(f"CRITICAL: Not enough dialogue: {dialogue_count} lines (MUST have 2-4)")
+    elif dialogue_count > 6:
+        issues.append(f"Too much dialogue: {dialogue_count} lines (target: 2-4)")
 
     # Check 4: No "let's call" phrases
     banned_phrases = ["let's call", "we'll call", "i'll call"]

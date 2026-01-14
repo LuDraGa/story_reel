@@ -5,15 +5,31 @@ Uses LLM to analyze story paragraphs and map to appropriate express-as styles
 based on emotional tone, scene context, and narrative phase.
 """
 
-import json
 from typing import Dict, List, Optional, Tuple
 
 import structlog
 from openai import OpenAI
+from pydantic import BaseModel, Field
 
 from src.config import settings
 
 logger = structlog.get_logger()
+
+
+# ============================================================================
+# PYDANTIC MODELS FOR STRUCTURED PARSING
+# ============================================================================
+
+
+class StyleDetectionResponse(BaseModel):
+    """Structured response for style detection."""
+
+    style: str = Field(description="The selected emotional style name")
+    reasoning: str = Field(
+        description="Brief explanation for the style selection (10-15 words)",
+        min_length=10,
+        max_length=100,
+    )
 
 
 # ============================================================================
@@ -24,25 +40,25 @@ logger = structlog.get_logger()
 VOICE_STYLES = {
     "en-US-AriaNeural": [
         "narration-professional",  # Default narrator tone
-        "unfriendly",              # Cold, distant, revenge tone
-        "angry",                   # Rage, confrontation
-        "chat",                    # Casual, conversational
-        "sad",                     # Melancholy, regret
-        "cheerful",                # Upbeat, happy
-        "newscast-formal",         # Objective, factual
-        "shouting",                # Yelling, intense
-        "terrified",               # Fear, panic
-        "excited",                 # High energy, anticipation
-        "friendly",                # Warm, approachable
-        "hopeful",                 # Optimistic
-        "newscast-casual",         # Conversational news
-        "empathetic",              # Understanding, caring
-        "customerservice",         # Professional, helpful
-        "whispering",              # Quiet, secretive
+        "unfriendly",  # Cold, distant, revenge tone
+        "angry",  # Rage, confrontation
+        "chat",  # Casual, conversational
+        "sad",  # Melancholy, regret
+        "cheerful",  # Upbeat, happy
+        "newscast-formal",  # Objective, factual
+        "shouting",  # Yelling, intense
+        "terrified",  # Fear, panic
+        "excited",  # High energy, anticipation
+        "friendly",  # Warm, approachable
+        "hopeful",  # Optimistic
+        "newscast-casual",  # Conversational news
+        "empathetic",  # Understanding, caring
+        "customerservice",  # Professional, helpful
+        "whispering",  # Quiet, secretive
     ],
     "en-US-DavisNeural": [
-        "angry",                   # Male angry tone
-        "sad",                     # Male sad tone
+        "angry",  # Male angry tone
+        "sad",  # Male sad tone
     ],
     # Fallback voices have no express-as support
     "en-GB-SoniaNeural": [],
@@ -54,6 +70,7 @@ VOICE_STYLES = {
 # ============================================================================
 # STYLE DETECTION FUNCTIONS
 # ============================================================================
+
 
 def get_available_styles(voice_id: str) -> List[str]:
     """
@@ -121,33 +138,39 @@ Select ONE style that best matches the emotional tone. For revenge stories:
 - Setup/planning: chat, narration-professional
 - Cold satisfaction: unfriendly
 - Confrontation/action: angry, unfriendly
-- Aftermath: chat, hopeful
-
-Respond with JSON:
-{{
-    "style": "style-name",
-    "reasoning": "Brief explanation (10-15 words)"
-}}"""
+- Aftermath: chat, hopeful"""
 
     try:
         client = OpenAI(api_key=settings.openai_api_key)
 
-        response = client.chat.completions.create(
+        # Use structured parsing with Pydantic model
+        completion = client.chat.completions.parse(
             model="gpt-4o-mini",
             messages=[
-                {"role": "system", "content": "You are an expert at analyzing emotional tone for text-to-speech narration."},
-                {"role": "user", "content": prompt}
+                {
+                    "role": "system",
+                    "content": "You are an expert at analyzing emotional tone for text-to-speech narration. Select the most appropriate style from the available options.",
+                },
+                {"role": "user", "content": prompt},
             ],
-            temperature=0.3,
+            response_format=StyleDetectionResponse,
+            temperature=0.35,
             max_tokens=150,
         )
 
-        result_text = response.choices[0].message.content.strip()
+        # Extract parsed response
+        parsed_response = completion.choices[0].message.parsed
 
-        # Parse JSON response
-        result = json.loads(result_text)
-        style = result.get("style")
-        reasoning = result.get("reasoning", "")
+        # DEBUG: Log the structured response
+        logger.info(
+            "style_detection_structured_response",
+            paragraph_index=paragraph_index,
+            style=parsed_response.style,
+            reasoning=parsed_response.reasoning,
+        )
+
+        style = parsed_response.style
+        reasoning = parsed_response.reasoning
 
         # Validate style is in available list
         if style not in available_styles:
@@ -168,21 +191,14 @@ Respond with JSON:
 
         return style, reasoning
 
-    except json.JSONDecodeError as e:
-        logger.error(
-            "style_detection_json_parse_failed",
-            error=str(e),
-            response_text=result_text if 'result_text' in locals() else None,
-        )
-        return available_styles[0], "JSON parse error, using default"
-
     except Exception as e:
         logger.error(
             "style_detection_failed",
             error=str(e),
             paragraph_index=paragraph_index,
+            error_type=type(e).__name__,
         )
-        return available_styles[0], f"Error: {str(e)}"
+        return available_styles[0], f"Parse error, using default"
 
 
 def detect_story_styles(
@@ -249,11 +265,13 @@ def detect_story_styles(
             framework,
         )
 
-        sections.append({
-            "paragraph_index": idx,
-            "style": style,
-            "reasoning": reasoning,
-        })
+        sections.append(
+            {
+                "paragraph_index": idx,
+                "style": style,
+                "reasoning": reasoning,
+            }
+        )
 
     # Select global style (most common or default)
     style_counts = {}
@@ -287,6 +305,7 @@ def detect_story_styles(
 # ============================================================================
 # CONVENIENCE FUNCTIONS
 # ============================================================================
+
 
 def get_style_for_paragraph(
     style_map: Optional[Dict],

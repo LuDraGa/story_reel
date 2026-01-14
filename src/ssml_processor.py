@@ -21,11 +21,11 @@ logger = structlog.get_logger()
 
 # Break durations (capped at 1800ms per user requirement)
 BREAK_DURATIONS = {
-    "sentence": "400ms",      # Between sentences
-    "paragraph": "800ms",     # Between paragraphs
-    "dramatic": "1200ms",     # Em dash, "But", ellipsis
-    "scene": "1500ms",        # Scene transitions
-    "maximum": "1800ms",      # Hard cap (never exceed)
+    "sentence": "400ms",  # Between sentences
+    "paragraph": "800ms",  # Between paragraphs
+    "dramatic": "1200ms",  # Em dash, "But", ellipsis
+    "scene": "1500ms",  # Scene transitions
+    "maximum": "1800ms",  # Hard cap (never exceed)
 }
 
 # Volume emphasis patterns (replaces non-working <emphasis> tags)
@@ -34,30 +34,28 @@ VOLUME_EMPHASIS_PATTERNS = [
     # Revenge payoff phrases
     r"\b(exposed|revealed|documented|confronted|presented|handed|showed)\b",
     r"\b(caught|busted|trapped|cornered|demolished|destroyed)\b",
-
     # Action verbs (protagonist taking control)
     r"\b(calculated|planned|methodically|systematically|precisely)\b",
-
     # Emotional peaks
     r"\b(gasped|froze|realized|discovered|understood)\b",
-
     # Intensity words
     r"\b(every single|all of it|everything|nothing|never|always)\b",
 ]
 
 # Dramatic pause indicators (em dash, ellipsis, before reveals)
 PAUSE_INDICATORS = [
-    r"—",          # Em dash
-    r"\.\.\.",     # Ellipsis
-    r"\. And ",    # Sentence break with "And" (buildup)
-    r"\. But ",    # Sentence break with "But" (twist)
-    r"\. Then ",   # Sentence break with "Then" (progression)
+    r"—",  # Em dash
+    r"\.\.\.",  # Ellipsis
+    r"\. And ",  # Sentence break with "And" (buildup)
+    r"\. But ",  # Sentence break with "But" (twist)
+    r"\. Then ",  # Sentence break with "Then" (progression)
 ]
 
 
 # ============================================================================
 # SSML PROCESSOR CLASS
 # ============================================================================
+
 
 class SSMLProcessor:
     """
@@ -79,10 +77,10 @@ class SSMLProcessor:
         """
         # Default prosody settings (1.2x pace, volume emphasis, break durations)
         self.config = prosody_config or {
-            "base_rate": "1.2",          # 1.2x normal speed
-            "base_pitch": "+0%",         # Normal pitch
-            "dialogue_pitch": "+8%",     # Higher for dialogue
-            "volume_emphasis": "loud",   # Volume level for emphasis (replaces <emphasis>)
+            "base_rate": "1.10",  # 1.10x normal speed
+            "base_pitch": "+0%",  # Normal pitch
+            "dialogue_pitch": "+8%",  # Higher for dialogue
+            "volume_emphasis": "loud",  # Volume level for emphasis (replaces <emphasis>)
             "sentence_break": BREAK_DURATIONS["sentence"],
             "paragraph_break": BREAK_DURATIONS["paragraph"],
             "dramatic_break": BREAK_DURATIONS["dramatic"],
@@ -160,6 +158,7 @@ class SSMLProcessor:
             paragraph_style = None
             if style_map:
                 from src.style_detector import get_style_for_paragraph
+
                 paragraph_style = get_style_for_paragraph(style_map, i)
 
             # Add express-as wrapper if style available
@@ -172,7 +171,7 @@ class SSMLProcessor:
 
             # Close express-as wrapper
             if paragraph_style:
-                ssml_parts.append('</mstts:express-as>')
+                ssml_parts.append("</mstts:express-as>")
 
             # Add paragraph break (except after last paragraph)
             if i < len(paragraphs) - 1:
@@ -233,7 +232,7 @@ class SSMLProcessor:
             List of sentences
         """
         # Simple sentence splitting (can be enhanced)
-        sentences = re.split(r'(?<=[.!?])\s+', text)
+        sentences = re.split(r"(?<=[.!?])\s+", text)
         return [s.strip() for s in sentences if s.strip()]
 
     def _is_dialogue(self, sentence: str) -> bool:
@@ -267,9 +266,7 @@ class SSMLProcessor:
             text = match.group(2)
 
             # Wrap dialogue in higher pitch and loud volume
-            return (
-                f'{quote}<prosody pitch="{self.config["dialogue_pitch"]}" volume="{self.config["volume_emphasis"]}">{text}</prosody>{quote}'
-            )
+            return f'{quote}<prosody pitch="{self.config["dialogue_pitch"]}" volume="{self.config["volume_emphasis"]}">{text}</prosody>{quote}'
 
         result = re.sub(dialogue_pattern, replace_dialogue, sentence)
 
@@ -290,10 +287,11 @@ class SSMLProcessor:
 
         # Add volume emphasis for key phrases
         for pattern in VOLUME_EMPHASIS_PATTERNS:
+
             def add_volume(match):
                 word = match.group(0)
                 # Avoid double-wrapping
-                if '<prosody' in result[max(0, match.start()-50):match.start()]:
+                if "<prosody" in result[max(0, match.start() - 50) : match.start()]:
                     return word
                 return f'<prosody volume="{self.config["volume_emphasis"]}">{word}</prosody>'
 
@@ -316,37 +314,33 @@ class SSMLProcessor:
 
         # Add pauses at em dashes (dramatic)
         result = re.sub(
-            r'—',
-            f'<break time="{self.config["dramatic_break"]}"/>',
-            result
+            r"—", f'<break time="{self.config["dramatic_break"]}"/>', result
         )
 
         # Add pauses at ellipsis (dramatic)
         result = re.sub(
-            r'\.\.\.',
-            f'...<break time="{self.config["dramatic_break"]}"/>',
-            result
+            r"\.\.\.", f'...<break time="{self.config["dramatic_break"]}"/>', result
         )
 
         # Add pause before "And" reveals (paragraph)
         result = re.sub(
-            r'\.\s+(And)\s+',
+            r"\.\s+(And)\s+",
             f'. <break time="{self.config["paragraph_break"]}"/>\\1 ',
-            result
+            result,
         )
 
         # Add pause before "But" twists (dramatic)
         result = re.sub(
-            r'\.\s+(But)\s+',
+            r"\.\s+(But)\s+",
             f'. <break time="{self.config["dramatic_break"]}"/>\\1 ',
-            result
+            result,
         )
 
         # Add pause before "Then" progressions (paragraph)
         result = re.sub(
-            r'\.\s+(Then)\s+',
+            r"\.\s+(Then)\s+",
             f'. <break time="{self.config["paragraph_break"]}"/>\\1 ',
-            result
+            result,
         )
 
         return result
@@ -362,21 +356,24 @@ class SSMLProcessor:
             Tuple of (is_valid, error_message)
         """
         # Check for required tags
-        if not ssml.startswith('<speak'):
+        if not ssml.startswith("<speak"):
             return False, "Missing <speak> opening tag"
 
-        if not ssml.endswith('</speak>'):
+        if not ssml.endswith("</speak>"):
             return False, "Missing </speak> closing tag"
 
         # Check for balanced tags (basic)
-        open_tags = ssml.count('<prosody')
-        close_tags = ssml.count('</prosody>')
+        open_tags = ssml.count("<prosody")
+        close_tags = ssml.count("</prosody>")
         if open_tags != close_tags:
-            return False, f"Unbalanced <prosody> tags (open: {open_tags}, close: {close_tags})"
+            return (
+                False,
+                f"Unbalanced <prosody> tags (open: {open_tags}, close: {close_tags})",
+            )
 
         # Check for voice tag (required by Azure TTS)
-        if '<voice name=' not in ssml:
-            return False, "Missing <voice name=\"...\"> tag (required by Azure TTS)"
+        if "<voice name=" not in ssml:
+            return False, 'Missing <voice name="..."> tag (required by Azure TTS)'
 
         logger.info("ssml_validation_passed")
         return True, None
@@ -385,6 +382,7 @@ class SSMLProcessor:
 # ============================================================================
 # CONVENIENCE FUNCTIONS
 # ============================================================================
+
 
 def create_ssml_processor(prosody_config: Optional[Dict] = None) -> SSMLProcessor:
     """
