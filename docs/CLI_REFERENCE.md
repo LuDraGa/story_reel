@@ -2,6 +2,12 @@
 
 Complete command-line interface reference for the Story Narration Reels system.
 
+Run the UI:
+
+```bash
+streamlit run ui/streamlit_app.py
+```
+
 ---
 
 ## Table of Contents
@@ -11,7 +17,7 @@ Complete command-line interface reference for the Story Narration Reels system.
 3. [Story Management](#story-management)
 4. [Audio Generation](#audio-generation)
 5. [Framework Tools](#framework-tools)
-6. [Quality & Validation](#quality--validation)
+6. [Quality &amp; Validation](#quality--validation)
 
 ---
 
@@ -31,6 +37,7 @@ uv run python main.py add-prompt \
 ```
 
 **Options:**
+
 - `--text, -t` (required): Prompt text
 - `--source, -s` (required): Source (e.g., r/ProRevenge)
 - `--category, -c` (required): Category (revenge, underdog, comeback, etc.)
@@ -53,6 +60,7 @@ uv run python main.py list-prompts --verbose
 ```
 
 **Options:**
+
 - `--unused`: Show only unused prompts
 - `--verbose, -v`: Show full details
 
@@ -107,6 +115,7 @@ uv run python main.py generate-story -m
 ```
 
 **Interactive Steps:**
+
 1. Enter prompt text (2-3 sentences)
 2. Enter category (optional, default: revenge)
 3. Review auto-suggested framework
@@ -143,6 +152,7 @@ uv run python main.py generate-story --prompt-id p001 --regenerate
 ```
 
 **Quality Threshold Flags:**
+
 - `--min-quality`: Minimum overall quality (default 0.90)
 - `--min-compliance`: Minimum compliance score (default 0.75)
 - `--min-tone`: Minimum tone preservation (default 0.70)
@@ -193,6 +203,7 @@ uv run python main.py preview-ssml s006
 ```
 
 **Output:**
+
 - Syntax-highlighted SSML markup
 - Validation status
 - Character count
@@ -216,11 +227,13 @@ uv run python main.py narrate --story-id s006 --voice american_male_young
 ```
 
 **Options:**
+
 - `--story-id` (required): Story ID to narrate
 - `--voice` (optional): Manual voice profile override
 - `--no-ssml`: Disable SSML markup (use plain text)
 
 **SSML Features (when enabled):**
+
 - Base rate: 1.2x (20% faster than normal)
 - Emphasis: Strong emphasis on action/emotional words
 - Pauses: 300ms paragraph breaks, 600ms dramatic pauses
@@ -235,6 +248,7 @@ uv run python main.py list-audio
 ```
 
 **Output:**
+
 - Story ID, title, voice profile
 - Duration (MM:SS format)
 - Audio filename
@@ -252,6 +266,7 @@ uv run python main.py suggest-framework p001
 ```
 
 **Output:**
+
 - Top 3 trope pack recommendations with scores
 - Recommended framework (archetype, plot, structure, trope pack)
 - Required story beats
@@ -266,6 +281,7 @@ uv run python main.py list-frameworks
 ```
 
 **Output:**
+
 - 12 Character Archetypes with descriptions
 - 7 Basic Plots with descriptions
 - 4 Audio Structures with descriptions
@@ -284,6 +300,7 @@ uv run python main.py validate-story s006
 ```
 
 **Output:**
+
 - Compliance score (0-100%)
 - Pass/fail status
 - Individual check results (word count, dialogue, perspective, etc.)
@@ -391,12 +408,14 @@ LOG_LEVEL=INFO           # Logging level
 ### Quality Thresholds
 
 1. **Default Thresholds (Recommended):**
+
    - Overall Quality: ≥90% (composite score)
    - Compliance: ≥75% (structure checks)
    - Tone Preservation: ≥70% (cold/calculated language)
    - Narrative Punch: ≥85% (strong ending)
 
 2. **Adjustment Guidelines:**
+
    - Lower thresholds if consistently failing after 5 retries
    - Raise thresholds for higher quality output (more retries, higher cost)
    - Monitor cost: Each retry = 1 OpenAI API call (~$0.01-0.03)
@@ -412,22 +431,22 @@ LOG_LEVEL=INFO           # Logging level
 
 ## Command Quick Reference
 
-| Command | Description | Example |
-|---------|-------------|---------|
-| `add-prompt` | Add new prompt | `--text "..." --source "..." --category revenge` |
-| `list-prompts` | List prompts | `--unused --verbose` |
-| `view-prompt` | View prompt details | `p001` |
-| `delete-prompt` | Delete prompt | `p001` |
-| `generate-story` | Generate story | `--random` / `--manual` / `--generate-prompt` / `--prompt-id p001` |
-| `list-stories` | List stories | `--verbose` |
-| `view-story` | View story details | `s003` |
-| `delete-story` | Delete story | `s003` |
-| `preview-ssml` | Preview SSML markup | `s006` |
-| `narrate` | Generate audio | `--story-id s006` / `--no-ssml` / `--voice american_male_young` |
-| `list-audio` | List audio files | (no args) |
-| `suggest-framework` | Suggest framework | `p001` |
-| `list-frameworks` | List all frameworks | (no args) |
-| `validate-story` | Validate story | `s006` |
+| Command             | Description         | Example                                                            |
+| ------------------- | ------------------- | ------------------------------------------------------------------ |
+| `add-prompt`        | Add new prompt      | `--text "..." --source "..." --category revenge`                   |
+| `list-prompts`      | List prompts        | `--unused --verbose`                                               |
+| `view-prompt`       | View prompt details | `p001`                                                             |
+| `delete-prompt`     | Delete prompt       | `p001`                                                             |
+| `generate-story`    | Generate story      | `--random` / `--manual` / `--generate-prompt` / `--prompt-id p001` |
+| `list-stories`      | List stories        | `--verbose`                                                        |
+| `view-story`        | View story details  | `s003`                                                             |
+| `delete-story`      | Delete story        | `s003`                                                             |
+| `preview-ssml`      | Preview SSML markup | `s006`                                                             |
+| `narrate`           | Generate audio      | `--story-id s006` / `--no-ssml` / `--voice american_male_young`    |
+| `list-audio`        | List audio files    | (no args)                                                          |
+| `suggest-framework` | Suggest framework   | `p001`                                                             |
+| `list-frameworks`   | List all frameworks | (no args)                                                          |
+| `validate-story`    | Validate story      | `s006`                                                             |
 
 ---
 
