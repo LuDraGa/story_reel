@@ -2,7 +2,7 @@
 SSML processor for adding expressiveness to story narration.
 
 Converts plain text stories into SSML markup with:
-- Pace control (1.2x base rate)
+- Pace control (1.15x base rate)
 - Emphasis on emotional/action phrases
 - Dramatic pauses
 - Dialogue pitch variation
@@ -19,13 +19,13 @@ logger = structlog.get_logger()
 # BREAK DURATIONS AND VOLUME EMPHASIS
 # ============================================================================
 
-# Break durations (capped at 1800ms per user requirement)
+# Break durations (capped at 1500ms to keep narration tight)
 BREAK_DURATIONS = {
-    "sentence": "400ms",  # Between sentences
-    "paragraph": "800ms",  # Between paragraphs
-    "dramatic": "1200ms",  # Em dash, "But", ellipsis
-    "scene": "1500ms",  # Scene transitions
-    "maximum": "1800ms",  # Hard cap (never exceed)
+    "sentence": "300ms",  # Between sentences
+    "paragraph": "600ms",  # Between paragraphs
+    "dramatic": "900ms",  # Em dash, "But", ellipsis
+    "scene": "1200ms",  # Scene transitions
+    "maximum": "1500ms",  # Hard cap (never exceed)
 }
 
 # Volume emphasis patterns (replaces non-working <emphasis> tags)
@@ -62,7 +62,7 @@ class SSMLProcessor:
     Process story text into SSML markup for expressive narration.
 
     Features:
-    - 1.2x base rate (medium pace)
+    - 1.15x base rate (medium pace)
     - Strong emphasis on emotional/action words
     - Dramatic pauses before reveals
     - Pitch variation for dialogue
@@ -75,9 +75,9 @@ class SSMLProcessor:
         Args:
             prosody_config: Optional prosody configuration dict
         """
-        # Default prosody settings (1.2x pace, volume emphasis, break durations)
+        # Default prosody settings (1.15x pace, volume emphasis, shortened breaks)
         self.config = prosody_config or {
-            "base_rate": "1.10",  # 1.10x normal speed
+            "base_rate": "1.15",  # 1.15x normal speed
             "base_pitch": "+0%",  # Normal pitch
             "dialogue_pitch": "+8%",  # Higher for dialogue
             "volume_emphasis": "loud",  # Volume level for emphasis (replaces <emphasis>)
@@ -302,7 +302,7 @@ class SSMLProcessor:
     def _add_dramatic_pauses(self, sentence: str) -> str:
         """
         Add dramatic pauses at key moments.
-        Uses updated break durations (400/800/1200/1500ms, capped at 1800ms).
+        Uses tighter break durations (300/600/900/1200ms, capped at 1500ms).
 
         Args:
             sentence: Sentence text

@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-**Story Narration Reels** - An AI-powered pipeline to generate engaging 3-4 minute audio stories for social media reels (TikTok, Instagram, YouTube Shorts).
+**Story Narration Reels** - An AI-powered pipeline to generate engaging sub-3-minute audio stories for social media reels (TikTok, Instagram, YouTube Shorts).
 
 **Tech Stack:**
 - Python 3.12+ with `uv` for dependency management
@@ -105,7 +105,7 @@ uv run python main.py list-audio
    - **Framework Synthesis:** Combines Archetypes (12), Plots (7), Structures (4) into 30+ Trope Packs
    - **Self-Correcting Workflow:** LangGraph-based retry loop with quality validation
    - **Master Story Prompt:** Comprehensive prompt template with framework variable injection
-   - **Target:** 450-600 words, first-person, 3-5 scenes, audio-optimized
+   - **Target:** 360-500 words, first-person, 3-5 scenes, audio-optimized
    - Stories saved to `data/stories.json`
 
 3. **Audio Generation** (`src/narrator.py`, `src/ssml_processor.py`)
@@ -235,7 +235,7 @@ VOICE_LIVE_API_KEY=...          # Azure TTS key
 - **30+ Trope Packs:** Pre-configured combinations for specific story types
 
 ### Story Requirements
-- **Length:** 450-600 words (3-4 minutes audio)
+- **Length:** 360-500 words (≤3 minutes audio)
 - **Perspective:** First-person or third-person (consistent)
 - **Scenes:** 3-5 scenes with clear sound anchors
 - **Dialogue:** 2-4 short lines (natural, not theatrical)

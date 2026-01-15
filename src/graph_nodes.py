@@ -607,21 +607,21 @@ LOW TONE - Weave in competence markers throughout:
 
     # Issue 3: Too short
     word_count = best_version["word_count"]
-    if word_count < 450:
-        issues.append(f"Story too short ({word_count} words, target: 450-600)")
+    if word_count < 360:
+        issues.append(f"Story too short ({word_count} words, target: 360-500)")
         strategies.append(
             """
 TOO SHORT - Expand middle section (preparation phase):
 - Add sensory details: sounds, textures, visual cues
 - Show strategic planning steps: research, evidence gathering, timing
 - Develop the leverage moment: how protagonist gains upper hand
-- Target: 450-600 words total
+- Target: 360-500 words total
 """
         )
 
     # Issue 4: Too long
-    if word_count > 600:
-        issues.append(f"Story too long ({word_count} words, target: 450-600)")
+    if word_count > 500:
+        issues.append(f"Story too long ({word_count} words, target: 360-500)")
         strategies.append(
             """
 TOO LONG - Tighten prose throughout:
@@ -629,7 +629,7 @@ TOO LONG - Tighten prose throughout:
 - Use strong action verbs instead of verb phrases
 - Cut redundant descriptions
 - Compress dialogue to essential exchanges
-- Target: 450-600 words total
+- Target: 360-500 words total
 """
         )
 
@@ -679,7 +679,7 @@ REQUIREMENTS:
 2. ENHANCE ONLY the weak areas identified above
 3. Maintain first-person perspective throughout
 4. Keep framework consistent: {archetype} + {plot} + {structure}
-5. Target word count: 450-600 words
+5. Target word count: 360-500 words
 6. Output the COMPLETE enhanced story (not just changes)
 7. Focus on amplifying impact WITHOUT losing natural flow
 

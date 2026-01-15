@@ -970,6 +970,144 @@
         }
       },
       "used_ssml": true
+    },
+    {
+      "prompt_id": "p_gen_005",
+      "title": "The Reckoning",
+      "text": "The pen hovers over the hotel's evaluation form, ticking the air with silent authority. I glance up, locking eyes with the clerk whose condescending laugh still echoes in my memory. The elevator doors close behind me with a soft thud, pulling me away from the lobby's luxurious fa\u00e7ade and into the quiet hum of the corridors. Tomorrow, this laughter becomes my weapon.\n\nBut let\u2019s rewind to an hour ago.\n\nThe lobby was bustling, a symphony of clinking glasses and murmured conversations. I approached the front desk, just another face in the sea of business travelers. The clerk's eyes barely glanced up from his screen, his fingers tapping a rhythm of indifference. My request for a room upgrade was met with a smirk, a quick up-and-down glance, and a dismissive chuckle.\n\n\u201cSorry, those are reserved for premium members,\u201d he said, the words sliding out like oil over water.\n\nI felt the sting of exclusion, but years of dealing with people like him have taught me patience. \u201cUnderstood,\u201d I replied, keeping my voice steady as I accepted the room key without further protest.\n\nThe fluorescent lights above flickered slightly, casting a sterile glow over the polished marble floors. His laughter trailed behind me like a shadow, but I held onto my silence, my resolve.\n\nNow, in the solitude of my room, the city whispers through the window, a distant hum beneath the glass. I spread the documentation across the desk, laying out the performance metrics, customer feedback, and service protocols like pieces of an intricate puzzle. The chain\u2019s board expects a thorough review, and this incident provides the perfect case study in lapses of judgment.\n\nAs the night deepens, I compile my notes, each keystroke a measured step in my calculated response. Methodically, I document every slight, every dismissive gesture, cataloging it with precision. The clerk\u2019s arrogance will unravel before the board, a testament to his own actions. The irony lies in his ignorance; the very behavior he dismissed as routine will be his undoing.\n\nMorning arrives with a burst of sunlight, and I make my way back to the lobby. The clerk stands at his post, his demeanor unchanged, yet unaware of the narrative shift that awaits him. The board meeting looms, a platform for my findings and his moment of reckoning.\n\nIn the meeting room, I calmly deliver my report, each point coldly efficient, each truth inescapable. The clerk\u2019s face pales as the weight of his actions settles in, visible in the tightening of his jaw, the widening of his eyes. The board members nod, their expressions a mix of concern and resolve. The outcome is undeniable.\n\nI leave the hotel with the same unhurried pace I arrived with, but now the air feels lighter, the city\u2019s buzz a melody of vindication. Outside, the city moves around me, a sea of people unaware of the quiet justice that has just unfolded. I\u2019ve reclaimed my place, not through anger or outburst, but through precision and poise.\n\nJustice is not a loud affair; it is the quiet, deliberate placement of truths that cannot be ignored. As I walk away, I know that I am not alone; my dignity walks with me, restored and unassailable. The clerk, now a silhouette against the hotel's grand entrance, watches my departure, his realization a silent, powerful testament to the victory won.",
+      "word_count": 555,
+      "perspective": "first_person",
+      "category": "revenge",
+      "framework": {
+        "archetype": "The Everyman",
+        "plot": "Overcoming the Monster",
+        "structure": "The Cold Open (In Media Res)",
+        "trope_pack": "Dignified Karma",
+        "required_beats": [
+          "Wrong",
+          "Restraint",
+          "Leverage",
+          "Flip",
+          "Clean Finish"
+        ]
+      },
+      "compliance": {
+        "compliance_score": 0.6,
+        "checks": {
+          "archetype_presence": false,
+          "word_count_range": false,
+          "dialogue_present": true,
+          "no_banned_phrases": true,
+          "first_person": true
+        },
+        "issues": [
+          "Archetype 'The Everyman' not clearly represented (desire/fear should appear 2+ times)",
+          "Story too long: 555 words (target: 360-500)"
+        ],
+        "passed": false
+      },
+      "quality_metrics": {
+        "compliance_score": 0.6,
+        "tone_preservation_score": 0.6000000000000001,
+        "narrative_punch_score": 0.4,
+        "overall_quality": 0.54
+      },
+      "generated_date": "2026-01-15T01:53:58.743385",
+      "retry_count": 1,
+      "total_versions": 2,
+      "best_version_used": 1,
+      "voice_profile": "american_male_young",
+      "voice_id": "en-US-DavisNeural",
+      "audio_file": "output/audio/s027_20260115_015630.wav",
+      "audio_duration_sec": 185,
+      "style_map": {
+        "voice_id": "en-US-DavisNeural",
+        "global_style": "angry",
+        "sections": [
+          {
+            "paragraph_index": 0,
+            "style": "angry",
+            "reasoning": "The tone reflects tension and a desire for revenge against the clerk."
+          },
+          {
+            "paragraph_index": 1,
+            "style": "angry",
+            "reasoning": "The tone suggests a calculated and detached approach typical in revenge narratives."
+          },
+          {
+            "paragraph_index": 2,
+            "style": "angry",
+            "reasoning": "The clerk's dismissive attitude evokes frustration and sets up tension for revenge."
+          },
+          {
+            "paragraph_index": 3,
+            "style": "angry",
+            "reasoning": "The tone is calm yet unfriendly, fitting for a revenge context."
+          },
+          {
+            "paragraph_index": 4,
+            "style": "sad",
+            "reasoning": "The tone reflects resignation and emotional pain from exclusion."
+          },
+          {
+            "paragraph_index": 5,
+            "style": "angry",
+            "reasoning": "The tone reflects a tense, calculated resolve typical in revenge narratives."
+          },
+          {
+            "paragraph_index": 6,
+            "style": "angry",
+            "reasoning": "The tone reflects calculated planning and emotional detachment."
+          },
+          {
+            "paragraph_index": 7,
+            "style": "angry",
+            "reasoning": "The tone reflects calculated revenge and rising tension against the clerk's arrogance."
+          },
+          {
+            "paragraph_index": 8,
+            "style": "angry",
+            "reasoning": "The tension of impending confrontation suggests an angry emotional tone."
+          },
+          {
+            "paragraph_index": 9,
+            "style": "angry",
+            "reasoning": "The tension and cold efficiency suggest an underlying anger in the situation."
+          },
+          {
+            "paragraph_index": 10,
+            "style": "sad",
+            "reasoning": "The tone reflects a calm yet bittersweet satisfaction after achieving justice."
+          },
+          {
+            "paragraph_index": 11,
+            "style": "sad",
+            "reasoning": "The tone reflects quiet dignity and a sense of loss, not anger."
+          }
+        ]
+      },
+      "id": "s027",
+      "prompt_source": "ai_generated",
+      "prompt_data": {
+        "text": "A snooty hotel clerk laughed when I asked for a room upgrade, dismissing me as if I was beneath their standard clientele. Little do they know, I'm the consultant tasked with reviewing their customer service practices for the chain's board. Their quarterly performance evaluation is tomorrow, and I have all the documentation I need.",
+        "category": "revenge",
+        "source": "ai_generated",
+        "added_date": "2026-01-15",
+        "framework": {
+          "archetype": "The Everyman",
+          "plot": "Overcoming the Monster",
+          "structure": "The Cold Open (In Media Res)",
+          "trope_pack": "Dignified Karma",
+          "required_beats": [
+            "Wrong",
+            "Restraint",
+            "Leverage",
+            "Flip",
+            "Clean Finish"
+          ]
+        }
+      },
+      "used_ssml": true
     }
   ]
 }

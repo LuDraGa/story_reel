@@ -4,10 +4,10 @@
 # NOTE: <emphasis> tags removed (don't work on AriaNeural/DavisNeural)
 # Using <prosody volume="loud"> for emphasis instead
 
-# Default profile (1.2x pace, volume emphasis, extended breaks)
+# Default profile (1.15x pace, volume emphasis, tighter breaks)
 default:
   # Base rate (1.0 = normal, 1.2 = 20% faster)
-  base_rate: '1.10'
+  base_rate: '1.15'
 
   # Base pitch (0% = normal, +/-50% = range)
   base_pitch: '+0%'
@@ -19,11 +19,11 @@ default:
   # Options: silent, x-soft, soft, medium, loud, x-loud
   volume_emphasis: 'loud'
 
-  # Break durations (capped at 1800ms per user requirement)
+  # Break durations (capped at 1500ms per user requirement)
   sentence_break: '300ms' # Between sentences
   paragraph_break: '600ms' # Between paragraphs
-  dramatic_break: '800ms' # Em dash, "But", ellipsis
-  scene_break: '1000ms' # Scene transitions
+  dramatic_break: '900ms' # Em dash, "But", ellipsis
+  scene_break: '1200ms' # Scene transitions
   maximum_break: '1500ms' # Hard cap (never exceed)
 
 # Note: Future trope-specific profiles can be added here

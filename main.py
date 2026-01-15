@@ -852,7 +852,7 @@ def validate_story(story_id: str = typer.Argument(..., help="Story ID")):
             console.print(f"\n[bold]💡 Recommendations:[/bold]")
             if not checks.get("word_count_range"):
                 console.print(
-                    "  • Adjust story length to 450-600 words for optimal audio duration"
+                    "  • Tighten story length to 360-500 words to keep audio under 3 minutes"
                 )
             if not checks.get("dialogue_present"):
                 console.print(

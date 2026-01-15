@@ -56,7 +56,7 @@ CHECK_TO_INSTRUCTION = {
     "word_count_range": """
         **Word Count Fix:**
         - Current: {current_count} words
-        - Required: 450-600 words
+        - Required: 360-500 words
         - Action: {action}
 
         How to fix:
@@ -121,7 +121,7 @@ CHECK_TO_INSTRUCTION = {
 
 # Map passed checks to preservation instructions
 PRESERVATION_MAP = {
-    "word_count_range": "✓ Story length is perfect (450-600 words) - DO NOT make significantly longer or shorter",
+    "word_count_range": "✓ Story length is perfect (360-500 words) - DO NOT make significantly longer or shorter",
     "dialogue_present": "✓ Dialogue amount is good (2-4 lines) - DO NOT add more dialogue beyond what's needed",
     "archetype_presence": "✓ Archetype is clear - DO NOT change protagonist's core motivations or fears",
     "first_person": "✓ Perspective is correct (first person) - DO NOT change pronouns or viewpoint",
@@ -227,10 +227,12 @@ def build_improvement_feedback(
                 # Format with specific details
                 if check_name == "word_count_range":
                     current_count = len(previous_story_text.split())
-                    if current_count < 450:
-                        action = f"Add {450 - current_count} to {600 - current_count} more words"
+                    if current_count < 360:
+                        action = f"Add {360 - current_count} to {500 - current_count} more words"
+                    elif current_count > 500:
+                        action = f"Reduce by {current_count - 500} to {current_count - 360} words"
                     else:
-                        action = f"Reduce by {current_count - 600} to {current_count - 450} words"
+                        action = "Stay tightly within the 360-500 word window while addressing other issues"
 
                     instruction = instruction_template.format(
                         current_count=current_count,

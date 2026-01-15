@@ -51,7 +51,7 @@ def build_minimal_story_prompt(
     struct_data = selector.structures.get(structure, {})
     struct_desc = struct_data.get("description", "unknown structure")
 
-    prompt = f"""You are a master audio storyteller crafting a 3-4 minute story (450-600 words) for social media reels.
+    prompt = f"""You are a master audio storyteller crafting a 2-3 minute story (360-500 words) for social media reels.
 
 <story_framework>
 Your protagonist embodies the {archetype} archetype:
@@ -142,7 +142,7 @@ def build_master_story_prompt(
     struct_desc = struct_data.get("description", "unknown structure")
 
     prompt = f"""<agent_definition>
-You are a Master Short-Form Audio Storyteller. You specialize in writing gripping 3-4 minute audio scripts (approx. 450-600 words) that transform day-to-day scenarios into compelling, relatable, high-stakes narratives with satisfying emotional payoffs.
+You are a Master Short-Form Audio Storyteller. You specialize in writing gripping 2-3 minute audio scripts (approx. 360-500 words) that transform day-to-day scenarios into compelling, relatable, high-stakes narratives with satisfying emotional payoffs.
 </agent_definition>
 
 <framework_context>
@@ -183,7 +183,7 @@ Stay consistent - do not switch to third person.
 </requirement>
 
 <requirement id="word_count">
-Target length: 450-600 words (strict range)
+Target length: 360-500 words (strict range)
 </requirement>
 
 <requirement id="scenes">
@@ -352,14 +352,14 @@ def validate_compliance(story_text: str, framework: Dict) -> Dict:
     if desire_mentions < 1:
         issues.append(f"Archetype '{archetype}' not clearly represented (desire/fear should appear 2+ times)")
 
-    # Check 2: Story length (450-600 words target)
+    # Check 2: Story length (360-500 words target)
     word_count = count_words(story_text)
-    checks["word_count_range"] = 450 <= word_count <= 800
+    checks["word_count_range"] = 360 <= word_count <= 500
 
-    if word_count < 450:
-        issues.append(f"Story too short: {word_count} words (target: 450-600)")
-    elif word_count > 800:
-        issues.append(f"Story too long: {word_count} words (target: 450-600)")
+    if word_count < 360:
+        issues.append(f"Story too short: {word_count} words (target: 360-500)")
+    elif word_count > 500:
+        issues.append(f"Story too long: {word_count} words (target: 360-500)")
 
     # Check 3: Dialogue presence (2-4 lines) - HARD REQUIREMENT
     # Match straight quotes (") and smart quotes (" ")
